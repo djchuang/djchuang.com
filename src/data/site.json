@@ -1,0 +1,19 @@
+{
+  "title": "@djchuang",
+  "tagline": "accelerating digital transformation + mental health + generosity",
+  "description": "DJ Chuang is a freelance digital strategy consultant who has been blogging since 1999 about churches, Asian Americans, mental health, generosity and technology.",
+  "nav": [
+    { "label": "about", "url": "/about/" },
+    { "label": "consulting", "url": "/consulting/" },
+    { "label": "blog", "url": "/blog/" },
+    { "label": "churches", "url": "/on/churches/" },
+    { "label": "ideas", "url": "/on/" },
+    { "label": "contact", "url": "/contact/" }
+  ],
+  "footer": [
+    { "label": "Facebook", "url": "https://facebook.com/djchuang" },
+    { "label": "Instagram", "url": "https://instagram.com/djchuang/" },
+    { "label": "Schedule a Call", "url": "/call/" },
+    { "label": "Disclosure", "url": "/about/disclosure/" }
+  ]
+}

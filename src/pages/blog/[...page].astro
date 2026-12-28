@@ -1,0 +1,22 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts } from '../../lib/content';
+export const getStaticPaths = (async ({ paginate }) => paginate(await getPosts(), { pageSize: 20 })) satisfies GetStaticPaths;
+const { page } = Astro.props;
+---
+<Base title={page.currentPage > 1 ? `Blog, page ${page.currentPage}` : 'Blog'} description="Ideas, resources and reflections from DJ Chuang, blogging since 1999.">
+  <div class="wrap">
+    <h1>Blog</h1>
+    {page.currentPage === 1 && (
+      <p class="intro">Since 1999, this blog has freely shared ideas, resources, and reflections on a variety of topics, with 3 priority categories: <a href="/category/mental-health/">mental health</a>, <a href="/category/generosity/">generosity</a>, and <a href="/category/asian-american/">Asian American</a>. Also <a href="/blog/archives/">browse the full archive of blog posts</a>.</p>
+    )}
+    <PostList posts={page.data} />
+    <nav class="pager" aria-label="Blog pages">
+      {page.url.prev && <a href={page.url.prev}>Newer posts</a>}
+      <span>Page {page.currentPage} of {page.lastPage}</span>
+      {page.url.next && <a href={page.url.next}>Older posts</a>}
+    </nav>
+  </div>
+</Base>

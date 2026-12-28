@@ -1,0 +1,16 @@
+---
+import { longDate, shortDate, summary, type Post } from '../lib/content';
+interface Props { posts: Post[]; brief?: boolean }
+const { posts, brief = false } = Astro.props;
+---
+<ol class:list={['posts', { brief }]}>
+  {posts.map((p) => (
+    <li>
+      <time datetime={p.data.date.toISOString()}>{brief ? shortDate(p.data.date) : longDate(p.data.date)}</time>
+      <div>
+        <a href={`/${p.id}/`}>{p.data.title}</a>
+        {!brief && <p>{summary(p)}</p>}
+      </div>
+    </li>
+  ))}
+</ol>

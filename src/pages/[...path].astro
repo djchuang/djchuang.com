@@ -1,0 +1,50 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { getPages, getPosts, longDate, slugify, summary } from '../lib/content';
+
+export async function getStaticPaths() {
+  const [pages, posts] = [await getPages(), await getPosts()];
+  const titles = new Map(pages.map((p) => [p.id, p.data.title]));
+  return [
+    ...pages.map((entry) => {
+      const parent = entry.id.split('/').slice(0, -1).join('/');
+      return { params: { path: entry.id }, props: { entry, parent: titles.has(parent) ? { url: `/${parent}/`, title: titles.get(parent)! } : undefined } };
+    }),
+    ...posts.map((entry, i) => ({ params: { path: entry.id }, props: { entry, newer: posts[i - 1], older: posts[i + 1] } })),
+  ];
+}
+
+const { entry, parent, newer, older } = Astro.props as any;
+const { Content } = await render(entry);
+const { title, date, image, imageAlt, categories = [], tags = [] } = entry.data;
+const post = entry.collection === 'posts';
+// Many posts repeat their featured image in the text. Show it once.
+const name = image?.split('/').pop().replace(/\.\w+$/, '');
+const lead = post && image && !entry.body.includes(name);
+---
+<Base title={title} description={summary(entry)} image={image} article={post}>
+  <article class="wrap" data-pagefind-body>
+    <header class="entry">
+      {parent && <p class="up"><a href={parent.url}>{parent.title}</a></p>}
+      <h1>{title}</h1>
+      {post && (
+        <p class="meta" data-pagefind-ignore>
+          <time datetime={date.toISOString()}>{longDate(date)}</time>
+          {categories.map((c: string) => <a href={`/category/${slugify(c)}/`}>{c}</a>)}
+        </p>
+      )}
+    </header>
+    {lead && <img class="lead" src={image} alt={imageAlt ?? ''} />}
+    <div class="prose"><Content /></div>
+    {tags.length > 0 && (
+      <p class="tags" data-pagefind-ignore>Tagged {tags.map((t: string) => <a href={`/tag/${slugify(t)}/`}>{t}</a>)}</p>
+    )}
+  </article>
+  {post && (
+    <nav class="wrap adjacent" aria-label="More posts">
+      {older && <a href={`/${older.id}/`}><small>Older</small>{older.data.title}</a>}
+      {newer && <a class="newer" href={`/${newer.id}/`}><small>Newer</small>{newer.data.title}</a>}
+    </nav>
+  )}
+</Base>

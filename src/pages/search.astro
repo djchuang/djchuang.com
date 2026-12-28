@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Search" index={false}>
+  <div class="wrap">
+    <h1>Search</h1>
+    <form id="search" role="search">
+      <label for="q">Search posts and pages</label>
+      <input id="q" name="q" type="search" autocomplete="off" />
+    </form>
+    <p id="status" role="status"></p>
+    <ol id="results" class="posts results"></ol>
+    <p>Also, <a href="https://djchuang.wordpress.com/archives/">search older blog posts (1999-2010)</a></p>
+  </div>
+</Base>
+<script>
+  const input = document.querySelector<HTMLInputElement>('#q')!;
+  const status = document.querySelector('#status')!;
+  const list = document.querySelector('#results')!;
+  let pagefind: any;
+  async function run() {
+    const q = input.value.trim();
+    history.replaceState(null, '', q ? `?q=${encodeURIComponent(q)}` : location.pathname);
+    if (!q) return void ((status.textContent = ''), list.replaceChildren());
+    try {
+      // Written by `npm run build`, so there is no search index in `npm run dev`.
+      const path = '/pagefind/pagefind.js';
+      pagefind ??= await import(/* @vite-ignore */ path);
+    } catch {
+      status.textContent = 'Search only works on the built site. Run npm run build, then npm run preview.';
+      return;
+    }
+    const found = await pagefind.debouncedSearch(q);
+    if (!found) return;
+    const hits = await Promise.all(found.results.slice(0, 30).map((r: any) => r.data()));
+    if (q !== input.value.trim()) return;
+    const n = found.results.length;
+    status.textContent = n ? `${n} ${n === 1 ? 'result' : 'results'}${n > 30 ? ', showing the first 30' : ''}` : `Nothing found for “${q}”. Try a shorter or different word.`;
+    list.replaceChildren(
+      ...hits.map((h: any) => {
+        const li = document.createElement('li');
+        const a = Object.assign(document.createElement('a'), { href: h.url, textContent: h.meta.title });
+        // Pagefind escapes the excerpt and adds only <mark>.
+        const p = Object.assign(document.createElement('p'), { innerHTML: h.excerpt });
+        li.append(a, p);
+        return li;
+      }),
+    );
+  }
+  input.value = new URLSearchParams(location.search).get('q') ?? '';
+  input.addEventListener('input', run);
+  document.querySelector('#search')!.addEventListener('submit', (e) => (e.preventDefault(), run()));
+  if (input.value) run();
+</script>

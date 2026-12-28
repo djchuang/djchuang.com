@@ -1,0 +1,87 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+# Sveltia CMS settings. Docs: https://sveltiacms.app/docs
+backend:
+  name: github
+  repo: djchuang/djchuang.com
+  branch: main
+
+site_url: https://djchuang.com
+
+# Imported WordPress images keep their old address, /wp-content/uploads/…, and new uploads join them.
+media_folder: public/wp-content/uploads
+public_folder: /wp-content/uploads
+
+output:
+  omit_empty_optional_fields: true
+
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    icon: article
+    folder: src/content/posts
+    slug: '{{title}}'
+    preview_path: '{{slug}}/'
+    summary: '{{title}}'
+    sortable_fields: { fields: [date, title], default: { field: date, direction: descending } }
+    view_groups:
+      - { label: Year, field: date, pattern: '\d{4}' }
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, default: '{{now}}', format: 'YYYY-MM-DDTHH:mm:ssZ' }
+      - { name: draft, label: Draft, widget: boolean, default: false, required: false, hint: Drafts are saved in the public repository but left off the site. }
+      - { name: description, label: Description, widget: text, required: false, hint: "Shown in lists and search engines. Left empty, the opening words are used." }
+      - { name: image, label: Featured image, widget: image, required: false }
+      - { name: imageAlt, label: Featured image description, widget: string, required: false }
+      - name: categories
+        label: Categories
+        widget: select
+        multiple: true
+        required: false
+        options: [Asian American, church, conference, dialogue, generosity, internet, journal, mental health, multiethnic, social media, video]
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: body, label: Text, widget: richtext }
+
+  - name: pages
+    label: Pages
+    label_singular: Page
+    icon: description
+    description: A page's folder is its address. about/family is djchuang.com/about/family/.
+    folder: src/content/pages
+    nested: { subfolders: false }
+    preview_path: '{{dirname}}/{{slug}}/'
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, default: '{{now}}', format: 'YYYY-MM-DDTHH:mm:ssZ' }
+      - { name: draft, label: Draft, widget: boolean, default: false, required: false, hint: Drafts are saved in the public repository but left off the site. }
+      - { name: description, label: Description, widget: text, required: false }
+      - { name: image, label: Image for sharing, widget: image, required: false }
+      - { name: imageAlt, label: Image description, widget: string, required: false }
+      - { name: body, label: Text, widget: richtext }
+
+  - name: site
+    label: Site
+    icon: settings
+    files:
+      - name: home
+        label: Home page
+        file: src/content/home.md
+        fields:
+          - { name: title, label: Greeting, widget: string }
+          - { name: description, label: Description for search engines, widget: text, required: false }
+          - { name: body, label: Introduction, widget: richtext }
+      - name: settings
+        label: Title and menus
+        file: src/data/site.json
+        fields:
+          - { name: title, label: Site title, widget: string }
+          - { name: tagline, label: Tagline, widget: string }
+          - { name: description, label: Description, widget: text }
+          - name: nav
+            label: Main menu
+            widget: list
+            summary: '{{label}}'
+            fields: &link
+              - { name: label, label: Label, widget: string }
+              - { name: url, label: Address, widget: string }
+          - { name: footer, label: Footer links, widget: list, summary: '{{label}}', fields: *link }

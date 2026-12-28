@@ -1,0 +1,187 @@
+---
+title: friends
+date: 2005-03-05T22:56:18Z
+---
+
+## friends
+
+-   **metro Washington DC**
+-   [Jen Lemen's blog](http://www.jenlemen.com) and mate [Dave Lemen](http://www.davelemen.com/)
+-   [Theological Thought](http://kenarcher.typepad.com/theological_thought/) - Ken Archer's blog
+-   [Bruce Johnson](http://brucedjohnson.com/)
+-   [brianmclaren.net](http://brianmclaren.net/) - official website of Brian D. McLaren \[cf. [my unofficial site](https://djchuang.com/wisdom/mclaren/)\], popular author and conference speaker, and founding pastor of [Cedar Ridge Community Church](http://www.crcc.org/) (Spencerville, MD)
+-   [Jimi Calhoun](http://jimicalhoun.org/) - speaker, musician, writer
+-   [Jenn Raley Miller](http://jenn98.com/)
+-   Melissa Rizio's [Femme Fotografa](http://femmefotografa.biz/) Photography
+-   Jimmy and Kathy Olsen's [Cyber Junkees : IT consulting firm](http://cyberjunkees.com/)
+-   [Sara (Kelley) and Michael Ortiz](http://sara-n-michael.net/)
+-   Linda Anderson's [Landerson](http://home.earthlink.net/~yoda14me2/) page - "a web developer with personality"
+
+-   Josy Loope's [edoyen.com](http://www.edoyen.com/)
+-   [Matt Constantine](http://www.designmc.com/)
+-   [**Eric Henning**](http://www.erichenning.com/), the Financial Wizard and his [Cornerstone Investment Letter](http://www.cornerstone-letter.com/) and his [Henning Magic](http://www.henningmagic.com/)
+-   Brenten Gilbert's [Five13 Design](http://www.five13design.com/) (www.five13design.com)
+-   [Stephen Shields' Place](http://www.shieldsplace.org/) and his [faithmaps.org](http://www.faithmaps.org) and [emergesque](http://faithmaps.blogspot.com/) blog
+-   [Edward Sohn's KD Records](http://www.kdrecords.com/)
+-   Ji Lee's [webpage](http://www.inertiaonline.com/jilee/) (and [doiwant.com](http://www.doiwant.com/)
+-   Michael Huang's [imagria.com](http://www.imagria.com/)
+-   Cliff Soon's [The Galileo Effect](http://www.reocities.com/Athens/Olympus/2855/)
+-   [Tim Suh's](http://www.suhtech.com/) Pictures
+-   [Terry & Amy Lee](http://www.geocities.com/txl/)
+-   [Eddie and Young Chung](http://members.aol.com/eddiechung/)
+-   [Chris Perry](http://www.ctperry.com/), the Scrabble maniac
+-   Jenn Ranwez has a [Xanga blog](http://www.xanga.com/home.aspx?user=jennranwez) and a [flickr photo album](http://flickr.com/photos/23465991@N00/)
+-   Ken Oak's [the ken oak band](http://www.kenoakband.com/) and his [Xanga](http://www.xanga.com/home.aspx?user=kenoak) and [mySpace](http://www.myspace.com/kenoak)
+
+## more friends
+
+-   **nationwide**
+-   [Will Samson](http://www.willsamson.com/) and his [blog](http://willzhead.typepad.com/)
+-   [Tommy Dyo](http://tommydyo.ministryhome.org/), [Epic Movement](http://www.epicmovement.com/)
+-   [Tom McGehee](http://www.tommcgehee.com/) - [WildWorks](http://www.wildworksgroup.com/) founder and keynote speaker on effective business practices
+-   Jim Killion: [blog](http://jck.typepad.com/) and is7.com - online marketing for non-profits
+-   Craig Chong's [**Fresh Leadership**](http://www.freshleadership.com/) - full-service strategic-coaching systems and alignment processes
+-   [David Park](http://www.nextgenerasianchurch.com/)'s **Next Generasian Church**
+-   [Winsome Wu](http://www.winsomewu.org/) - church consultant
+-   [Tom and Nancy Lin](http://www.tomandnancylin.com/) (Tom is author of [Losing Face & Finding Grace: 12 Bible Studies for Asian-Americans](http://www.amazon.com/exec/obidos/ASIN/0830816844/djchuangA/))
+-   [William Woo](http://home.earthlink.net/~woonam/)'s World Wide Web World + blog
+-   [Steve Leung](http://www.isiwebnet.net/sites/StephenLeung) and Vicki (ISI Campus Staff)
+-   [**Mike Moore**](http://www.mikemooreonline.org/) - he's quite the motivational speaker! Mike ably reaches hearts and minds, and shows a gracious generosity.
+-   Chris Fukunaga & Lorraine Lee (cousin-in-law): hosts to [Long Beach New In Town Meetup](http://newintown.meetup.com/36/), and quite a video collection, including: [honeymoon in Sweden and France](http://video.google.com/videoplay?docid=-7015309798542977225), [wedding trailer](http://video.google.com/videoplay?docid=-2339980988539514946), [unchurch'ing in Long Beach](http://video.google.com/videoplay?docid=-9017688314896466239), [grilling](http://video.google.com/videoplay?docid=-1299245680225484784)
+-   [Edward & Christina Lee](http://www.edwardandchristina.com/), [Edward's Xanga](http://www.xanga.com/home.aspx?user=devoutanthropos) blog, [Christina's Xanga](http://www.xanga.com/home.aspx?user=christinajhlee) blog
+-   [David Pleacher](http://www.pen.k12.va.us/Div/Winchester/jhhs/math/personal.html) - my old high school math teacher
+-   [David Dillard](http://www.esm.vt.edu/faculty/dillard.html)
+-   [Y.A. Liu](http://www.che.vt.edu/Liu/liu.htm)
+-   Lee Huang's [The Musings of an Urban Christian](http://leehuang.blogspot.com/) blog
+-   LT Tom's [American Born Chinese pastor](http://abcpastor.wordpress.com/) blog \[married a volleyballer jockette\]
+-   [Gid's blog](http://gideontsang.vox.com) - Gid, as in Gideon Tsang of [Vox Veniae](http://www.voxveniae.com/) (Austin, TX)
+-   Pastor [Daniel Au](http://www.xanga.com/pastordan)
+-   Joe & Tina Chen's [**ChenInfo.com**](http://www.cheninfo.com/) big web site
+-   Jon Meader's [OakView Homes](http://www.oakviewhomes.com/) - professional builders, and [family photos](http://www.oakviewhomes.com/family.htm) + [family blog](http://www.oakviewhomes.com/family/blog/)
+-   [BlueChocolate.com](http://www.bluechocolate.com)\- the Art of Tim Timmerman
+-   [Mark Fineman](http://www.geocities.com/mark4yesu/)
+-   Emilie "KazuyaGirl" Dionisio's [Swish Girl](http://www.swishgirl.com/)
+-   Phillip Kim's [invisible core](http://www.philkim.com/) \[driving force in the Asian American , and music label @ [NSOUL](http://www.nsoul.com/) Records Inc.\]
+-   [Larissa Lam](http://www.larissalam.com/) - one of the voices on Nitro Praise
+-   Andy & Abby's [The Wen Family Website](http://www.andyabby.com/)
+-   [Pat Chen's Big Wedding Page](http://home.earthlink.net/~pchen2q/weddingindex.html)
+-   [Walton & Tina Yuen](http://members.aol.com/wtyuen/)
+-   Winthrop Chan's [digitaltofu.com](http://www.digitaltofu.com/) is now more than just his [wedding website](http://www.digitaltofu.com/wchan/)
+-   [Bernice Imei Hsu's livejournal](http://www.livejournal.com/users/lilchinagirl/) and [Seattle Direct Counseling](http://www.seattledirectcounseling.com/)
+-   T. Steven Taylor's boy [Micah Ransom](http://www.tstaylor.com/)
+-   [Krammes family](http://photos.yahoo.com/akylina12/) (was Rachelle's art professor from Biola)
+-   John & [Ann Wu](http://members.truepath.com/links/)'s [family photo album](http://photos.yahoo.com/wuwashere4u/)
+-   G-Hoon Kim's [New Wine Band](http://www.newwineband.org/)
+-   [Larry Lin](http://www.larrylin.org/)
+-   [Oliver Tseng](http://www.otweb.com/) (On The Web)
+-   [Aaron Leung](http://members.tripod.com/this_kingdom/) (and [his resume](http://www.geocities.com/rightthere_1999/))
+-   [Timothy Tseng](http://www.tsengsr.us/TT/) (President of the [Institute for the Study of Asian American Christianity](http://www.isaacweb.org/); [Tim Tseng family page](http://tsengsr.us/), [old page](http://members.aol.com/tstseng/))
+-   [Kenneth Liu](http://www.kennethliu.homestead.com/) (this one is with Irene)
+-   [Ken Liu](http://www.kenliu.net/), his [wedding page](http://www.kenandfonda.com/) with Fonda
+-   [Tim Liu](http://www.geocities.com/timchenliu/) now has [a blog](http://home.regent.edu/timoliu/) (from Virginia Beach, Ken's brother)
+-   Michael Poon's [Milestones Production Studio](http://milestonesproductions.com/)
+-   [Steve, Winnie and Rebecca Wong](http://home.pacbell.net/sandw/)
+-   [Jeff Wong](http://www.comeleon.com/jeff/): Funkamatic Home Page of Funk!
+-   [James Hack-Jin Kim](http://skyscraper.fortunecity.com/gpfault/343/)
+
+-   **other friends I want to show link love to**  
+
+-   [Barbara Rose Zuckerman](http://zuckee.blogspot.com/)'s [BZ Design](http://www.bzdesignstuff.com/), her [art blog](http://invisibleman.com/bz.html) and
+-   [Daniel Li](http://www.danielcli.net) (aka the milkman)
+-   [Bert Tong](http://www.bktong.com/)
+-   Elizabeth's [Azilaretsis.com](http://www.azileretsis.com/)
+-   [Christine Shek](http://www.aezalpha.com/)
+-   Jonathan Jow's [junthin.com](http://wwww.junthin.com/)
+-   Holden Chang's [HoldenCity.com](http://www.holdencity.com/)
+-   [Jenny and Stanley Wang](http://www.jennyandstanley.com/) and Stanley's [blog](http://smwang.typepad.com/blog/)
+-   [Tim and Kim](http://www.timandkim.com/) \[good lookin' people\]
+-   [Carlos "CJ" Chun](http://www.xanga.com/home.aspx?user=cjchun)
+-   [Phillip Chang](http://www.unc.edu/~pchang/)
+-   [Andrew Poon](http://www.geocities.com/chinaballa/)
+-   [Tina Chen](http://www.duke.edu/~tyc3/)
+-   [Craig Weyandt](http://members.aol.com/cweyandt/)
+-   [Maya Road](http://mayaroad.com/), David Liu & Deborah's startup for scrapbooking - fibers, accents, and embellishments
+-   [David Huang](http://www.geocities.com/davohuang/) + [xanga journal](http://www.xanga.com/home.asp?user=davohuang)
+
+-   **Left no forwarding address**
+-   Aaron Stillwell's [www.stillcom.com](http://www.stillcom.com)
+-   [Caleb Matthew Jones](http://caleb.ezurl.com/)
+-   [Steven Lee](http://member.aol.com/macevangel/travel/index.htm)
+-   [Eric Mah's Air\_Icck Photo Gallery](http://www.pbase.com/air_icck/)
+-   [Jeff Lin & Vivian](http://www.theknot.com/co_pwpa.html?coupleid=00110193921)
+-   Natalie Chou's [wukenaihe](http://www.wukenaihe.tk/)
+-   [Dick Lee's familee website](http://homepage.mac.com/familee/welcome.html)
+-   Richard Lew's [Richard's Dish](http://www.rlew.com/)
+-   [Edith Yang](http://www.duke.edu/~eyy2/)
+-   [Katie Lee](http://www.unc.edu/~kateslee/)
+-   [Stephanie Yeh](http://www.duke.edu/~sly2/)
+-   [Willy Huang](http://www4.ncsu.edu/~wwhuang/)
+-   [Jon Chou](http://www4.ncsu.edu/~jjchou/)
+-   [Chien-Chung Chen](http://www.duke.edu/~cc26/)
+-   [Darcy Wong](http://www.duke.edu/~ddw1/)
+-   [Chad Miller](http://www.duke.edu/~cmm6/)
+-   [Sun Bae](http://www.angelfire.com/va/sunkyung/) (Sun's Playground)
+-   ~~[Tim Hurr](http://home.att.net/~timhurr/)'s Home Page~~
+-   ~~[Paul & Young Kang](http://www.erols.com/cstitch/)~~
+-   Jansen Woo's [Woo TV](http://www.geocities.com/Athens/Oracle/2947/)
+-   [Robin Munesato](http://www.unc.edu/~robinm/)
+-   [Jesse Yen](http://www.duke.edu/~jty1/)
+-   [Matt Eng](http://www.ece.utexas.edu/~meng/)
+-   Benjamin Twinamaani's ~~Mparo World~~: who is now [Rector at Grace Episcopal Church](http://gracenewtampa.org/contactus.asp) in Tampa, Florida~~~~
+-   Randy Klocke's [The Counselor's Corner](http://www.ilovejesus.com/myhome/rjklocke/index.htm)
+-   [Jireh Yue](http://www.vt.edu:10021/J/jiyue/homepage.html)
+-   [Alan Phoon](http://www.ece.utexas.edu/~phoon)
+-   [Alexander Feng and Laura Fong](http://fongfeng.tripod.com/)
+-   [Bruce's Humble Abode](http://www.utdallas.edu/~bchang/) (Bruce Chang)
+
+<a id="theoblogian"></a>
+
+-   **theoblogian superfriends**
+-   Rudy Carrasco :: [Urban Onramps](http://www.urbanonramps.com/)
+-   Andrew Jones :: [Tall Skinny Kiwi](http://www.tallskinnykiwi.com/)
+-   Jordon Cooper :: [jordoncooper.com](http://www.jordoncooper.com/)
+-   [A Kingdom Space](http://net.artax.cz/kingdom/blog.html)
+-   [whatischurch.com blog](http://whatischurch.com/weblog/)
+-   [What is Christianity Today?](http://christianity.blogspot.com/)
+-   Stephen Shields :: [emergesque](http://faithmaps.blogspot.com/)
+-   Dan Hughes :: [TheyBlinked](http://theyblinked.blogspot.com/)
+-   Karen Ward :: [Deepdirt](http://deepdirt.blogspot.com/)
+-   Andrew Careaga :: [bloggedy blog](http://bloggedyblog.blogspot.com/)
+-   Jason Evans :: [jason.evans.online](http://myvalentine.blogspot.com/)
+-   [Tolle Blogge... Take Up and Blog](http://tolleblogge.blogspot.com/)
+-   Brett Ferguson :: [the journey](http://newparadigm.blogspot.com/)
+
+<a id="net"></a>
+
+-   **net friends**
+-   [Elijah Fan](http://www.fanster.net/)
+-   [Reyes-Chow/Pugh Home](http://www.rcphome.net/) and [Sophia Solutions](http://www.sophiasolutions.com/) + [Blog on Faith, Culture and Church](http://breyeschow.typepad.com/blogginess/)
+-   [Thomas Chen](http://thomaschen.estherandthomas.com/), a photogenic youth pastor
+-   George Matthew's [troave.com](http://www.troave.com/)
+-   [Jeremy Wu](http://www.jeremywu.com/) and [PM Praise](http://www.pmpraise.com)
+-   Keith Hartwig's [The Sakamuyo Network](http://www.sakamuyo.net/)
+-   [Elizabeth Lin](http://www-personal.umich.edu/~eylin/) + [her blog = lizzo's world](http://lizzo.blogspot.com/)
+-   [Burvil Chang](http://www.burvil.org/)
+-   Wayne Lee's [Psyduck's Headache](http://www.radix.net/~shyeah/)
+-   [Ivan and May Yong](http://www.yongfamily.com/)
+-   [Charlie Siu](http://www.geocities.com/CapitolHill/Lobby/6501/)
+-   Wayne Tsuji's [Captain Celebok](http://home.earthlink.net/~celebok/), and his [chronicles of church hopping](http://home.earthlink.net/~celebok/hop/hop.htm)
+-   Sammy Lee's [Shadowspace](http://www.shadowspace.com)
+-   Andrew Tsukahira's [CelebrAsian](http://www.celebrasian.com)
+-   Yvonne's [got rice](http://www.got-rice.net/)
+-   Brian Yamamoto: [Yams' Home on the 'Net](http://www.yambiguity.com/)
+-   [Karen Cheng](http://www.karencheng.com.au/) (formerly Karyn Design)
+-   [Elliot Hui](http://www-bsac.eecs.berkeley.edu/~elliot/)
+-   [Anchored by Grace](http://christlight.org/users/abg/) - Kimberly's
+-   [Judy Tseng](http://onward.to/judy/)
+-   [caterina.net](http://www.caterina.net/)
+-   Carlos Rull's [random excess](http://flamtap.com/weblog/), also founder of the [Rice Bowl Journals](http://www.ricebowljournals.com/vote.php?id=456) community
+-   [Chuckieland](http://chuckie.home.dhs.org/)
+-   Ellen Kim's [Ellen-mental Experience](http://www.geocities.com/Hollywood/Academy/1329/)
+-   [Sam Choi](http://ucirvine2002.tripod.com/) + [xanga journal](http://www.xanga.com/home.asp?user=choi_jinyoung)
+-   [Danny Chai](http://www.dannychai.com/)'s famous [jack.html](http://www-cs-students.stanford.edu/~dchai/jack.html) (index of bloggers he personally knows)
+-   [Henry Hsu](http://www.henryhsu.com/humble/)'s [Short Thoughts](http://www.henryhsu.com/humble/shorts.html) , and [jacked bulletin board](http://www.henryhsu.com/jbb/)
+-   [Mark Wang](http://www.markwang.com/)
+-   [Jenn & Jeff Wong](http://www.geocities.com/jmar2wong/)
+-   [Chris Witt](http://www.chriswitt.com/)
+-   [Dave Hong](http://www.davehong.com/)

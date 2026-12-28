@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+.env*
+# WordPress exports hold drafts, comments and email addresses. Never commit one.
+*.xml
