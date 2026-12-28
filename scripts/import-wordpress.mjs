@@ -68,6 +68,9 @@ const note = (map, key) => map.set(key, (map.get(key) ?? 0) + 1);
 function fixUrl(url) {
   url = url.trim();
   if (url.startsWith('//')) url = 'https:' + url;
+  // WordPress.com's image proxy, in front of this site's own files, and an old folder the site once lived in
+  url = url.replace(/^https?:\/\/i\d\.wp\.com\/(?=(?:www\.)?djchuang\.com\/)/, 'https://');
+  url = url.replace(/(djchuang\.com)\/rn\/(?=wp-content\/)/, '$1/');
   const own = url.match(/^(?:https?:\/\/(?:www\.)?djchuang\.com)?(\/[^?#]*)?(\?[^#]*)?(#.*)?$/i);
   if (!own || url.startsWith('#') || !url) return url;
   let [, path = '/', query = '', hash = ''] = own;

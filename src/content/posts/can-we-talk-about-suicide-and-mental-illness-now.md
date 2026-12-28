@@ -35,4 +35,4 @@ Growing up in a shame-based culture as an Asian Americans, it is that much more 
 
 I'm very grateful to be part of launching [the Erasing Shame podcast](http://erasingshame.com) where we have honest talk about healthy living. This summer we'll have a special series specifically focused on [erasing shame about mental health for Asian Americans](http://erasingshame.com). I hope you'll share this with others. Sharing our pain is the first step to erasing shame.
 
-![Myth5.jpg](https://i2.wp.com/djchuang.com/rn/wp-content/uploads/2018/06/Myth5.jpg?fit=863%252C684&ssl=1)cf. [American Association of Suicidology](http://suicidology.org)
+![Myth5.jpg](/wp-content/uploads/2018/06/Myth5.jpg)cf. [American Association of Suicidology](http://suicidology.org)

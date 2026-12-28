@@ -28,7 +28,7 @@ In the United States and Canada, namely North America, the Chinese diaspora gath
 
 [cccnc.org](https://cccnc.org)
 
-[![](https://i0.wp.com/djchuang.com/rn/wp-content/uploads/2018/09/cccnc-phil.jpg?fit=800%252C491&ssl=1)](https://cccnc.org)
+[![](/wp-content/uploads/2018/09/cccnc-phil.jpg)](https://cccnc.org)
 
 [english.ccuc.net](http://english.ccuc.net)
 

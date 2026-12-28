@@ -22,7 +22,7 @@ When a brand new Google Account visits YouTube for the first time (or an existin
 
 2\. Towards the bottom left corner, look for that tiny text link labeled "**Use a business or other name**" and click on that.
 
-![](https://i0.wp.com/djchuang.com/rn/wp-content/uploads/2018/09/use-a-business-or-other-name.png?fit=495%252C329&ssl=1)
+![](/wp-content/uploads/2018/09/use-a-business-or-other-name.png)
 
 3\. This next screen prompts you to create a Brand Account.
 

@@ -56,7 +56,7 @@ Just some thoughts. Love the videos! Keep em coming. Thanks for the shout out!
 
 In case you're wondering, why post it here? This is get it out from being buried in Facebook comments and to make it search-engine friendly.
 
-[![](https://i1.wp.com/djchuang.com/rn/wp-content/uploads/2018/11/centering-snaps.png?fit=377%252C214&ssl=1)](https://soundcloud.com/centeringpodcast)
+[![](/wp-content/uploads/2018/11/centering-snaps.png)](https://soundcloud.com/centeringpodcast)
 
 ### A New Podcast called Centering
 

@@ -15,4 +15,4 @@ https://www.surveymonkey.com/r/K36MK5G
 
 To attend the seminar in person, save the date, Saturday, October 20, 2018, and make plans to be in Thousand Oaks, California. I'm planning to be there; let's meetup.
 
-![](https://i2.wp.com/djchuang.com/rn/wp-content/uploads/2018/07/img_4952.jpg?fit=1136%252C640&ssl=1)
+![](/wp-content/uploads/2018/07/img_4952.jpg)

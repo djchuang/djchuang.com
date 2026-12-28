@@ -22,7 +22,7 @@ Download this data of [Korean Americans by State](/wp-content/uploads/2018/09/ko
 
 This map illustrates 2016 [Korean American population by state](https://asiamattersforamerica.org/korea/publications) in the broader "Korean alone or in any combination" category.
 
-![](https://i1.wp.com/djchuang.com/rn/wp-content/uploads/2018/09/korean-am-population-2016.jpg?fit=1024%252C713&ssl=1)
+![](/wp-content/uploads/2018/09/korean-am-population-2016.jpg)
 
 ### Why I Compiled and Shared this Data?
 

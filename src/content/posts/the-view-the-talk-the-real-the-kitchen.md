@@ -29,7 +29,7 @@ Official site @ [abcnews.go.com/TheView](https://abcnews.go.com/TheView) + Read 
 
 Official site @ [cbs.com/shows/the\_talk/](https://www.cbs.com/shows/the_talk/)
 
-![The Real on Fox](https://i1.wp.com/djchuang.com/rn/wp-content/uploads/2019/01/thereal-1500x500.jpeg?fit=1200%252C400&ssl=1)
+![The Real on Fox](https://djchuang.com/wp-content/uploads/2019/01/thereal-1500x500.jpeg)
 
 ## The Real
 
