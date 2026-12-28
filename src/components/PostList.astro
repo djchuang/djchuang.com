@@ -1,6 +1,6 @@
 ---
-import { longDate, shortDate, summary, type Post } from '../lib/content';
-interface Props { posts: Post[]; brief?: boolean }
+import { longDate, shortDate, summary, type Listed } from '../lib/content';
+interface Props { posts: Listed[]; brief?: boolean }
 const { posts, brief = false } = Astro.props;
 ---
 <ol class:list={['posts', { brief }]}>

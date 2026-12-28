@@ -21,7 +21,7 @@ Many people find lists and selecting the best of the best because there's too mu
 
 This is a subjective list compiled in response to this tweet "[\[@brentonbalvin\] who are some top Dricsoll, Chandler, Piper, -esque Asian preachers I should be podcasting?](https://twitter.com/brentonbalvin/status/401416343133888512)" and I welcome your comments and additions to the list too. (ed.note: I took his inquiry as one for Asian American preaching rather than Reformed preaching by Asian Americans)
 
-There are many more good Asian American pastors serving their churches—see my list of [next-generation multi-Asian churches](https://djchuang.com/church-directory/next-gen-multi-asian-churches/); the list above are those that come to mind when I think of active sermon podcasts. This means to be listed, there needs to be podcast feeds that can be subscribed in iTunes and Android, as well as contextualizing Gospel to cultures. Also see my blog post: [What about Asian American Preaching](https://djchuang.com/2010/what-about-asian-american-preaching/).
+There are many more good Asian American pastors serving their churches—see my list of [next-generation multi-Asian churches](https://djchuang.com/church-directory/next-gen-multi-asian-churches/); the list above are those that come to mind when I think of active sermon podcasts. This means to be listed, there needs to be podcast feeds that can be subscribed in iTunes and Android, as well as contextualizing Gospel to cultures. Also see my blog post: [What about Asian American Preaching](/what-about-asian-american-preaching/).
 
 ### More Great Asian American Preachers
 

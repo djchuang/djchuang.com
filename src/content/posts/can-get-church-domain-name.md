@@ -29,7 +29,7 @@ And there's one more thing.
 
 I work on the [.BIBLE](http://nic.bible/) Registry launch team for my day job. We're able to share much more about how the launch process is going for the .BIBLE gTLD and our team will be blogging about how **[.BIBLE domain names](http://nic.bible/)** will open up a digital space **[for all things Bible](http://nic.bible/)**. We would be thrilled to have church leaders be a part of it! All that's happening over at the **[.BIBLE blog](http://nic.bible/blog)** ([nic.bible/blog](http://nic.bible/blog)) and you can [pre-register the .BIBLE domain names you're interested in](http://nic.bible) there for free and [win an .BIBLE Digital Charger](http://nic.bible/giveaway).
 
-[This post is part of a blog series](https://djchuang.com/tag/gtld/) tagged **[gTLD](https://djchuang.com/tag/gtld/)**. 
+[This post is part of a blog series](/tag/gtld/) tagged **[gTLD](/tag/gtld/)**. 
 
 **p.s.**LifeChurch.tv had been 1 of 2 applicants for to be the .CHURCH registry operator, but there's only room for one operator.  This is the only remaining content on LifeChurch.tv's [DotChurch.org](http://DotChurch.org) website:
 

@@ -15,11 +15,11 @@ tags:
 
 Be careful with how you manage your data online. I've read that backups are important and you don't know how risky it is to be computing without sufficient backups. And what's enough backing up anyways?
 
-Yesterday, Saturday morning, April 23rd, this happened—**[where have all my websites gone?](https://djchuang.wordpress.com/2022/04/23/where-have-all-my-websites-gone/)**
+Yesterday, Saturday morning, April 23rd, this happened—**[where have all my websites gone?](/where-have-all-my-websites-gone/)**
 
 > I woke up this morning, in the usual way.. but this one is very different. All my websites are gone. Just gone gone. I’m on tech support and they’re investigating. This is not good. Countless hours of work in the thousands. Not sure I’ve reached the mythical 10,000 hours mark. Vanished into thin air?
 > 
-> [djchuang.wordpress.com/2022/04/23/where-have-all-my-websites-gone/](https://djchuang.wordpress.com/2022/04/23/where-have-all-my-websites-gone/)
+> [djchuang.wordpress.com/2022/04/23/where-have-all-my-websites-gone/](/where-have-all-my-websites-gone/)
 
 This was not how I wanted to spend my Saturday, or the days to come. Arrrrrghhh.. hrrrmmph.. unbelievable.
 

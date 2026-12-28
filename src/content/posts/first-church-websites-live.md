@@ -32,4 +32,4 @@ Related articles:
 
 —
 
-*[This post is part of a blog series](https://djchuang.com/tag/gtld/) tagged **[gTLD](https://djchuang.com/tag/gtld/)**. Plus, a disclosure: I work on the launch team of the [.BIBLE Registry](http://nic.bible) and I'm the host of the [SocialMedia.Church](http://SocialMedia.Church) podcast.*
+*[This post is part of a blog series](/tag/gtld/) tagged **[gTLD](/tag/gtld/)**. Plus, a disclosure: I work on the launch team of the [.BIBLE Registry](http://nic.bible) and I'm the host of the [SocialMedia.Church](http://SocialMedia.Church) podcast.*

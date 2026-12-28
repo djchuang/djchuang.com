@@ -7,7 +7,7 @@ tags:
   - domain name
 ---
 
-With [new gTLDs](https://djchuang.com/tag/gtld) (generic top-level domains) launching every week this year and the next, there's quite a feeding frenzy for potentially popular domain names. There are domain investors (aka domainers or cybersquatters, cf. [domain name speculation](http://en.wikipedia.org/wiki/Domain_name_speculation)) as well as individuals and organizations that want to get certain domain names.
+With [new gTLDs](/tag/gtld/) (generic top-level domains) launching every week this year and the next, there's quite a feeding frenzy for potentially popular domain names. There are domain investors (aka domainers or cybersquatters, cf. [domain name speculation](http://en.wikipedia.org/wiki/Domain_name_speculation)) as well as individuals and organizations that want to get certain domain names.
 
 The thing is: only **one** entity can register a domain name in this **first-come first-serve** process. This means keeping an eye on the public launch date (aka [general availability](#)) of a new TLD and trying to be first-in-line right at 12:00am, or whatever the actual start time is on that date, to click-thru and register. But you won't be the only one if the domain name is a popular one or possibly valuable one; the competition may be fierce in certain situations.
 
@@ -40,7 +40,7 @@ If you found this post helpful, share it + like it + [**add a comment**](/get-ne
 
 \-----
 
-***This is part of th******e [blog series about new gTLDs](https://djchuang.com/tag/gtld/).*** Pastors & church leaders, also see:
+***This is part of th******e [blog series about new gTLDs](/tag/gtld/).*** Pastors & church leaders, also see:
 
 -   [How can I get a .CHURCH domain name?](/can-get-church-domain-name/)
 -   [When can .CHURCH domain names be registered?](http://nic.bible/blog/post/when-can-.church-domain-names-be-registered)

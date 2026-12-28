@@ -34,7 +34,7 @@ So this my first attempt at breaching this difficult subject of how church leade
 
 One way to manage this complexity is to hand it off to the pros. Yes, there are professionals that do the work of profiling churches and candidates, so that the best match can be recommended in [a safe and confidential manner](https://www.vanderbloemen.com/blog/potential-troubles-applying-directly-to-a-church). (They're also very helpful for [salary negotiation](https://www.vanderbloemen.com/blog/potential-troubles-applying-directly-to-a-church).)
 
-I've met good people along the way, those who work in this niche of [church staffing firms](https://djchuang.com/2010/matching-pastors-to-churches/), like [Slingshot Group](http://slingshotgroup.org/), [Vanderbloemen](http://vanderbloemensearch.com/), and [Chemistry Staffing](https://www.chemistrystaffing.com/).
+I've met good people along the way, those who work in this niche of [church staffing firms](/matching-pastors-to-churches/), like [Slingshot Group](http://slingshotgroup.org/), [Vanderbloemen](http://vanderbloemensearch.com/), and [Chemistry Staffing](https://www.chemistrystaffing.com/).
 
 ### Hard question to answer
 

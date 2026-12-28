@@ -45,6 +45,6 @@ Check current pricing for these popular WordPress hosting providers: [SiteGround
 
 ### What Do I Use for Websites?
 
-I've worked on a variety of projects using all kinds of website builders, including Wix, Squarespace, Blogger, Google Sites, ExpressionEngine, Github HTML, and others. I've been using WordPress (the .org version) here at djchuang.com for [many years](https://djchuang.com/the-switch/) along with a handful of other personal sites. Because I have multiple websites, products like Wix and Squarespace that charge on a per-website basis makes that too expensive.
+I've worked on a variety of projects using all kinds of website builders, including Wix, Squarespace, Blogger, Google Sites, ExpressionEngine, Github HTML, and others. I've been using WordPress (the .org version) here at djchuang.com for [many years](/the-switch/) along with a handful of other personal sites. Because I have multiple websites, products like Wix and Squarespace that charge on a per-website basis makes that too expensive.
 
 Currently, my websites run on [InMotion Hosting](https://djchuang.com/inmotionhosting), but because of [a recent disasterous data loss](/my-shared-hosting-data-was-lost-by-inmotion-hosting/), I'll be switching web hosting next year or so.

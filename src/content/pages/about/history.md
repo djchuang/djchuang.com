@@ -19,7 +19,7 @@ date: 2025-04-05T19:21:56Z
 
 ### profile and personality
 
--   [**StrengthsFinder**](http://www.strengthsfinder.com/) themes: ideation, input, strategic, adaptability, woo \[cf. [analysis of my themes](https://djchuang.wordpress.com/2005/08/23/my-strengthsfinder-themes-analyzed/)\]
+-   [**StrengthsFinder**](http://www.strengthsfinder.com/) themes: ideation, input, strategic, adaptability, woo \[cf. [analysis of my themes](/my-strengthsfinder-themes-analyzed/)\]
 -   Myers-Briggs: xNFP \[aka [Keirsey Temperment](http://keirsey.com/); x means I'm ambivert, both I/E depending on test & context\]
 -   [DISC Profile](http://www.discprofile.com/): Sc
 -   [Enneagram](http://similarminds.com/advtest.html): 2w3 (conscious), 9w8 (overall self)

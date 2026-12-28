@@ -9,7 +9,7 @@ is to have a dynamically updated web site, or lots of time to keep up with the c
 ## the online world according to dj
 
 -   [my annotated web](/category/internet/): interesting web sites I've visited \[up-to-date blog entries in category 'internet'\]
--   [free hosting for podcasts and videos](https://djchuang.com/2006/free-hosting-for-podcasts-and-videos/) (audios, audioblogging, vlogs, videoblogging) - helpful list!
+-   [free hosting for podcasts and videos](/free-hosting-for-podcasts-and-videos/) (audios, audioblogging, vlogs, videoblogging) - helpful list!
 -   [CyberCaptive.com](http://www.cybercaptive.com/) : directory of cybercafes
 -   [Chart of Free webspace providers](http://www.freewebspace.net/guide/english.shtml)
 -   [EmailAddresses.com](http://www.emailaddresses.com/) - Free Email Address Directory

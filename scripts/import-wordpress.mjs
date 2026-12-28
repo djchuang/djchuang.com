@@ -1,6 +1,9 @@
 // Converts a WordPress export (WXR .xml) to Markdown in src/content.
 //
-//   npm run import:wordpress -- path/to/export.xml
+//   npm run import:wordpress -- djchuang.com.xml --alt djchuang.wordpress.com.*.xml
+//
+// Everything after --alt comes from the second blog, djchuang.wordpress.com.
+// Those posts and pages get the tag "alt".
 //
 // Only published posts, published pages and the published church-directory
 // links are written. Drafts, private and pending items, comments, email
@@ -14,8 +17,10 @@ import { gfm } from '@joplin/turndown-plugin-gfm';
 import { autop } from '@wordpress/autop';
 import { stringify } from 'yaml';
 
-const file = process.argv[2];
-if (!file) throw new Error('Usage: npm run import:wordpress -- export.xml');
+const args = process.argv.slice(2);
+const split = args.includes('--alt') ? args.indexOf('--alt') : args.length;
+const [mainFiles, altFiles] = [args.slice(0, split), args.slice(split + 1)];
+if (!mainFiles.length) throw new Error('Usage: npm run import:wordpress -- export.xml [--alt other-export.xml ...]');
 const OUT = 'src/content';
 // Routes the site builds itself, in src/pages.
 const BUILT_IN = new Set(['/blog/', '/blog/archives/', '/search/']);
@@ -31,31 +36,58 @@ const plain = (s) => decode(s.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').tri
 const attr = (tag, name) => decode(tag.match(new RegExp(`\\b${name}\\s*=\\s*["']?([^"'\\s>\\]]+)`, 'i'))?.[1] ?? '');
 
 // ---------------------------------------------------------------- read
-// WordPress can emit control characters that are not legal in XML.
-const xml = readFileSync(file, 'utf8').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]/g, '');
-const items = list(
-  new XMLParser({ ignoreAttributes: false, parseTagValue: false, processEntities: false, trimValues: false }).parse(xml).rss.channel.item,
-).map((i) => ({
-  type: text(i['wp:post_type']),
-  status: text(i['wp:status']),
-  password: text(i['wp:post_password']),
-  id: text(i['wp:post_id']),
-  slug: text(i['wp:post_name']),
-  title: plain(text(i.title)),
-  link: decode(text(i.link)),
-  date: text(i['wp:post_date_gmt']).replace(' ', 'T') + 'Z',
-  html: text(i['content:encoded']),
-  excerpt: plain(text(i['excerpt:encoded'])),
-  file: text(i['wp:attachment_url']),
-  terms: list(i.category).map((c) => ({ kind: c['@_domain'], name: decode(text(c)) })),
-  meta: Object.fromEntries(list(i['wp:postmeta']).map((m) => [text(m['wp:meta_key']), text(m['wp:meta_value'])])),
-}));
+const read = (alt) => (file) =>
+  list(
+    new XMLParser({ ignoreAttributes: false, parseTagValue: false, processEntities: false, trimValues: false }).parse(
+      // WordPress can emit control characters that are not legal in XML.
+      readFileSync(file, 'utf8').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]/g, ''),
+    ).rss.channel.item,
+  ).map((i) => ({
+    alt,
+    type: text(i['wp:post_type']),
+    status: text(i['wp:status']),
+    password: text(i['wp:post_password']),
+    id: text(i['wp:post_id']),
+    slug: text(i['wp:post_name']),
+    title: plain(text(i.title)),
+    link: decode(text(i.link)),
+    date: text(i['wp:post_date_gmt']).replace(' ', 'T') + 'Z',
+    html: text(i['content:encoded']),
+    excerpt: plain(text(i['excerpt:encoded'])),
+    file: text(i['wp:attachment_url']),
+    terms: list(i.category).map((c) => ({ kind: c['@_domain'], name: decode(text(c)) })),
+    meta: Object.fromEntries(list(i['wp:postmeta']).map((m) => [text(m['wp:meta_key']), text(m['wp:meta_value'])])),
+  }));
+const items = [...mainFiles.flatMap(read(false)), ...altFiles.flatMap(read(true))];
 
-const files = new Map(items.filter((i) => i.type === 'attachment').map((i) => [i.id, i]));
-const entries = items.filter((i) => ['post', 'page'].includes(i.type) && i.status === 'publish' && !i.password);
+const files = new Map(items.filter((i) => i.type === 'attachment').map((i) => [`${i.alt} ${i.id}`, i]));
 const pathOf = (url) => new URL(url).pathname;
-const known = new Set(['/', '/blog/', ...entries.map((e) => pathOf(e.link))]);
-for (const e of entries) for (const t of e.terms) known.add(`/${t.kind === 'category' ? 'category' : 'tag'}/${slugify(t.name)}/`);
+const letters = (html) => plain(html.replace(/<!--[\s\S]*?-->/g, '')).replace(/[^\p{L}\p{N}]/gu, '');
+const entries = [];
+const byPath = new Map();
+// What an address on the second blog became here.
+const altPaths = new Map([['/archives/', '/blog/archives/']]);
+const skipped = [];
+for (const e of items) {
+  if (!['post', 'page'].includes(e.type) || e.status !== 'publish' || e.password) continue;
+  e.path = pathOf(e.link);
+  if (e.alt) {
+    const old = e.path;
+    if (altPaths.has(old)) { skipped.push(`${old} (replaced by ${altPaths.get(old)})`); continue; }
+    if (!letters(e.html) && !/<img/.test(e.html)) { skipped.push(`${old} (no text)`); continue; }
+    // djchuang.wordpress.com puts posts under /2008/07/20/. Here they are at the top, like the rest.
+    if (e.type === 'post') e.path = `/${decodeURIComponent(e.slug).replace(/[^\w-]+/g, '').replace(/--+/g, '-')}/`;
+    const twin = byPath.get(e.path);
+    if (twin && letters(twin.html) === letters(e.html)) { altPaths.set(old, e.path); skipped.push(`${old} (same as ${e.path})`); continue; }
+    if (twin || BUILT_IN.has(e.path)) e.path = e.path.replace(/\/$/, '-alt/');
+    altPaths.set(old, e.path);
+  }
+  if (byPath.has(e.path)) throw new Error(`Two entries at ${e.path}`);
+  byPath.set(e.path, e);
+  entries.push(e);
+}
+const known = new Set(['/', '/blog/', '/blog/archives/', ...byPath.keys()]);
+for (const e of entries) for (const t of e.terms) if (/^(category|post_tag)$/.test(t.kind)) known.add(`/${t.kind === 'category' ? 'category' : 'tag'}/${slugify(t.name)}/`);
 
 function slugify(s) {
   return s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f'’.]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -71,6 +103,14 @@ function fixUrl(url) {
   // WordPress.com's image proxy, in front of this site's own files, and an old folder the site once lived in
   url = url.replace(/^https?:\/\/i\d\.wp\.com\/(?=(?:www\.)?djchuang\.com\/)/, 'https://');
   url = url.replace(/(djchuang\.com)\/rn\/(?=wp-content\/)/, '$1/');
+  const alt = url.match(/^https?:\/\/djchuang\.(?:files\.)?wordpress\.com(\/[^?#]*)?(?:\?[^#]*)?(#.*)?$/i);
+  if (alt && altFiles.length) {
+    const path = alt[1] ?? '/';
+    if (path.startsWith('/wp-content/')) return `https://djchuang.wordpress.com${path}`;
+    const want = path.replace(/\/*$/, '/');
+    const to = altPaths.get(want) ?? (/^\/(category|tag)\//.test(want) && known.has(want) ? want : undefined);
+    return to ? to + (/^#(respond|comment)/.test(alt[2]) ? '' : (alt[2] ?? '')) : url;
+  }
   const own = url.match(/^(?:https?:\/\/(?:www\.)?djchuang\.com)?(\/[^?#]*)?(\?[^#]*)?(#.*)?$/i);
   if (!own || url.startsWith('#') || !url) return url;
   let [, path = '/', query = '', hash = ''] = own;
@@ -98,16 +138,23 @@ function embed(url) {
   return `<p><a href="${url.replace(/"/g, '%22')}">${url}</a></p>`;
 }
 
-function prepare(html) {
+function prepare(html, alt) {
   const blocks = html.includes('<!-- wp:');
   html = html
     .replace(/\[embed\](.*?)\[\/embed\]/gs, (_, u) => `\n\n${embed(u)}\n\n`)
-    .replace(/\[audio\s([^\]]*)\]/g, (m) => {
-      const src = m.match(/https?:\/\/[^"'\s\]]+/)?.[0];
+    .replace(/\[(?:youtube|vimeo)[= ]\s*([^\s\]]+)[^\]]*\]/g, (_, u) => `\n\n${embed(/^\d+$/.test(u) ? `https://vimeo.com/${u}` : u)}\n\n`)
+    .replace(/\[tweet\s+(\S+?)\]/g, (_, u) => `\n\n${embed(u)}\n\n`)
+    .replace(/\[caption([^\]]*)\]([\s\S]*?)\[\/caption\]/g, (_, a, inner) => {
+      const attr = a.match(/caption="([^"]*)"/)?.[1];
+      const [, media, words] = inner.match(/^\s*((?:<a\b[^>]*>\s*)?<img[^>]*>(?:\s*<\/a>)?)([\s\S]*)$/) ?? [, inner, ''];
+      return `\n\n<figure>${media}<figcaption>${attr ?? words}</figcaption></figure>\n\n`;
+    })
+    .replace(/\[audio[\s:]([^\]]*)\]/g, (m) => {
+      const src = m.match(/https?:\/\/[^"'\s\]|]+/)?.[0];
       return src ? `\n\n<audio controls src="${src}"></audio>\n\n` : '';
     })
     .replace(/\[gallery[^\]]*?ids="([^"]*)"[^\]]*\]/g, (_, ids) =>
-      ids.split(',').map((id) => files.get(id.trim())).filter(Boolean).map((f) => `<p><img src="${f.file}" alt="${f.meta._wp_attachment_image_alt ?? ''}"></p>`).join('\n'),
+      ids.split(',').map((id) => files.get(`${alt} ${id.trim()}`)).filter(Boolean).map((f) => `<p><img src="${f.file}" alt="${f.meta._wp_attachment_image_alt ?? ''}"></p>`).join('\n'),
     )
     .replace(/\[(formidable|link-library[\w-]*|wpgsi)[^\]]*\]/g, (_, n) => (note(report.dropped, `[${n}]`), ''))
     // wp:embed blocks hold a bare URL on its own line
@@ -202,9 +249,9 @@ td.addRule('heading', {
 });
 td.addRule('hr', { filter: 'hr', replacement: (_, n) => block(`${n.id ? `<a id="${n.id}"></a>\n\n` : ''}---`) });
 
-const toMarkdown = (html) =>
+const toMarkdown = (html, alt) =>
   td
-    .turndown(prepare(html))
+    .turndown(prepare(html, alt))
     .replace(/\u00a0/g, ' ')
     .replace(/^[ \t]+$/gm, '')
     .replace(/\n{3,}/g, '\n\n')
@@ -220,27 +267,34 @@ function write(path, data, body) {
 for (const d of ['posts', 'pages']) rmSync(join(OUT, d), { recursive: true, force: true });
 const count = { post: 0, page: 0 };
 for (const e of entries) {
-  const path = pathOf(e.link);
-  if (BUILT_IN.has(path)) continue;
+  const { path } = e;
+  if (!e.alt && BUILT_IN.has(path)) continue;
   const named = (kind) => e.terms.filter((t) => t.kind === kind).map((t) => t.name);
   const seo = [e.meta._yoast_wpseo_metadesc, e.meta._aioseo_description].map((s) => plain(s ?? '')).find((s) => s && !/[#%]/.test(s));
-  const image = files.get(e.meta._thumbnail_id)?.file;
-  let body = toMarkdown(e.html);
+  const image = files.get(`${e.alt} ${e.meta._thumbnail_id}`)?.file;
+  let body = toMarkdown(e.html, e.alt);
   if (path === '/church-directory/') body += directory();
   write(
     join(OUT, e.type === 'post' ? 'posts' : 'pages', path.slice(1, -1) + '.md'),
     {
-      title: e.title,
+      title: e.title || opening(e),
       date: e.date,
       description: e.excerpt || seo,
       image: image && encodeURI(decodeURI(fixUrl(image))),
-      imageAlt: image && files.get(e.meta._thumbnail_id).meta._wp_attachment_image_alt,
-      categories: named('category').map((c) => c.toLowerCase().replace('asian american', 'Asian American')),
-      tags: named('post_tag'),
+      imageAlt: image && files.get(`${e.alt} ${e.meta._thumbnail_id}`).meta._wp_attachment_image_alt,
+      categories: named('category').map((c) => c.toLowerCase().replace(/^asian[ -]american$/, 'Asian American')),
+      tags: [...new Set([...named('post_tag'), ...(e.alt ? ['alt'] : [])])],
     },
     body,
   );
   count[e.type]++;
+}
+
+// For the short notes that never had a title
+function opening(e) {
+  const words = plain(e.html.replace(/<!--[\s\S]*?-->|\[[^\]]*\]/g, '')).replace(/https?:\/\/\S+/g, '').trim();
+  if (!words) return `Untitled, ${e.date.slice(0, 10)}`;
+  return words.length <= 60 ? words : words.slice(0, 60).replace(/\s\S*$/, '') + '…';
 }
 
 function directory() {
@@ -260,7 +314,8 @@ function directory() {
   return [...groups].sort((a, b) => byName(a[0], b[0])).map(([n, ls]) => `\n## ${n}\n\n${ls.sort(byName).join('\n')}\n`).join('');
 }
 
-console.log(count);
+console.log(count, 'tagged alt:', entries.filter((e) => e.alt).length);
+console.log('skipped', skipped);
 console.log('dropped', Object.fromEntries(report.dropped));
 console.log(`links to djchuang.com paths that are not in the export (${report.deadInternal.size}):`);
 console.log([...report.deadInternal].sort((a, b) => b[1] - a[1]).map(([p, n]) => `${n} ${p}`).join('\n'));

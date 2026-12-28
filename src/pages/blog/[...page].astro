@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import PostList from '../../components/PostList.astro';
+import Pager from '../../components/Pager.astro';
 import { getPosts } from '../../lib/content';
 export const getStaticPaths = (async ({ paginate }) => paginate(await getPosts(), { pageSize: 20 })) satisfies GetStaticPaths;
 const { page } = Astro.props;
@@ -13,10 +14,6 @@ const { page } = Astro.props;
       <p class="intro">Since 1999, this blog has freely shared ideas, resources, and reflections on a variety of topics, with 3 priority categories: <a href="/category/mental-health/">mental health</a>, <a href="/category/generosity/">generosity</a>, and <a href="/category/asian-american/">Asian American</a>. Also <a href="/blog/archives/">browse the full archive of blog posts</a>.</p>
     )}
     <PostList posts={page.data} />
-    <nav class="pager" aria-label="Blog pages">
-      {page.url.prev && <a href={page.url.prev}>Newer posts</a>}
-      <span>Page {page.currentPage} of {page.lastPage}</span>
-      {page.url.next && <a href={page.url.next}>Older posts</a>}
-    </nav>
+    <Pager page={page} />
   </div>
 </Base>

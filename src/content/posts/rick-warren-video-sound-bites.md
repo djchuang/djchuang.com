@@ -1,0 +1,21 @@
+---
+title: Rick Warren video sound bites
+date: 2006-08-24T17:18:14Z
+categories:
+  - internet
+tags:
+  - alt
+---
+
+[Rick Warren](http://www.rickwarren.com/) makes another circuit of media junkets after his trip around the world over 48 days to 14 countries. [Fox News had a TV special](http://www.foxnews.com/story/0,2933,207509,00.html) on him this past Sunday and is [selling the DVD](http://shop.ecompanystore.com/foxnews/FOX_ProductList.asp?CATALOG=FOX&ID=21&TYPE=What's+New) for $19.99. \[ht: [MondayMorningInsights](http://mondaymorninginsight.com/index.php/site/comments/can_rick_warren_change_the_world_a_fox_news_special/)\] Fox was good enough to allude to the connection between Rick Warren's [bestselling book](http://purposedrivenlife.com/) published by Zondervan, and Fox Network, both owned by Rupert Murdoch. Video promos for that special [here](http://www.foxnews.com/video2/player06.html?081706/081706_foxfan_warren2&FOX_Fan_Central&Purpose%20Driven%20Life&acc&National&-1&News&106&&&exp) and [here](http://www.foxnews.com/video2/player06.html?081506/081706_foxfan_warren&FOX_Fan_Central&Can%20Rick%20Warren%20Change%20the%20World%3F&acc&World&-1&News&325&&&new) pulled salient sound bites. Plus this [older Fox News interview](http://www.foxnews.com/video2/player06.html?021206/021206_heartland_warren2&Heartland&FOX%20News%20Video:%2002/12/2006&acc&Science&-1&&&&&new) with Rick from 2/12/06.
+
+And last week, [Rick Warren was on Charlie Rose](http://video.google.com/videoplay?docid=-5555324196046364882&hl=en) for a longer interview, talking in sound bites:  
+[http://video.google.com/googleplayer.swf?docId=-5555324196046364882](http://video.google.com/googleplayer.swf?docId=-5555324196046364882)
+
+Then, using some video search engines, I found a local CBS segment "[Evangelical Author Vows To Join Fight Against AIDS](http://cbs2.com/video/?id=23759@kcbs.dayport.com)" (8/20/06), ABC News' [Rick Warren's Purpose](http://abcnews.go.com/Video/playerIndex?id=1578911) (2/3/06), [A Call to Churches for Aid](http://www.cbsnews.com/sections/i_video/main500251.shtml?clip=/media/2005/09/06/video820171&sec=&vidId=500251&title=&hitboxMLC=&) \[Hurricane Katrina\] (9/2005). And, these unofficial videos on YouTube: [Rick Warren in the Philippines 2006](http://youtube.com/watch?v=iMZGkYC3bsc) (2:25) from CBN News; [Rick Warren in South Korea](http://youtube.com/watch?v=W-O0I6onR_4) (raw video from 1 of 100,000 attendees; 3:04); and "What does it mean to be a follower of Christ," [part 1](http://youtube.com/watch?v=56e4jAlAS1o) and [part 2](http://youtube.com/watch?v=vn21SHV3usM), in under 15 minutes. Best sound bite in the whole mix: "I don't understand the chemistry of digestion, but that doens't stop me from eating steak" (at [3:08](http://youtube.com/watch?v=56e4jAlAS1o)).
+
+Official videos: from Saddleback -- [The Stewardship of Influence -- Using What You've Got](http://saddleback.com/flash/see.asp) (5:12); from [PurposeDrivenLife.com](http://purposedrivenlife.com/)\-- What Does It Mean To Follow Christ? 2 versions: [Hi](http://videos.purposedriven.com:8080/Exp_Salvation_hi.wmv) or [Low](http://videos.purposedriven.com:8080/Exp_Salvation_low.wmv). Plus, see **5 videoblogs** via [Rick Warren's Travel Log](http://www.saddlebackfamily.com/asiatrip/default.asp) about his Asia trip. And [**20 minutes with Rick Warren**](http://tedblog.typepad.com/tedblog/2006/07/rick_warren_on_.html) at February 2006's TED conference (Technology, Entertainment & Design).
+
+As an aside, someone just had to take a dig, over at SermonAudio.com: [Christ Is Our Pattern, Not Rick Warren](http://www.sermonaudio.com/sermoninfo.asp?currSection=&sermonID=4506223244).
+
+With our media-saturated culture and shortened attention span, sound bites + slogans communicate best to the masses (and decision-making executives too). There's not much room or time left for thoughtful reflections and verbosely written nuanced texts. Now, I'm out of time, and I need to take every spare moment to work on my sermon for this coming Sunday, on time, titled "Having the Time of Your Life." ~~Will try to have~~ <ins datetime="2006-08-28T14:29:54+00:00">I did get</ins> it recorded and [you can listen to the audio here](https://djchuang.com/2006/08/d1352).

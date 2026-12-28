@@ -22,7 +22,7 @@ javascript:(function(){var a,c,e="//itunes.apple.com/lookup?id=";function b(h){v
 
 <a id="androidstats"></a>By the numbers. Around the world, smartphone sales are heavily skewed to Android over iOS--sales in Q4 2012 were [**70.1% Android** vs. 21% iOS](http://techland.time.com/2013/04/16/ios-vs-android/); on the flip side, mobile browser usage statistics: [60.1% iOS vs. 24.9% Android](http://techland.time.com/2013/04/16/ios-vs-android/) ([NetMarketShare](http://techland.time.com/2013/04/16/ios-vs-android/) March 2013).
 
-cf. [how to convert itunes podcast link to rss feed](http://djchuang.wordpress.com/2012/01/31/how-to-convert-itunes-podcast-link-to-rss-feed/); FeedFlipper was also suggested in this MetaFilter thread [Need help subscribing to podcast in Android](http://ask.metafilter.com/209970/Need-help-subscribing-to-podcast-in-Android)
+cf. [how to convert itunes podcast link to rss feed](/how-to-convert-itunes-podcast-link-to-rss-feed/); FeedFlipper was also suggested in this MetaFilter thread [Need help subscribing to podcast in Android](http://ask.metafilter.com/209970/Need-help-subscribing-to-podcast-in-Android)
 
 p.p.s. If you want to do it the long way, here's instructions from Dave Taylor: [How do I figure out my iTunes Podcast URL?](http://www.askdavetaylor.com/how_to_figure_out_itunes_podcast_url.html)
 

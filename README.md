@@ -43,10 +43,10 @@ This repository is public, so a post marked as a draft is hidden from the site b
 ## Import from WordPress again
 
 ```sh
-npm run import:wordpress -- ~/Downloads/export.xml
+npm run import:wordpress -- djchuang.com.xml --alt djchuang.wordpress.com.*.xml
 npm run import:media
 ```
 
-The first command **replaces everything** in `src/content/posts` and `src/content/pages`, so only use it before you start editing here. The second copies images from the live WordPress site, so run it before that site is switched off.
+The first command **replaces everything** in `src/content/posts` and `src/content/pages`, so only use it before you start editing here. The second copies images from the two live WordPress blogs, so run it before either is switched off. Everything from the second blog, djchuang.wordpress.com, is tagged `alt`.
 
 Never commit the `.xml` file: it holds drafts, private pages, and commenters' email and IP addresses.

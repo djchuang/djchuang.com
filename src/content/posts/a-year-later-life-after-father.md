@@ -13,4 +13,4 @@ Here in Rockville Maryland for a quick weekend visit to be with family, one year
 
 ![Bob Chuang](/wp-content/uploads/2011/05/bobchuang1.jpg)
 
-Click back in time and [watch the 1-hour webcast about caregiving](/caregiving-for-my-chinese-father/) for my ailing Dad, as my brother and mother gave him the best care over his last 2.5 years. And here's the short obit about his life. I also have a [private memorial page for my Dad](https://djchuang.com/father/) to which you're welcomed to [request access to view](/contact/).
+Click back in time and [watch the 1-hour webcast about caregiving](/caregiving-for-my-chinese-father/) for my ailing Dad, as my brother and mother gave him the best care over his last 2.5 years. And here's the short obit about his life. I also have a [private memorial page for my Dad](/father/) to which you're welcomed to [request access to view](/contact/).

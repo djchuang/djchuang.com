@@ -8,7 +8,7 @@ tags:
   - work
 ---
 
-I realize that I have lots of ideas. Some of that comes from an overactive imagination. Some of it might be related to having ideation as my top-ranking [StrengthsFinder themes](https://djchuang.com/2005/my-strengthsfinder-themes-analyzed/). I even bring some of these ideas come into reality, but it brings me just as much joy to share an idea that someone else makes it happen. (cf. [inception](http://www.imdb.com/title/tt1375666/))
+I realize that I have lots of ideas. Some of that comes from an overactive imagination. Some of it might be related to having ideation as my top-ranking [StrengthsFinder themes](/my-strengthsfinder-themes-analyzed/). I even bring some of these ideas come into reality, but it brings me just as much joy to share an idea that someone else makes it happen. (cf. [inception](http://www.imdb.com/title/tt1375666/))
 
 "Ideas are very dangerous things," said Hopper during another one of his monologues in the film, [A Bug's Life](http://www.imdb.com/character/ch0008198/quotes).
 

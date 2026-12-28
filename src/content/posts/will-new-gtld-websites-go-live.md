@@ -8,7 +8,7 @@ tags:
   - websites
 ---
 
-Thousands upon thousands of domain names are being registered with new gTLD extensions, [746,000+](http://ntldstats.com/) new domain names at the time of this post, with endings like: .guru .berlin .club .photography .email .link .today .tips .company ([gTLD](https://djchuang.com/tag/gtld/) stands for generic top level domain) - but I'm finding less than 1% (guesstimate) of them have real websites up-and-running yet. Until there's more usage, these new gTLDs stay out of public awareness and that means they'll have little value, though a lot of potential. Take a look at these **top 12 websites with [new gTLDs](https://djchuang.com/tag/gtld/)** that I've recently found:
+Thousands upon thousands of domain names are being registered with new gTLD extensions, [746,000+](http://ntldstats.com/) new domain names at the time of this post, with endings like: .guru .berlin .club .photography .email .link .today .tips .company ([gTLD](/tag/gtld/) stands for generic top level domain) - but I'm finding less than 1% (guesstimate) of them have real websites up-and-running yet. Until there's more usage, these new gTLDs stay out of public awareness and that means they'll have little value, though a lot of potential. Take a look at these **top 12 websites with [new gTLDs](/tag/gtld/)** that I've recently found:
 
 -   http://hitchcock.zone
 -   http://gtld.club
@@ -23,7 +23,7 @@ Thousands upon thousands of domain names are being registered with new gTLD exte
 -   http://tumblrtheme.directory
 -   http://consumers.center
 
-And these domain names are mostly self-evident and they don't need an added description to tell what it's about. (Note: The above list does not include previous websites listed in this [blog series about new gTLDs](https://djchuang.com/tag/gtld/).)
+And these domain names are mostly self-evident and they don't need an added description to tell what it's about. (Note: The above list does not include previous websites listed in this [blog series about new gTLDs](/tag/gtld/).)
 
 I think there are 4 things that will accelerate and increase the number of websites using these new gTLD extensions:
 

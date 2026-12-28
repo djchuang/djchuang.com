@@ -12,7 +12,7 @@ There are many pastors and many churches in the USA, Canada, and around the worl
 
 For pastors looking for a church or a church looking for a pastor --
 
--   [Matching pastors to churches](https://djchuang.com/2010/matching-pastors-to-churches/) (djchuang.com) has a big list of ministry job listing sites with estimates of their reach, and several consulting groups for church staff recruitment
+-   [Matching pastors to churches](/matching-pastors-to-churches/) (djchuang.com) has a big list of ministry job listing sites with estimates of their reach, and several consulting groups for church staff recruitment
 
 For pastors' health:
 
@@ -21,4 +21,4 @@ For pastors' health:
 
 For info about pastor and church dynamics --
 
--   [Churches closing and pastors leaving](https://djchuang.com/2010/churches-closing-and-pastors-leaving/) has statistics for numbers of churches closing annually and estimates for how many pastors leave ministry etc
+-   [Churches closing and pastors leaving](/churches-closing-and-pastors-leaving/) has statistics for numbers of churches closing annually and estimates for how many pastors leave ministry etc
