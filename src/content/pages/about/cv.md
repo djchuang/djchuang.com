@@ -1,10 +1,10 @@
 ---
 title: My Publications + Presentations
 date: 2024-08-08T19:48:12Z
-image: https://djchuang.com/wp-content/uploads/2018/10/Screen-Shot-2018-10-07-at-8.14.51-PM.png
+image: /wp-content/uploads/2018/10/Screen-Shot-2018-10-07-at-8.14.51-PM.png
 ---
 
-[![multiasian.church](https://djchuang.com/wp-content/uploads/2020/09/multiasian.church-cover_300w-164x245.jpg)](http://multiasian.church)
+[![multiasian.church](/wp-content/uploads/2020/09/multiasian.church-cover_300w-164x245.jpg)](http://multiasian.church)
 
 ***[MultiAsian.Church: A Future for Asian Americans in a Multiethnic World](http://multiasian.church)*** ~ by DJ Chuang
 

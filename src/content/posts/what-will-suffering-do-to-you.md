@@ -1,7 +1,7 @@
 ---
 title: What will suffering do to you?
 date: 2018-01-18T05:40:59Z
-image: https://djchuang.com/wp-content/uploads/2019/03/aaron-burden-759770-unsplash.jpg
+image: /wp-content/uploads/2019/03/aaron-burden-759770-unsplash.jpg
 categories:
   - dialogue
   - journal

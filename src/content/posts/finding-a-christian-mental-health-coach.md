@@ -2,7 +2,7 @@
 title: Finding a Christian Mental Health Coach
 date: 2021-08-07T22:09:09Z
 description: Talk with a Christian mental health coach to get support and resources for your recovery process with your mental health
-image: https://djchuang.com/wp-content/uploads/2024/02/counselor-vs-coach-1.png
+image: /wp-content/uploads/2024/02/counselor-vs-coach-1.png
 categories:
   - church
   - mental health
@@ -26,7 +26,7 @@ A mental health coach does have training and education, but would provide their 
 
 This diagram chart shows the different and similar characteristics of counselors and coaches—
 
-![](https://djchuang.com/wp-content/uploads/2024/02/counselor-vs-coach.png)
+![](/wp-content/uploads/2024/02/counselor-vs-coach.png)
 
 Here's another way to describe the difference: "[\[Psychologists\] focus more on things like deep-rooted issues, trauma, some stuff from childhood, whereas life coaching \[is\] more about the everyday working on your daily habits and building on your mindset.](https://www.cbc.ca/news/canada/ottawa/mental-health-life-coaches-pandemic-1.6036238)"
 

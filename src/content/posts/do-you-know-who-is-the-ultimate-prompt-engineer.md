@@ -1,7 +1,7 @@
 ---
 title: Do you know who is the ultimate prompt engineer?
 date: 2023-09-14T18:05:53Z
-image: https://djchuang.com/wp-content/uploads/2023/09/jesus-prompt-engineer-1.png
+image: /wp-content/uploads/2023/09/jesus-prompt-engineer-1.png
 categories:
   - dialogue
   - journal
@@ -20,7 +20,7 @@ In fact, Jesus' asked many questions. By one account, three hundred and seven, a
 
 Why did Jesus' ask so many questions, and answered few? Such a contrast to what many churches and pastors do today, right? (cf. [Why Jesus Never Stopped Asking Questions](https://www.nytimes.com/2021/12/23/opinion/christmas-jesus-questions.html); [6 Questions Jesus Asked (And The Powerful Truth You Need To Know)](https://www.rethinknow.org/questions-jesus-asked/); [Discovering The Power And Purpose Of The Questions Jesus Asked](https://www.biblekeeper.com/questions-jesus-asked/); [Why did Jesus ask so many questions?](https://www.biblicalleadership.com/blogs/why-did-jesus-ask-so-many-questions/)
 
-![](https://djchuang.com/wp-content/uploads/2023/09/Screenshot-2023-09-14-at-10.19.44-AM.png)
+![](/wp-content/uploads/2023/09/Screenshot-2023-09-14-at-10.19.44-AM.png)
 
 Jesus' prompt engineering is asking the questions to help us discover the true longings and real yearnings of what we really want. With over 300 questions, Jesus probed the depths of the human mind, heart, and soul, in so many ways. We have answers that we know not of, call it confirmation bias, call it desires, convictions, beliefs, preferences, all of those things embedded deep within from nature and nurture, that colors how we engage the world and the ways we respond and react with people around us, in person and online.
 

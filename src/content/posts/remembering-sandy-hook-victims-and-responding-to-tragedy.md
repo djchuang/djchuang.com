@@ -13,7 +13,7 @@ Many meaningful actions are needed. More than words, more than random acts of ki
 
 For those of you who pray and remember, this is the [list (as released by police)](http://www.huffingtonpost.com/2012/12/15/sandy-hook-shooting-victims-names_n_2307354.html) of the victims in Friday's shooting spree on the campus of Sandy Hook Elementary School in Newtown, Connecticut:  
 \- Charlotte Bacon, 2/22/06, female  
-[![](https://djchuang.com/wp-content/uploads/2012/12/newtown-victims.jpeg)](http://news.yahoo.com/photos/victims-identified-in-ct-school-shooting-slideshow/handout-photo-12-20-young-schoolchildren-killed-sandy-photo-065603204.html)\- Daniel Barden, 9/25/05, male  
+[![](/wp-content/uploads/2012/12/newtown-victims.jpeg)](http://news.yahoo.com/photos/victims-identified-in-ct-school-shooting-slideshow/handout-photo-12-20-young-schoolchildren-killed-sandy-photo-065603204.html)\- Daniel Barden, 9/25/05, male  
 \- Rachel Davino, 7/17/83, female  
 \- Olivia Engel, 7/18/06, female  
 \- Josephine Gay, 12/11/05, female  

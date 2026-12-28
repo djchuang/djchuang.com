@@ -1,7 +1,7 @@
 ---
 title: Mobile Giving and Online Giving for Churches
 date: 2014-11-18T04:41:20Z
-image: https://djchuang.com/wp-content/uploads/2014/11/church-giving-43099.jpg
+image: /wp-content/uploads/2014/11/church-giving-43099.jpg
 categories:
   - church
   - generosity
@@ -40,7 +40,7 @@ Some features/issues for your church leaders to consider:
 -   How is their customer support? (when it comes to tech and money, issues will arise)
 -   Designated giving (for funds or campaigns)?
 
-[![church-giving-43099](https://djchuang.com/wp-content/uploads/2014/11/church-giving-43099.jpg)](http://www.churchlawandtax.com/blog/2012/june/how-churches-collect-their-donations.html)
+[![church-giving-43099](/wp-content/uploads/2014/11/church-giving-43099.jpg)](http://www.churchlawandtax.com/blog/2012/june/how-churches-collect-their-donations.html)
 
 Articles + statistics about online giving in churches:
 

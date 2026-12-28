@@ -1,7 +1,7 @@
 ---
 title: Top articles about the Crazy Rich Asians movie
 date: 2018-08-25T22:49:04Z
-image: https://djchuang.com/wp-content/uploads/2018/08/image.jpeg
+image: /wp-content/uploads/2018/08/image.jpeg
 categories:
   - Asian American
 tags:
@@ -12,7 +12,7 @@ The movie, ***Crazy Rich Asians***, has given Asian Americans something to talk 
 
 ### Culturally-savvy commentaries
 
-![Crazy Rich Asians in Time Magazine](https://djchuang.com/wp-content/uploads/2018/08/image.jpeg)
+![Crazy Rich Asians in Time Magazine](/wp-content/uploads/2018/08/image.jpeg)
 
 [*Crazy Rich Asians* Is Going to Change Hollywood. It's About Time](http://time.com/longform/crazy-rich-asians/): The much-anticipated movie signals a major step forward for representation—and for the industry (Time Magazine) [Crazy Rich Asians is the best film in years](https://crazy4comiccon.wordpress.com/2018/08/23/crazy-rich-asians-is-the-best-movie-of-2018/) (Tony B. Kim, Crazy4ComicCon)
 

@@ -16,4 +16,4 @@ Please send a payment using one of these links:
 -   [**cash.app/$DJChuang**](http://cash.app/$DJChuang)
 -   **$Zelle** (email=djchuang@gmail.com)
 
-![](https://djchuang.com/wp-content/uploads/2023/07/zelle-djchuang.jpeg)
+![](/wp-content/uploads/2023/07/zelle-djchuang.jpeg)

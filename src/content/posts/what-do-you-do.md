@@ -1,7 +1,7 @@
 ---
 title: '"What do you do?" 2026'
 date: 2026-04-16T04:55:16Z
-image: https://djchuang.com/wp-content/uploads/2026/04/image_797npv797npv797n.png
+image: /wp-content/uploads/2026/04/image_797npv797npv797n.png
 categories:
   - dialogue
   - journal

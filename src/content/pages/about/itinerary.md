@@ -2,7 +2,7 @@
 title: itinerary
 date: 2025-03-29T19:06:23Z
 description: Schedule of DJ Chuang's upcoming travel, where you can connect with him in person and face-to-face to talk about whatever you'd like.
-image: https://djchuang.com/wp-content/uploads/2016/07/san-diego-skyline-1406008352Uqq-e1548295914853.jpg
+image: /wp-content/uploads/2016/07/san-diego-skyline-1406008352Uqq-e1548295914853.jpg
 ---
 
 Locations and events where I'll be are great opportunities for us to connect in person! Please [contact me](/contact/) to schedule a meetup:

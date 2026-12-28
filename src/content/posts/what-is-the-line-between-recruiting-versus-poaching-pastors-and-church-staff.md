@@ -1,7 +1,7 @@
 ---
 title: What is the line between recruiting versus poaching pastors and church staff?
 date: 2019-01-14T04:02:52Z
-image: https://djchuang.com/wp-content/uploads/2018/12/elephant_animal_mammal_ivory_africa_close_botswana_eye-844692-copy-e1581914498903.jpg
+image: /wp-content/uploads/2018/12/elephant_animal_mammal_ivory_africa_close_botswana_eye-844692-copy-e1581914498903.jpg
 categories:
   - church
 tags:

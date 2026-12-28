@@ -11,7 +11,7 @@ tags:
   - life
 ---
 
-[![](https://djchuang.com/wp-content/uploads/2012/03/refas_li_ss_il.jpeg)](http://www.amazon.com/gp/product/0802404448/ref=as_li_ss_tl?ie=UTF8&tag=djchuang&linkCode=as2&camp=1789&creative=390957&creativeASIN=0802404448)
+[![](/wp-content/uploads/2012/03/refas_li_ss_il.jpeg)](http://www.amazon.com/gp/product/0802404448/ref=as_li_ss_tl?ie=UTF8&tag=djchuang&linkCode=as2&camp=1789&creative=390957&creativeASIN=0802404448)
 
 A timely book arrived in the mail last week and I happen to have some time to read it all in one day. The book? [Rhett Smith](http://rhettsmith.com/)'s [The Anxious Christian: Can God Use Your Anxiety for Good?](http://www.amazon.com/gp/product/0802404448/ref=as_li_ss_tl?ie=UTF8&tag=djchuang&linkCode=as2&camp=1789&creative=390957&creativeASIN=0802404448) What I love about this book is how Rhett vulnerably and honestly reveals his own life story, how anxiety has been a traveling companion throughout much of his life, even how it showed up as stuttering and near-paralysis before public speaking.
 

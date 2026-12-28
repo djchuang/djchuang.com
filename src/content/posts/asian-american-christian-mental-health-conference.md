@@ -1,7 +1,7 @@
 ---
 title: Asian American Christian Mental Health Conference
 date: 2026-03-15T04:56:44Z
-image: https://djchuang.com/wp-content/uploads/2026/03/Gemini_Generated_Image_8fegby8fegby8feg-copy.jpg
+image: /wp-content/uploads/2026/03/Gemini_Generated_Image_8fegby8fegby8feg-copy.jpg
 imageAlt: Asian American Christian Mental Health Conference
 categories:
   - Asian American
@@ -23,7 +23,7 @@ Since 2023, the Center for Asian American Christianity at Princeton Theological 
 
 On April 10-11, 2026, [Our Flourishing, Our Faith: Navigating Rupture and Repair in Asian American Christian Communities](https://ourflourishing.org) is a Hybrid Conference on Mental Health and Ministry. This event is organized by the Center for Asian American Christianity (Princeton Theological Seminary) and the Asian American Mental Health Initiative at the Rosemead School of Psychology (Biola University).
 
-[![2026 Asian American Christian Mental Health Conference](https://djchuang.com/wp-content/uploads/2026/03/625115479_10163147211188915_5474324788769509591_n-520x232.jpg)](https://ourflourishing.org/)
+[![2026 Asian American Christian Mental Health Conference](/wp-content/uploads/2026/03/625115479_10163147211188915_5474324788769509591_n-520x232.jpg)](https://ourflourishing.org/)
 
 ### Videos from Previous Conferences
 

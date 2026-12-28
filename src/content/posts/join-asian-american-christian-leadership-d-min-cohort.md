@@ -1,7 +1,7 @@
 ---
 title: Join this Asian American Christian Leadership D.Min. Cohort
 date: 2014-01-18T21:19:25Z
-image: https://djchuang.com/wp-content/uploads/2014/01/drbenshin.png
+image: /wp-content/uploads/2014/01/drbenshin.png
 categories:
   - Asian American
 tags:
@@ -12,7 +12,7 @@ tags:
 
 Leadership in the Asian American church and ministry context requires you to stay sharp and keeps you on your toes. One of the best, and highly-valued, ways of doing that is through formal education. When you successfully graduate from this D.Min. program, you'll have the title of Doctor, just like Dr. Rick Warren, [Dr. Tim Keller](/keller/), and Dr. Ben Shin; they too have Doctor of Ministry degrees.
 
-![drbenshin](https://djchuang.com/wp-content/uploads/2014/01/drbenshin.png)Talbot Seminary (formally known as the Talbot School of Theology) launched its 3-year Doctor of Ministry (D.Min.) program with an Asian American Ministry Track last summer, and I was privileged to be invited as a guest lecturer last year and will be there again this June 2014. [Dr. Ben Shin](http://www.talbot.edu/faculty/profile/benjamin_shin/) is the Faculty Mentor and primary instructor, and he's engineered the program to allow for rolling admission by new students! This means you don't have to wait 3 years for the next cycle of the D.Min. cohort to convene, you can enter the program any year!
+![drbenshin](/wp-content/uploads/2014/01/drbenshin.png)Talbot Seminary (formally known as the Talbot School of Theology) launched its 3-year Doctor of Ministry (D.Min.) program with an Asian American Ministry Track last summer, and I was privileged to be invited as a guest lecturer last year and will be there again this June 2014. [Dr. Ben Shin](http://www.talbot.edu/faculty/profile/benjamin_shin/) is the Faculty Mentor and primary instructor, and he's engineered the program to allow for rolling admission by new students! This means you don't have to wait 3 years for the next cycle of the D.Min. cohort to convene, you can enter the program any year!
 
 The dates for this year's summer residency is **June 2-13, 2014** with a focus on **Asian-American Leadership Challenges**:
 

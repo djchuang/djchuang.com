@@ -12,7 +12,7 @@ tags:
 Few books adeptly addresses the conundrum of work from a Christian world view. Work is such a consuming part of our lives, often unsatisfying, yet there is something good about work that both the Biblical text and even Ayn Rand (a vocal critic of Christianity) acknowledges. And it's a common quest for people to want to find meaning to work, and the meaning of life, though often without a metaphysical or religious framework.
 
 But Christian answers have too often come up **short**, like these (excerpted from page 22 in the print edition) -- **the way to serve God at work is...**:  
-[![](https://djchuang.com/wp-content/uploads/2012/11/jpeg.jpeg)](http://www.amazon.com/dp/0525952705/ref=as_li_ss_til?tag=djchuang&camp=0&creative=0&linkCode=as4&creativeASIN=0525952705&adid=1AE596NG2WP3EM1E3JYP)
+[![](/wp-content/uploads/2012/11/jpeg.jpeg)](http://www.amazon.com/dp/0525952705/ref=as_li_ss_til?tag=djchuang&camp=0&creative=0&linkCode=as4&creativeASIN=0525952705&adid=1AE596NG2WP3EM1E3JYP)
 
 -   to further social justice in the world
 -   to be personally honest and evangelize your colleagues

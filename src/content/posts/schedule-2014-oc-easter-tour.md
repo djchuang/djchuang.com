@@ -22,4 +22,4 @@ This is our proposed agenda for the Chuang Family 2014 OC Easter Tour (with 8 st
 
 Please join us on this special tour if you're in the area, we'd love to meet you! (I'll provide color commentary, for free, upon request.)
 
-![](https://djchuang.com/wp-content/uploads/2024/02/2014_OC_Easter_Tour_kcs2kj.png)
+![](/wp-content/uploads/2024/02/2014_OC_Easter_Tour_kcs2kj.png)

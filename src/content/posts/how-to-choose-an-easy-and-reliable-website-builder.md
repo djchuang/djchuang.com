@@ -1,7 +1,7 @@
 ---
 title: How to Choose an Easy and Reliable Website Builder
 date: 2022-11-29T00:17:17Z
-image: https://djchuang.com/wp-content/uploads/2022/11/seth-schwiet-WB3ujiKLJwQ-unsplash-1.jpg
+image: /wp-content/uploads/2022/11/seth-schwiet-WB3ujiKLJwQ-unsplash-1.jpg
 categories:
   - internet
 tags:
@@ -11,7 +11,7 @@ tags:
 
 With [over 600+ platforms and products](https://www.capterra.com/website-builder-software/#shortlist) that you could use for building a website, there's got to be a better way to make a good choice while avoiding decision paralysis and cognitive fatigue.
 
-[![comparison chart](https://djchuang.com/wp-content/uploads/2022/11/Screenshot-2022-11-28-at-1.54.54-PM.png)](https://www.capterra.com/website-builder-software/#shortlist)
+[![comparison chart](/wp-content/uploads/2022/11/Screenshot-2022-11-28-at-1.54.54-PM.png)](https://www.capterra.com/website-builder-software/#shortlist)
 
 One way to do that is to choose a platform that's highly-rated and [popular](https://w3techs.com/technologies/overview/content_management)—the top 3 website builders, according to [this short list compiled by Capterra](https://www.capterra.com/website-builder-software/#shortlist):
 

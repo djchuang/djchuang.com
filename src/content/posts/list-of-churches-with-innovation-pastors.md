@@ -26,7 +26,7 @@ What may be emerging is a new role in the church: pastor of innovation. (Granted
 -   ~~[Nils Smith](http://www.communitybible.com/i-am-new/about-cbc/staff/nils-smith/), Innovation & Web Pastor at [Community Bible Church](http://www.communitybible.com) (San Antonio, TX)~~
 -   [Kevin Kim](http://www.linkedin.com/pub/kevin-kim/53/822/722), Director of Innovation at [Menlo Park Presbyterian Church](http://mppc.org/)
 
-[![how_different_people_accept_something_new](https://djchuang.com/wp-content/uploads/2013/03/how_different_people_accept_something_new-300x231.jpeg)](http://leadnet.org/blog/post/how_different_people_accept_something_new)
+[![how_different_people_accept_something_new](/wp-content/uploads/2013/03/how_different_people_accept_something_new.jpeg)](http://leadnet.org/blog/post/how_different_people_accept_something_new)
 
 How much of their job is pure innovation and experimentation? Would you like to know? Me too!
 

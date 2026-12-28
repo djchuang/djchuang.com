@@ -1,13 +1,13 @@
 ---
 title: Add to the Billion minutes of Bible reading this month
 date: 2011-01-08T18:18:31Z
-image: https://djchuang.com/wp-content/uploads/2011/01/1billion.jpg
+image: /wp-content/uploads/2011/01/1billion.jpg
 categories:
   - internet
 ---
 
 [YouVersion.com](http://YouVersion.com) and its whole tribe of mobile apps is arguably currently the most widely-available digital Bible in existence on the planet. For this month of January, they're rallying a campaign with a goal of [1 BILLION MINUTES of Bible reading](http://www.youversion.com/billions). At the time of this writing, over 144 million minutes of Bible reading have happened, and the counter is running.  
-[![](https://djchuang.com/wp-content/uploads/2011/01/1billion-300x92.jpg)](http://www.youversion.com/billions)
+[![](/wp-content/uploads/2011/01/1billion.jpg)](http://www.youversion.com/billions)
 
 According to this ChristianToday.com article, [Bible app users challenged to spend 1 billion minutes reading the Bible](http://www.christiantoday.com/article/bible.app.users.challenged.to.spend.1.billion.minutes.reading.the.bible/27097.htm), the Billion Minutes challenge was [announced](http://blog.youversion.com/join-us-1-billion-in-1-month/) on a November webcast.
 

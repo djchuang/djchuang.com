@@ -1,7 +1,7 @@
 ---
 title: 2018 Asian American Christian Blogs
 date: 2018-07-19T14:22:17Z
-image: https://djchuang.com/wp-content/uploads/2018/07/alejandro-escamilla-8-unsplash.jpg
+image: /wp-content/uploads/2018/07/alejandro-escamilla-8-unsplash.jpg
 categories:
   - Asian American
   - social media

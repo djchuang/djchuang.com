@@ -1,7 +1,7 @@
 ---
 title: Real Changed Lives of Everyday People
 date: 2015-04-18T20:55:48Z
-image: https://djchuang.com/wp-content/uploads/2012/09/Mosaix-2012-Retreat-Group-Pix.jpg
+image: /wp-content/uploads/2012/09/Mosaix-2012-Retreat-Group-Pix.jpg
 categories:
   - dialogue
   - journal

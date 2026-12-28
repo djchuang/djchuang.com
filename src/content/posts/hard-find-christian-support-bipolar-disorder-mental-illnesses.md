@@ -14,7 +14,7 @@ Yes there is hope and help for people that struggle with mental illness, but it 
 
 */ \[update\] [Watch/listen to the recordings from The Gathering on Mental Health and the Church](https://www.youtube.com/playlist?list=PLihx6CnSmAxve_cYqV9fbp40T2SQDyFap) /*
 
-[![](https://djchuang.com/wp-content/uploads/2024/02/hope4mh-13487340514_87432e3aca_z_i9z29i.jpg)](https://www.flickr.com/photos/14581928@N05/13487340514/in/set-72157643108552373)
+[![](/wp-content/uploads/2024/02/hope4mh-13487340514_87432e3aca_z_i9z29i.jpg)](https://www.flickr.com/photos/14581928@N05/13487340514/in/set-72157643108552373)
 
 *\[photo credit: [Explorations Media, L.L.C.](https://www.flickr.com/photos/14581928@N05/13487340514/in/set-72157643108552373)\]*
 

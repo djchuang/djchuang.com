@@ -1,7 +1,7 @@
 ---
 title: OC Christmas Tour 2017
 date: 2017-12-03T23:28:37Z
-image: https://djchuang.com/wp-content/uploads/2017/12/Screen-Shot-2017-12-03-at-3.10.09-PM.png
+image: /wp-content/uploads/2017/12/Screen-Shot-2017-12-03-at-3.10.09-PM.png
 categories:
   - church
 tags:

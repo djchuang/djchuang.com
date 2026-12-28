@@ -1,7 +1,7 @@
 ---
 title: What is an Asian American church?
 date: 2026-06-02T19:50:41Z
-image: https://djchuang.com/wp-content/uploads/2013/11/34712-1.jpg
+image: /wp-content/uploads/2013/11/34712-1.jpg
 categories:
   - Asian American
   - church

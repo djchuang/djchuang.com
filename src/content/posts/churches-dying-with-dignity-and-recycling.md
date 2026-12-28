@@ -2,7 +2,7 @@
 title: churches dying with dignity and recycling
 date: 2011-02-23T15:19:49Z
 description: Churches like any kind of organizations have a natural life cycle. A typical or average church life span is around 70 to 80 years. Knowing the life cycle of your church can determine its future...
-image: https://djchuang.com/wp-content/uploads/2011/02/church-05_21_61_prev.jpg
+image: /wp-content/uploads/2011/02/church-05_21_61_prev.jpg
 categories:
   - church
   - generosity

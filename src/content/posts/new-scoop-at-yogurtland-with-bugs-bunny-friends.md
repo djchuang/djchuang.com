@@ -7,7 +7,7 @@ tags:
   - food
 ---
 
-Next week kicks off a buncha new flavors at **Yogurtland**, the awesome self-serve FroYo shop that's now in 200+ locations. On July 8th, **Yogurtland** will kick off a summer promotion featuring six flavors inspired by Bugs Bunny, Daffy Duck, Tweety, Road Runner, Taz and Marvin the Martian, my favorite friends and yours from Looney Tunes! As a [long-time Yogurtland fan](/foodie/yogurtland/) I'm thrilled to give you this inside scoop! Smack your lips on these flavors:[![Yogurtland_Looney_Tunes_Logo](https://djchuang.com/wp-content/uploads/2013/07/Yogurtland_Looney_Tunes_Logo-300x194.jpg)](https://djchuang.com/wp-content/uploads/2013/07/Yogurtland_Looney_Tunes_Logo.jpg)
+Next week kicks off a buncha new flavors at **Yogurtland**, the awesome self-serve FroYo shop that's now in 200+ locations. On July 8th, **Yogurtland** will kick off a summer promotion featuring six flavors inspired by Bugs Bunny, Daffy Duck, Tweety, Road Runner, Taz and Marvin the Martian, my favorite friends and yours from Looney Tunes! As a [long-time Yogurtland fan](/foodie/yogurtland/) I'm thrilled to give you this inside scoop! Smack your lips on these flavors:[![Yogurtland_Looney_Tunes_Logo](/wp-content/uploads/2013/07/Yogurtland_Looney_Tunes_Logo.jpg)](/wp-content/uploads/2013/07/Yogurtland_Looney_Tunes_Logo.jpg)
 
 -   **Carrot Cake** froyo with real carrots, hand-selected spices and cream cheese frosting (thanks to Bugs)
 -   **Decadent Dark Chocolate Orange** froyo blends premium cocoa with an orange finish (thank you Daffy)

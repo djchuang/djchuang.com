@@ -2,7 +2,7 @@
 title: 10 reasons for hope & how to get past hopelessness
 date: 2026-03-07T18:48:42Z
 description: This article presents spiritual perspectives for having hope in any circumstance and making sense of suffering in the midst of it. Because, for enduring hope that lasts a lifetime, the spiritual, philosophical, and metaphysical aspects are essential for the best quality of life.
-image: https://djchuang.com/wp-content/uploads/2026/03/hope-you-need.jpg
+image: /wp-content/uploads/2026/03/hope-you-need.jpg
 categories:
   - church
   - mental health
@@ -100,4 +100,4 @@ This atmosphere contributes to a widespread sense of being headed in the "wrong 
 
 so many people searching for hope...
 
-![hope for the hopeless, desparate, despair, hopelessness](https://djchuang.com/wp-content/uploads/2026/03/searchvolume-hope.png)
+![hope for the hopeless, desparate, despair, hopelessness](/wp-content/uploads/2026/03/searchvolume-hope.png)

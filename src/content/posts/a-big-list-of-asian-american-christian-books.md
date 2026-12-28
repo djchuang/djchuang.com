@@ -2,7 +2,7 @@
 title: a Big List of Books authored by Asian American Christians
 date: 2023-04-29T17:46:31Z
 description: Published books by Christian Asian American authors show the value of our voices outside and inside the church, fiction, non-fiction, spirituality, etc.
-image: https://djchuang.com/wp-content/uploads/2023/04/IMG_4176-scaled-1.jpg
+image: /wp-content/uploads/2023/04/IMG_4176-scaled-1.jpg
 categories:
   - Asian American
 tags:

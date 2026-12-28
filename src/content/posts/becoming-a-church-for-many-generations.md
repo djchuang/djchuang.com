@@ -1,7 +1,7 @@
 ---
 title: Becoming a Church for Many Generations
 date: 2013-08-11T20:39:25Z
-image: https://djchuang.com/wp-content/uploads/2013/08/bg_sermon.jpg
+image: /wp-content/uploads/2013/08/bg_sermon.jpg
 categories:
   - church
   - dialogue
@@ -14,4 +14,4 @@ Grateful for each and every opportunity I have to connect with people and to spe
 
 This particular Chinese church worship service was unlike any other Chinese church worship services I've ever been to, in a good way, and thus redemptive and renewing for me. The energy in the room was expectant, expressive, joyful, and celebratory. I spotted 3 or 4 expressive people worshiping through the waving of banners, in the corners of the auditorium, as to not be distracting. The auditorium and the rest of the building had bright colors painted on the walls, signage was clear everywhere, people were expressively friendly and kind (whether they knew I was the guest speaker or not was a non-issue). The Senior Pastor gave a warm introduction for me and guided people through the post-sermon response time with tremendous energy and enthusiasm. This church seems so receptive to the message that their church was not just for them, and not just for Chinese people. The church is for all peoples, all nations, and all generations. So great to see an ethnic Asian church that's growing their heartbeat to be more like God's heart for all peoples, for healing and wholeness, for the next generations to take ownership for their faith through multiplying churches and church planting, and for prioritizing the Gospel above cultural forms.
 
-![pastorkwan](https://djchuang.com/wp-content/uploads/2013/08/bg_sermon-300x77.jpg)
+![pastorkwan](/wp-content/uploads/2013/08/bg_sermon.jpg)

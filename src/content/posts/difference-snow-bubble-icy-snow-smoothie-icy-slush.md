@@ -16,7 +16,7 @@ After extensive research about these specialty drinks\*, the definitive differen
 
 And, of course, you could all kinds of yummy goodnesses like boba, jellies, puddings, juices, fruits, whatever is on the menu or off menu when you're ordering.
 
-![lolli3drinks](https://djchuang.com/wp-content/uploads/2014/08/lolli3drinks.png)Additional references:
+![lolli3drinks](/wp-content/uploads/2014/08/lolli3drinks.png)Additional references:
 
 "What is snow bubbles?" via [chowhound.com](http://chowhound.chow.com/topics/297086) (2004)--
 

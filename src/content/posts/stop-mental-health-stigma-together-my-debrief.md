@@ -1,7 +1,7 @@
 ---
 title: "Stop Mental Health Stigma Together: My Debrief"
 date: 2022-10-14T19:25:46Z
-image: https://djchuang.com/wp-content/uploads/2022/10/stopstigmatogether-banner-1.jpeg
+image: /wp-content/uploads/2022/10/stopstigmatogether-banner-1.jpeg
 categories:
   - conference
   - mental health
@@ -21,7 +21,7 @@ Now for this first debrief, I'll share some of my thoughts during and after the 
 -   **hope** and **grace** still showed up (as a person of faith, I was pleasantly surprised that the summit facilitator noticed these 2 most powerful words, even though faith often carries its own stigma in an academic and scientific research setting)
 -   many were open to volunteering their efforts towards working groups
 
-[![Goals of Grand Challenge](https://djchuang.com/wp-content/uploads/2022/10/Screen-Shot-2022-10-14-at-11.37.22-AM.png)](https://stopstigmatogether.org/about)
+[![Goals of Grand Challenge](/wp-content/uploads/2022/10/Screen-Shot-2022-10-14-at-11.37.22-AM.png)](https://stopstigmatogether.org/about)
 
 *[Goals of the Grand Challenge](https://stopstigmatogether.org/about)*
 
@@ -43,10 +43,10 @@ A [research report from the Lancet Commission](https://www.thelancet.com/journal
 
 > “Crucially, to advance this agenda people with lived experience of mental health conditions must co-design and co-produce anti-stigma initiatives & policies.”
 
-[![](https://djchuang.com/wp-content/uploads/2022/10/recommends-lancet.jpeg)](https://twitter.com/djchuang/status/1579790031895814144)
+[![](/wp-content/uploads/2022/10/recommends-lancet.jpeg)](https://twitter.com/djchuang/status/1579790031895814144)
 
 ### I'd love to connect and collaborate together
 
 To be continued; would love to connect with your efforts in this space too, please let me know what you're doing. On a personal note, [I'm a part of launching Christian Asian Mental Health](/encouraging-christian-asian-mental-health/). (Yes, I'm a person with 22 years of lived experience in managing my mental illness. What that means for me, is this topic is very urgent for me, a matter of life and death, and I cannot wait around for methodological research and development of reports and models and campaigns; I have to take immediate action; that's what I'm doing and committed to continuing for this final chapter of my life.)
 
-[![](https://djchuang.com/wp-content/uploads/2022/09/encouraging-camh.jpeg)](/encouraging-christian-asian-mental-health/)
+[![](/wp-content/uploads/2022/09/encouraging-camh.jpeg)](/encouraging-christian-asian-mental-health/)

@@ -3,7 +3,7 @@ title: Saddleback Online Group @ Wednesdays
 date: 2022-01-30T18:47:00Z
 ---
 
-[![](https://djchuang.com/wp-content/uploads/2020/11/sbonline-weds.jpg)](https://zoom.us/j/558029671)
+[![](/wp-content/uploads/2020/11/sbonline-weds.jpg)](https://zoom.us/j/558029671)
 
 Join our Oranges & Lemons Group
 

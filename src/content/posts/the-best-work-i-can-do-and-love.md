@@ -19,7 +19,7 @@ And, when a person operates in his/her unique GodShape (gifts & skills, desires 
 
 **What's my GodShape?** Here's the first rough draft, very tentatively worded: *"An idea scientist on a playground lab who provokes breakthroughs to a new ideal, flourishing state."*
 
-![](https://djchuang.com/wp-content/uploads/2011/01/Godshape.png)
+![](/wp-content/uploads/2011/01/Godshape.png)
 
 Not exactly an easy find for a job opening. Thus my dilemma in crafting the words for what I should be paid to do, especially in [this season of transition](https://djchuang.com/2010/announcement-consultant-for-hire/). Will you help me articulate it better?  
 

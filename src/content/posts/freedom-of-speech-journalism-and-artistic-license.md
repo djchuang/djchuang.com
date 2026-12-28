@@ -9,7 +9,7 @@ tags:
 ---
 
 When public communications veer off the path of truth, and enters the domain of artistic expression, not only are lines blurred, because both journalism and art/ entertainment are forms of public communications, the confusion of fuzzy logic and the gullible naivite of the undiscerning casts a cloud of anxiety over the masses.  
-![](https://djchuang.com/wp-content/uploads/2012/03/460.jpeg)  
+![](/wp-content/uploads/2012/03/460.jpeg)  
 This week the journalistically-styled NPR-ish radio show (and podcast) [This American Life](http://www.thisamericanlife.org/) retracted its most popular episode, Mr. Daisey and the Apple Factory, because it mixed fiction and truth in a story that was regretably aired without more thorough fact-checking. The [statement of retraction](http://www.thisamericanlife.org/radio-archives/episode/454/mr-daisey-and-the-apple-factory) stated:
 
 > This American Life has retracted this story because we learned that many of Mike Daisey's experiences in China were fabricated. We have removed the audio from our site, and have left this transcript up only for reference. We produced an entire new episode about the retraction, featuring Marketplace reporter Rob Schmitz, who interviewed Mike’s translator Cathy and discovered discrepancies between her account and Mike’s, and New York Times reporter Charles Duhigg, who has reported extensively on Apple. Ira also re-interviewed Mike Daisey to learn why he misled us.

@@ -8,7 +8,7 @@ tags:
 ---
 
 Once popular photo-sharing social-network site [flickr](http://www.flickr.com/) [hasn't kept up](http://gizmodo.com/5910223/how-yahoo-killed-flickr-and-lost-the-internet) with the latest developing innovations where the pace is set by the likes of [instagram](http://instagr.am/), Google+ photos, [Facebook](http://www.facebook.com/), even with [Flickr's past 3 months of upgrades](http://venturebeat.com/2012/05/24/flickr-groups/). I will say this: Flickr is still the most fertile place to find Creative Commons photos. (Any contenders?)  
-![](https://djchuang.com/wp-content/uploads/2012/05/djchuang-Flickr-300x201.png)  
+![](/wp-content/uploads/2012/05/djchuang-Flickr.png)  
 How can you **download** your Flickr photos for both **backup** and **migrating** them for sharing elsewhere? Here's a list of web apps and client softwares I'd found that can download flickr photos in bulk:
 
 **web app**  

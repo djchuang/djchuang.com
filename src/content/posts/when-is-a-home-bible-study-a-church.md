@@ -1,7 +1,7 @@
 ---
 title: When is a home Bible study a church?
 date: 2011-09-24T18:00:52Z
-image: https://djchuang.com/wp-content/uploads/2011/09/Picture-1.png
+image: /wp-content/uploads/2011/09/Picture-1.png
 categories:
   - church
   - dialogue
@@ -11,7 +11,7 @@ America was founded with a primary motivation for the freedom to worship without
 
 Freedom of religion is so important that it is the First Amendment in the Bill of Rights. Part of that 1st amendment gets a ton of visibility and buzz, the part about freedom of speech and freedom of expression. The other part not as much, the part about the freedom of assembly. Both are just as important! The text of the [First Amendment](http://en.wikipedia.org/wiki/First_amendment):
 
-[![](https://djchuang.com/wp-content/uploads/2011/09/Picture-1-253x300.png)](http://www.thecapistranodispatch.com/view/full_story/15634678/article-Pay-to-Pray---?)
+[![](/wp-content/uploads/2011/09/Picture-1.png)](http://www.thecapistranodispatch.com/view/full_story/15634678/article-Pay-to-Pray---?)
 
 > Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.
 

@@ -1,7 +1,7 @@
 ---
 title: Adding to a family by birth and by adoption
 date: 2011-11-06T16:27:49Z
-image: https://djchuang.com/wp-content/uploads/2011/11/OC-Family-November-2011.png
+image: /wp-content/uploads/2011/11/OC-Family-November-2011.png
 categories:
   - Asian American
   - journal
@@ -9,7 +9,7 @@ tags:
   - family
 ---
 
-Good to see my friend Jefferson Lee and his family in this [OC Family](http://ocfamily.com/) Feature Story (November 2011), "[Special Love: Adopting a special-needs child brings unique rewards to the entire family](http://ocfamily.com/t-FeatureStory_adopting_special_needs_childrenNov2011.aspx)" by Susan Serrano -- [![](https://djchuang.com/wp-content/uploads/2011/11/OC-Family-November-2011-300x159.png)](http://ocfamily.com/t-FeatureStory_adopting_special_needs_childrenNov2011.aspx)
+Good to see my friend Jefferson Lee and his family in this [OC Family](http://ocfamily.com/) Feature Story (November 2011), "[Special Love: Adopting a special-needs child brings unique rewards to the entire family](http://ocfamily.com/t-FeatureStory_adopting_special_needs_childrenNov2011.aspx)" by Susan Serrano -- [![](/wp-content/uploads/2011/11/OC-Family-November-2011.png)](http://ocfamily.com/t-FeatureStory_adopting_special_needs_childrenNov2011.aspx)
 
 > Like any family with a new addition, the Lee household is a study in controlled chaos. However, instead of diaper changes and late-night feedings, this Irvine family is bustling with the adventures of Braeden, an inquisitive 5-year-old with a passion for all things outdoors. He joined his family this summer via adoption from South Korea.
 > 

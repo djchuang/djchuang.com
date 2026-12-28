@@ -1,7 +1,7 @@
 ---
 title: "Buy discounted gift cards: easiest way to save money"
 date: 2016-02-13T04:41:22Z
-image: https://djchuang.com/wp-content/uploads/2016/02/6710868859_ef0cc13ace_c.jpg
+image: /wp-content/uploads/2016/02/6710868859_ef0cc13ace_c.jpg
 categories:
   - internet
 tags:

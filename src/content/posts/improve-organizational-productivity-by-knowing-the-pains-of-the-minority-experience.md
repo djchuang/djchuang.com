@@ -1,7 +1,7 @@
 ---
 title: Improve organizational productivity by knowing the pains of the minority experience
 date: 2018-09-19T15:08:47Z
-image: https://djchuang.com/wp-content/uploads/2018/09/tmx-book.jpeg
+image: /wp-content/uploads/2018/09/tmx-book.jpeg
 categories:
   - dialogue
   - journal

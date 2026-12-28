@@ -1,7 +1,7 @@
 ---
 title: 2 cheapest ways to transport the elderly in wheelchair
 date: 2024-12-20T01:00:08Z
-image: https://djchuang.com/wp-content/uploads/2024/12/banner-2-768x426-1.jpg
+image: /wp-content/uploads/2024/12/banner-2-768x426-1.jpg
 categories:
   - internet
 tags:
@@ -36,9 +36,9 @@ cf. [17 Cities with Wheelchair Accessible Uber or Lyft](https://wheelchairtravel
 
 This is an example fare for a ride from Long Beach to LAX. Here's a couple example screenshots of what it looks like in the app to choose a ride in a WAV:
 
-![Wheelchair accessible vehicle in Lyft app](https://djchuang.com/wp-content/uploads/2024/12/IMG_9877.jpg)
+![Wheelchair accessible vehicle in Lyft app](/wp-content/uploads/2024/12/IMG_9877.jpg)
 
-![Wheelchair accessible vehicle in Uber app](https://djchuang.com/wp-content/uploads/2024/12/IMG_9878.jpg)
+![Wheelchair accessible vehicle in Uber app](/wp-content/uploads/2024/12/IMG_9878.jpg)
 
 ### more about wheelchair transport on Uber and Lyft
 

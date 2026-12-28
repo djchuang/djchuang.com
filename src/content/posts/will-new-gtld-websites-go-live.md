@@ -47,4 +47,4 @@ Imagine these domain names being used by the top 10 celebrities (in the [Forbes'
 
 These illustrations are using currently available gTLDs. Many more are launching every week for the next year or so, and anticipated popular ones are coming, like: .app .web .online .music .site .blog  [...](/can-get-church-domain-name/) this chart below shows the currently most registered new gTLDs to date:
 
-![](https://djchuang.com/wp-content/uploads/2024/02/new_gTLD_Statistics_top30-051314_legqe0.png)
+![](/wp-content/uploads/2024/02/new_gTLD_Statistics_top30-051314_legqe0.png)

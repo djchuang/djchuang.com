@@ -1,7 +1,7 @@
 ---
 title: Research on Chinese Canadian Christians
 date: 2017-03-28T03:29:57Z
-image: https://djchuang.com/wp-content/uploads/2020/01/LTTV-EBook-e1581914274266-1.jpg
+image: /wp-content/uploads/2020/01/LTTV-EBook-e1581914274266-1.jpg
 categories:
   - Asian American
   - church
@@ -15,7 +15,7 @@ There’s a research project about Chinese Canadian Christians underway that’d
 
 \* Since the time of this original post, the research was completed and published—see [***Listen to their Voices: An Exploration of Faith Journeys of Canadian-Born Chinese Christians***](https://djchuang.com/lttv).
 
-[![](https://djchuang.com/wp-content/uploads/2020/01/LTTV-EBook-e1581914274266.jpg)](https://djchuang.com/lttv)
+[![](/wp-content/uploads/2020/01/LTTV-EBook-e1581914274266.jpg)](https://djchuang.com/lttv)
 
 This is a summary by [Jonathan Tam](https://www.linkedin.com/in/jontam/) with details about this research—
 

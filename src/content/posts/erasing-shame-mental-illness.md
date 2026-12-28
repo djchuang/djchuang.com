@@ -1,7 +1,7 @@
 ---
 title: Towards Erasing the Shame of Mental Illness
 date: 2017-06-20T18:31:53Z
-image: https://djchuang.com/wp-content/uploads/2017/06/workshop-honor-shame-conf-djchuang.png
+image: /wp-content/uploads/2017/06/workshop-honor-shame-conf-djchuang.png
 categories:
   - dialogue
   - mental health

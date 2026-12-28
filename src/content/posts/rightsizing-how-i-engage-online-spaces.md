@@ -1,7 +1,7 @@
 ---
 title: rightsizing how I engage online spaces
 date: 2025-11-23T23:21:39Z
-image: https://djchuang.com/wp-content/uploads/2025/11/img_3528.jpg
+image: /wp-content/uploads/2025/11/img_3528.jpg
 categories:
   - internet
   - journal

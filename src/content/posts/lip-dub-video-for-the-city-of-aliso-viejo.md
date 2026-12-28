@@ -14,4 +14,4 @@ The potentially-viral video was produced by [PeopleStar FilmWorks](http://People
 Some other community lip dub videos have gotten lots of views, like [Grand Rapids, Michigan](http://www.youtube.com/watch?v=ZPjjZCO67WI) (5+ million), [University of British Columbia in Vancouver](http://www.youtube.com/watch?v=Dpp3quce1Vo) (1.8+ million), [Shorewood High School in Shoreline, WA](http://www.youtube.com/watch?v=T7TI-AJi2O8) (2+ million), [University of Vic](http://www.youtube.com/watch?v=EeGDRSWB46w) (2+ million) ...
 
 According to wikipedia, [lip dub](http://en.wikipedia.org/wiki/Lip_dub) is"a type of video that combines lip synching and audio dubbing to make a music video"; the world record holder for most participants (with 9300 participants) in [the lip dub of Lindsay, Ontario](http://youtu.be/vnQV4nwBb_Y) (60k views).  
-![](https://djchuang.com/wp-content/uploads/2012/10/page3yqhulghqmtypethumbnailversion3.png)
+![](/wp-content/uploads/2012/10/page3yqhulghqmtypethumbnailversion3.png)

@@ -14,7 +14,7 @@ tags:
 
 Michael Hyatt's book "Platform: Get Noticed in a Noisy World" was published in May **2012**. And his landing page, [Why You Need a Platform to Succeed](http://michaelhyatt.com/platform), ranks near the top of Google searches for "platform" and the book was a New York Times bestseller.
 
-![Platform the book](https://djchuang.com/wp-content/uploads/2014/07/3D-Platform-Cover-For-Product-Page.png) ![platform-nsa](https://djchuang.com/wp-content/uploads/2014/07/platform-nsa.png)
+![Platform the book](/wp-content/uploads/2014/07/3D-Platform-Cover-For-Product-Page.png) ![platform-nsa](/wp-content/uploads/2014/07/platform-nsa.png)
 
 And on July 2nd, **2014**, at the [National Speakers Association](http://www.nsaspeaker.org/) convention, (they're also known as NSA), they announced [this](https://www.youtube.com/watch?v=eyfmMFI1u0U): "After a great deal of research, planning and market testing, we are excited to announce an innovative new brand to serve the speaking profession: [PLATFORM](http://platform.net/)" at [platform.net](http://platform.net)
 

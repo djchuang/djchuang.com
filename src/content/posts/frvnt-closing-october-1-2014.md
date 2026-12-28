@@ -1,7 +1,7 @@
 ---
 title: FRVNT is closing on October 1, 2014
 date: 2014-09-23T21:35:57Z
-image: https://djchuang.com/wp-content/uploads/2014/09/An_App_for_Sharing_Prayers_-_FRVNT.png
+image: /wp-content/uploads/2014/09/An_App_for_Sharing_Prayers_-_FRVNT.png
 categories:
   - internet
   - social media
@@ -31,4 +31,4 @@ Sincerely,
 
 The FRVNT Team
 
-![An_App_for_Sharing_Prayers_-_FRVNT](https://djchuang.com/wp-content/uploads/2014/09/An_App_for_Sharing_Prayers_-_FRVNT-1024x925.png)
+![An_App_for_Sharing_Prayers_-_FRVNT](/wp-content/uploads/2014/09/An_App_for_Sharing_Prayers_-_FRVNT.png)

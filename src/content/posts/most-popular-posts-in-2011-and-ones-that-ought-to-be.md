@@ -8,7 +8,7 @@ tags:
   - personal
 ---
 
-Pulling some data from Google Analytics and here's what bubbled up as most popular from 2011, from all time, and featured posts I believe to be valuable and important.![](https://djchuang.com/wp-content/uploads/2011/12/Pages-Google-Analytics-300x100.png)
+Pulling some data from Google Analytics and here's what bubbled up as most popular from 2011, from all time, and featured posts I believe to be valuable and important.![](/wp-content/uploads/2011/12/Pages-Google-Analytics.png)
 
 **Popular posts this year**
 

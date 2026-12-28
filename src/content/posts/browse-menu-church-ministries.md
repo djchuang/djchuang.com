@@ -11,11 +11,11 @@ Sitting down at a new restaurant often starts with browsing a menu of food items
 
 There are those on the high end, fine dining restaurants, with a fancy menu that presents a short list of food items, exquisite descriptions, and no prices. And there are those in the fast casual category that have just a few menu items on a big board with a few choices, or those that have transformed via "[Chipotle-ization](http://www.lamag.com/digestblog/cava-grill-future-fast-casual-dining/)" with all the food items presented as add-ons for you to point and choose, to build-as-you-go, for the ultimate in customized and personalized dining experience at a perceived-to-be-reasonable fast-casual price point.
 
-![](https://djchuang.com/wp-content/uploads/2017/02/Screen-Shot-2017-02-25-at-8.31.41-PM-1024x567.png)
+![](/wp-content/uploads/2017/02/Screen-Shot-2017-02-25-at-8.31.41-PM.png)
 
 Then, there are those casual dining experiences at big brand corporate restaurants like Cheesecake Factory or P. F. Chang's, where the menu could be almost as thick as some college textbooks, and you've got hundreds of food items to order a la carte. (just noticed that Cheesecake Factory has over 250 dishes.) And, looking at the popularity of these restaurants, indicated by the usual minimum of an hour wait to get a table for your small group, lots of people are liking this kind of a dining experience.
 
-[![Cheesecake Factory menu](https://djchuang.com/wp-content/uploads/2017/02/Introducing-The-Cheesecake-Factory-Menu.jpg)](http://www.menusprices.com/introducing-the-cheesecake-factory-menu/)
+[![Cheesecake Factory menu](/wp-content/uploads/2017/02/Introducing-The-Cheesecake-Factory-Menu.jpg)](http://www.menusprices.com/introducing-the-cheesecake-factory-menu/)
 
 So if people like to browse a giant menu of options in a sit-down restaurant, **what if people could browse a church's many ministry options like a restaurant menu**?
 

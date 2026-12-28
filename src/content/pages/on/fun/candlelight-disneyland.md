@@ -2,7 +2,7 @@
 title: Candlelight at Disneyland - a Fan Page
 date: 2026-11-29T22:26:33Z
 description: the Candlelight Ceremony and Processional is performed under the stars on Main Street, U.S.A. in Disneyland® Park every Christmas season.
-image: https://djchuang.com/wp-content/uploads/2014/12/candlelight1.jpg
+image: /wp-content/uploads/2014/12/candlelight1.jpg
 ---
 
 Disneyland Candlelight is a most special time on Main Street, U.S.A. when a 600-member mass choir sings traditional Christmas hymns and a celebrity narrator reads the Christmas story! Learn more about the history of Disneyland Candlelight from Becky Cline of the Walt Disney Archives at [d23.com/disneys-candlelight-processional-through-the-years](https://d23.com/disneys-candlelight-processional-through-the-years/)
@@ -143,7 +143,7 @@ More info via Yelp entry for [Disneyland: Candlelight Ceremony and Processional]
 
 Information and event are subject to restrictions, change and cancellation without notice. Seats to all performances are limited and are subject to availability. *([disneywebcontent.com](http://www.disneywebcontent.com/dcc/3888/edfb2a472fc18210vgnvcm100000d864a8c0rcrd/))*
 
-[![candlelight1](https://djchuang.com/wp-content/uploads/2014/12/candlelight1.jpg)](http://www.wdwinfo.com/disneyland/Events/holiday-season.htm#candle)
+[![candlelight1](/wp-content/uploads/2014/12/candlelight1.jpg)](http://www.wdwinfo.com/disneyland/Events/holiday-season.htm#candle)
 
 *(photo credit: [wdwinfo.com](http://www.wdwinfo.com/disneyland/Events/holiday-season.htm#candle))*
 

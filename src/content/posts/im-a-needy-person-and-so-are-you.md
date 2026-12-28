@@ -1,7 +1,7 @@
 ---
 title: I'm a Needy Person and So Are You
 date: 2026-07-25T22:08:21Z
-image: https://djchuang.com/wp-content/uploads/2026/07/img_6898.png
+image: /wp-content/uploads/2026/07/img_6898.png
 categories:
   - journal
 tags:
@@ -27,7 +27,7 @@ There's both feeling appreciation as valuing something or someone; and then ther
 
 [Research](https://www.researchgate.net/publication/301602132_The_Construct_of_Appreciation_It_Is_So_Much_More_Than_Gratitude) by [Nancy Fagley at Rutgers](https://www.rutgers.edu/news/power-appreciation) has identified that appreciation is the super-ordinate construct that encompasses gratitude, awe, valuing what one has (a "have" focus), interpersonal feelings, response ro ritual, delight in the present moment, social comparison, and experiencing loss. Real appreciativeness has 2 chief characteristics: acknowledging the value and meaning of something or someone, and feeling a positive emotional connection to it.
 
-[![](https://djchuang.com/wp-content/uploads/2026/07/img_6899.png)](https://www.researchgate.net/publication/301602132_The_Construct_of_Appreciation_It_Is_So_Much_More_Than_Gratitude)
+[![](/wp-content/uploads/2026/07/img_6899.png)](https://www.researchgate.net/publication/301602132_The_Construct_of_Appreciation_It_Is_So_Much_More_Than_Gratitude)
 
 ### 4 Types of Comfort
 
@@ -35,7 +35,7 @@ Comfort is such a primal and driving force in our lived experiences. According t
 
 At our core of our being, we need comfort on various levels. Growing up, I (was coaxed to) believe that survival—having shelter, clothing, and doing enough work to pay the bills—was enough for happiness. This maps to the 2 lower levels of [Maslow’s hierarchy of needs](https://health.clevelandclinic.org/maslows-hierarchy-of-needs), physiological and safety.
 
-[![](https://djchuang.com/wp-content/uploads/2026/07/img_6900.jpg)](https://health.clevelandclinic.org/maslows-hierarchy-of-needs)
+[![](/wp-content/uploads/2026/07/img_6900.jpg)](https://health.clevelandclinic.org/maslows-hierarchy-of-needs)
 
 In the second half of my life, I confess that need more to experience happiness, satisfaction, and well-being. As mentioned already, love, appreciation, and comfort.
 

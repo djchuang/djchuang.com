@@ -2,7 +2,7 @@
 title: Most popular Facebook pages of churches and ministries 2012
 date: 2012-11-13T14:45:20Z
 description: See the list of the most popular Facebook pages of churches and ministries with the most likes at SocialMedia.Church
-image: https://djchuang.com/wp-content/uploads/2012/11/facebook-likes.png
+image: /wp-content/uploads/2012/11/facebook-likes.png
 categories:
   - church
   - social media
@@ -41,7 +41,7 @@ This is the 2012 list of the top 20 churches and ministries on Facebook --
 
 And there are very popular Facebook pages about Christianity and Jesus (with million+ more likes than organized churches and ministries), like [Jesus Daily](http://www.facebook.com/JesusDaily) (**14.3m** likes), [Digital Bible](https://www.facebook.com/DigitalBible) (**8.5m** likes), [GodVine](http://www.facebook.com/GodVine) (**3.0m** likes), and [ChristiaNet](http://www.facebook.com/ChristiaNetcom) (**1.5m** likes).
 
-And there are some well-liked denominations and networks of churches on Facebook pages too:![](https://djchuang.com/wp-content/uploads/2012/11/facebook-likes-300x101.png)
+And there are some well-liked denominations and networks of churches on Facebook pages too:![](/wp-content/uploads/2012/11/facebook-likes.png)
 
 -   [The United Methodist Church](http://www.facebook.com/unitedmethodistchurch) (158k likes)
 -   [The Resurgence](http://www.facebook.com/theresurgence) (54k likes)

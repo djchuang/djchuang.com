@@ -2,16 +2,16 @@
 title: Classic Chinese Restaurant in Laguna Hills, California
 date: 2019-08-19T15:44:14Z
 description: See the menu for Classic Chinese Restaurant in Laguna Hills, California - as of August 2019
-image: https://djchuang.com/wp-content/uploads/2019/08/classicchinese-1.jpg
+image: /wp-content/uploads/2019/08/classicchinese-1.jpg
 ---
 
 Here you can see the menu for Classic Chinese Restaurant, where you can get [authentic Chinese food](https://www.yelp.com/biz/classic-chinese-restaurant-laguna-hills?hrid=kZUrzosxbZvSCtJMtaM3cg&rh_type=phrase&rh_ident=authentic_chinese_food) in South Orange County, in Laguna Niguel, without having to go to Irvine or Monterey Park; plus plenty of **free parking**! Classic Chinese has authentic dishes like [sea cucumber, or bamboo, or jelly fish](https://www.yelp.com/biz/classic-chinese-restaurant-laguna-hills?hrid=qEVBaRrlohcWevVzzkFbrw&utm_campaign=www_review_share_popup&utm_medium=copy_link&utm_source=%28direct%29).
 
 ### Classic Chinese Restaurant Menu
 
-![Classic Chinese menu for lunch specials - page 1 of 2](https://djchuang.com/wp-content/uploads/2019/08/ccr-lunch-1.jpg)
+![Classic Chinese menu for lunch specials - page 1 of 2](/wp-content/uploads/2019/08/ccr-lunch-1.jpg)
 
-![Classic Chinese menu for lunch specials - page 2 of 2](https://djchuang.com/wp-content/uploads/2019/08/ccr-lunch-2.jpg)
+![Classic Chinese menu for lunch specials - page 2 of 2](/wp-content/uploads/2019/08/ccr-lunch-2.jpg)
 
 More menu photos are posted at [yelp.com/biz\_photos/classic-chinese-restaurant-laguna-hills?tab=menu](https://www.yelp.com/biz_photos/classic-chinese-restaurant-laguna-hills?tab=menu)
 
@@ -27,7 +27,7 @@ More menu photos are posted at [yelp.com/biz\_photos/classic-chinese-restaurant-
 
 For the latest reviews about Classic Chinese Restaurant, see their Yelp page at [yelp.com/biz/classic-chinese-restaurant-laguna-hills](https://www.yelp.com/biz/classic-chinese-restaurant-laguna-hills)
 
-![](https://djchuang.com/wp-content/uploads/2019/08/classicchinese.jpg)
+![](/wp-content/uploads/2019/08/classicchinese.jpg)
 
 ### Lunch Specials at Classic Chinese
 

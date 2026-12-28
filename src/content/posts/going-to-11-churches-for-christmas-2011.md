@@ -12,7 +12,7 @@ tags:
 
 We love Christmas yes we do, we love Christmas how 'bout you? Worshiping Jesus is what Christmas is all about, and in Orange County there are many worship times serve many people. And it's even possible to worship at 11 different churches for a more fuller and wider experience of worshiping together with a wonderful variety of styles and presentations! It does take considerable planning to pull this off, though.
 
-[![](https://djchuang.com/wp-content/uploads/2011/12/4161935408_9b02a46dd9_m.jpg)](http://www.flickr.com/photos/jeffweese/4161935408/) [![](https://djchuang.com/wp-content/uploads/2011/12/76487586_502b0a064d_m.jpg)](http://www.flickr.com/photos/sis/76487586/) [![](https://djchuang.com/wp-content/uploads/2011/12/4218139301_7545aa0977_m.jpg)](http://www.flickr.com/photos/jamesbradley/4218139301/)
+[![](/wp-content/uploads/2011/12/4161935408_9b02a46dd9_m.jpg)](http://www.flickr.com/photos/jeffweese/4161935408/) [![](/wp-content/uploads/2011/12/76487586_502b0a064d_m.jpg)](http://www.flickr.com/photos/sis/76487586/) [![](/wp-content/uploads/2011/12/4218139301_7545aa0977_m.jpg)](http://www.flickr.com/photos/jamesbradley/4218139301/)
 
 To make this Christmas Tour 2011 possible, I went researching and found 19 OC churches that had special Christmas worship services, starting as early as Wednesday 12/21 all the way through Sunday 12/25. Here's the [schedule](https://docs.google.com/spreadsheet/pub?hl=en_US&hl=en_US&key=0AtEbcIuh6W3vdGxUU0g5T2l6RHNDV1BtQmx5cG5OaUE&single=true&gid=0&output=html) charted out via Google Docs' spreadsheet:
 

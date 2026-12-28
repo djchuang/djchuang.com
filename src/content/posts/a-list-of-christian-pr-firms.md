@@ -1,7 +1,7 @@
 ---
 title: a list of Christian PR firms
 date: 2023-10-10T23:05:53Z
-image: https://djchuang.com/wp-content/uploads/2023/10/11928157394_fd82c92d66_o-1.jpg
+image: /wp-content/uploads/2023/10/11928157394_fd82c92d66_o-1.jpg
 imageAlt: https://flic.kr/p/jb3VC7
 categories:
   - internet

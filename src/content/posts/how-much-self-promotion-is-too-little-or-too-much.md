@@ -9,7 +9,7 @@ tags:
 ---
 
 One issue that a freelancing independent consultant runs into is making his services known to others. For some people, especially those influenced by Asian cultural background, any mention of one's own accomplishments is considered boasting too much self-promotion. I'm one of those that's had more than my share of Asian influence, right down to my very bone and marrow.  
-[![](https://djchuang.com/wp-content/uploads/2011/04/Twitter_1302826711203-300x105.png)](http://twitter.com/djchuang/status/58673236380090368)  
+[![](/wp-content/uploads/2011/04/Twitter_1302826711203.png)](http://twitter.com/djchuang/status/58673236380090368)  
 I posted my question to twitter:
 
 > [@djchuang](http://twitter.com/djchuang/status/58673236380090368): wondering: what's the line between a consultant who self-promotes too much and not enough?

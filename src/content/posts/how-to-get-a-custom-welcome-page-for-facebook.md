@@ -7,7 +7,7 @@ tags:
   - Facebook
 ---
 
-Getting a custom welcome landing page (aka welcome tab) to invite someone to **Like a Facebook Page** has become a popular tactic for businesses and organizations to build its audience. While there is [Facebook Developer documentation](http://developers.facebook.com/) online that has a [Page Tab tutorial](http://developers.facebook.com/docs/appsonfacebook/pagetabs/), I don't find it plain and simple to use. Here are template-driven web apps for generating a custom welcome page (and asterisked ones have additional apps that integrate into Facebook page tabs): [![](https://djchuang.com/wp-content/uploads/2011/12/People-of-the-Second-Chance-290x300.png)](http://www.facebook.com/peopleofthesecondchance)
+Getting a custom welcome landing page (aka welcome tab) to invite someone to **Like a Facebook Page** has become a popular tactic for businesses and organizations to build its audience. While there is [Facebook Developer documentation](http://developers.facebook.com/) online that has a [Page Tab tutorial](http://developers.facebook.com/docs/appsonfacebook/pagetabs/), I don't find it plain and simple to use. Here are template-driven web apps for generating a custom welcome page (and asterisked ones have additional apps that integrate into Facebook page tabs): [![](/wp-content/uploads/2011/12/People-of-the-Second-Chance.png)](http://www.facebook.com/peopleofthesecondchance)
 
 -   http://www.pagemodo.com
 -   http://www.shortstack.com

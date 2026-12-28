@@ -9,13 +9,13 @@ tags:
 
 We went to a [Singaporean restaurant in Monterey Park, California](http://www.yelp.com/biz/litz-restaurant-monterey-park), because the line was too long at the more popular place voted up by Yelpers. We ordered the famous dish known as Singaporean rice noodles, and to our surprise, it was not curry yellow!
 
- [![sn4](https://djchuang.com/wp-content/uploads/2015/05/sn4-150x150.jpg)](http://www.yelp.com/biz_photos/litz-restaurant-monterey-park?select=I1fp1yDj9_UNVlFTPLgANg) 
+ [![sn4](/wp-content/uploads/2015/05/sn4.jpg)](http://www.yelp.com/biz_photos/litz-restaurant-monterey-park?select=I1fp1yDj9_UNVlFTPLgANg) 
 
- [![sn3](https://djchuang.com/wp-content/uploads/2015/05/sn3-150x150.jpg)](http://www.yelp.com/biz_photos/litz-restaurant-monterey-park?select=LJjHML-9H03_L-ZIYowMgw) 
+ [![sn3](/wp-content/uploads/2015/05/sn3.jpg)](http://www.yelp.com/biz_photos/litz-restaurant-monterey-park?select=LJjHML-9H03_L-ZIYowMgw) 
 
- [![sn2](https://djchuang.com/wp-content/uploads/2015/05/sn2-150x150.jpg)](http://www.yelp.com/biz_photos/litz-restaurant-monterey-park?select=IMLbmsMdER-_gx021vQdIA) 
+ [![sn2](/wp-content/uploads/2015/05/sn2.jpg)](http://www.yelp.com/biz_photos/litz-restaurant-monterey-park?select=IMLbmsMdER-_gx021vQdIA) 
 
- [![sn1](https://djchuang.com/wp-content/uploads/2015/05/sn1-150x150.jpg)](http://www.yelp.com/biz_photos/litz-restaurant-monterey-park?select=o454KuXl51SQXFw-rDb2OQ) 
+ [![sn1](/wp-content/uploads/2015/05/sn1.jpg)](http://www.yelp.com/biz_photos/litz-restaurant-monterey-park?select=o454KuXl51SQXFw-rDb2OQ) 
 
 The real authentic Singapore rice noodles dish that has become popular in Chinese and/or Cantonese restaurants, apparently, is not what you would get in Singapore. Here's what our investigation turned up::
 

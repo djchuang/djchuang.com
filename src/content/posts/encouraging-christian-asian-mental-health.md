@@ -2,7 +2,7 @@
 title: encouraging Christian Asian mental health
 date: 2022-09-04T17:38:54Z
 description: With the encouragement of a couple great friends, we're in process of preparing to launch a nationwide initiative under Asian American Christian Collaborative.
-image: https://djchuang.com/wp-content/uploads/2022/09/encouraging-camh-1.jpeg
+image: /wp-content/uploads/2022/09/encouraging-camh-1.jpeg
 categories:
   - Asian American
   - church

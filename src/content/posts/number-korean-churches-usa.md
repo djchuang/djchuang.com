@@ -1,7 +1,7 @@
 ---
 title: Number of Korean Churches in the USA and Canada
 date: 2014-06-02T23:32:45Z
-image: https://djchuang.com/wp-content/uploads/2014/06/kastats2012.png
+image: /wp-content/uploads/2014/06/kastats2012.png
 categories:
   - Asian American
   - church
@@ -20,7 +20,7 @@ I wanted to get some more recent numbers for Asian American churches than what I
 
 > As of 2013, there are 5,929 Korean Diaspora churches outside of Korea of which 4,233 are in the US and 476 in Canada. California is home to 1,358 churches. In SoCal (2006 study), 65% of the Korean-Americans consider themselves Protestant, 15% Catholic, and 6% Buddhist. About 40% of the Korean-American churches are Presbyterian, 17% Baptist, and 12% Methodist. (cf. [christiantoday.us](http://christiantoday.us/sub_read.html?uid=21674&section=sc154&section2) via [fb](https://www.facebook.com/groups/2492917120/permalink/10151950306842121/?stream_ref=3), based on data from koreanchurchyp.com)
 
-![kastats2012](https://djchuang.com/wp-content/uploads/2014/06/kastats2012.png)Pew Research Religion & Public Life Project's [Asian Americans: A Mosaic of Faiths](http://www.pewforum.org/2012/07/19/asian-americans-a-mosaic-of-faiths-overview/) (July 2012) [published these statistics](http://www.pewforum.org/2012/07/19/asian-americans-a-mosaic-of-faiths-religious-affiliation/) about **Korean American Christians**:
+![kastats2012](/wp-content/uploads/2014/06/kastats2012.png)Pew Research Religion & Public Life Project's [Asian Americans: A Mosaic of Faiths](http://www.pewforum.org/2012/07/19/asian-americans-a-mosaic-of-faiths-overview/) (July 2012) [published these statistics](http://www.pewforum.org/2012/07/19/asian-americans-a-mosaic-of-faiths-religious-affiliation/) about **Korean American Christians**:
 
 -   71% Christian
 -   61% Protestant

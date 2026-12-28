@@ -1,7 +1,7 @@
 ---
 title: The seduction of celebrity power
 date: 2018-03-25T14:53:35Z
-image: https://djchuang.com/wp-content/uploads/2018/03/rawpixel-617368-unsplash.jpg
+image: /wp-content/uploads/2018/03/rawpixel-617368-unsplash.jpg
 categories:
   - dialogue
 tags:

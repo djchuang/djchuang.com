@@ -2,7 +2,7 @@
 title: Check balance of iTunes card without redeeming it
 date: 2017-12-22T04:45:19Z
 description: How to check the balance of an iTunes gift card or an Apple Store gift card. Or, at least to confirm that it is activated and has value that can be redeemed. Don't want to gift a used card, right?
-image: https://djchuang.com/wp-content/uploads/2017/12/check-balance-apple-card.png
+image: /wp-content/uploads/2017/12/check-balance-apple-card.png
 categories:
   - internet
 tags:
@@ -23,11 +23,11 @@ Well, I did [contact support by email](https://support.apple.com/en-us/HT201232)
 
 I’ve reviewed the code you have provided, and found that your iTunes Gift card is active and ready to be redeemed.
 
-![](https://djchuang.com/wp-content/uploads/2017/12/email-apple-support.png)
+![](/wp-content/uploads/2017/12/email-apple-support.png)
 
 ### check balance on Apple Store Gift Card
 
 To check Apple Store Gift Card balance, this URL https://secure1.store.apple.com/shop/giftcard/balance will look it up, after you login with an apple.com or iCloud account. This only checks gift cards for Apple Store and not iTunes.  
 \[ht: [binba](https://discussions.apple.com/message/18644974#18644974)\]
 
-[![](https://djchuang.com/wp-content/uploads/2017/12/check-balance-apple-card.png)](https://secure1.store.apple.com/shop/giftcard/balance)
+[![](/wp-content/uploads/2017/12/check-balance-apple-card.png)](https://secure1.store.apple.com/shop/giftcard/balance)

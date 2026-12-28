@@ -1,7 +1,7 @@
 ---
 title: blogging in 2024, huh, what is it good for?
 date: 2024-08-01T21:19:03Z
-image: https://djchuang.com/wp-content/uploads/2024/08/justin-morgan-vbMOw4Avq9M-unsplash.jpg
+image: /wp-content/uploads/2024/08/justin-morgan-vbMOw4Avq9M-unsplash.jpg
 categories:
   - internet
   - journal

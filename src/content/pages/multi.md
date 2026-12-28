@@ -2,7 +2,7 @@
 title: multiethnic churches
 date: 2020-01-08T19:11:00Z
 description: Resources for multi-ethnic/ multi-racial churches and ministries + the open directory of multiethnic churches + how to build & grow church diversity
-image: https://djchuang.com/wp-content/uploads/2013/03/FT_14.12.04_congregationRacialMakeup1.png
+image: /wp-content/uploads/2013/03/FT_14.12.04_congregationRacialMakeup1.png
 ---
 
 **Introduction**: this resource page provides a vast collection of information to grow + build multi-ethnic/ multi-racial churches and ministries, because the Gospel is for all peoples!
@@ -12,7 +12,7 @@ image: https://djchuang.com/wp-content/uploads/2013/03/FT_14.12.04_congregationR
 
 [**Latest statistics about multiethnic churches**](http://multiethnic.church/released-new-2020-statistics-on-multiracial-churches/), as presented at the 2019 Mosaix multiethnic church conference.
 
-[![FT_14.12.04_congregationRacialMakeup1](https://djchuang.com/wp-content/uploads/2013/03/FT_14.12.04_congregationRacialMakeup1.png)](http://www.pewresearch.org/fact-tank/2014/12/08/many-u-s-congregations-are-still-racially-segregated-but-things-are-changing-2/)
+[![FT_14.12.04_congregationRacialMakeup1](/wp-content/uploads/2013/03/FT_14.12.04_congregationRacialMakeup1.png)](http://www.pewresearch.org/fact-tank/2014/12/08/many-u-s-congregations-are-still-racially-segregated-but-things-are-changing-2/)
 
 "Among Americans who attend houses of worship, the **2012** NCS results show that **20%** attend places where no single racial or ethnic group makes up at least 80% of the congregation. ... This figure has risen in recent years, from 15% in the 1998 NCS and 17% in the 2006-07 NCS." ([Many U.S. congregations are still racially segregated, but things are changing](http://www.pewresearch.org/fact-tank/2014/12/08/many-u-s-congregations-are-still-racially-segregated-but-things-are-changing-2/) - Pew Research Center)
 

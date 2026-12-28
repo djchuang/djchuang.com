@@ -2,7 +2,7 @@
 title: "How Fast the Facebook Matching Grant Runs Out on #GivingTuesday"
 date: 2017-11-28T22:55:55Z
 description: The Facebook matching fund of $$ millions adds excitement to Giving Tuesday, but it runs out very quickly. How fast? Here's the answer.
-image: https://djchuang.com/wp-content/uploads/2017/11/hand-heart-card.png
+image: /wp-content/uploads/2017/11/hand-heart-card.png
 categories:
   - generosity
   - social media
@@ -19,7 +19,7 @@ I was wondering how long that $2M matching grant from the [Gates Foundation](htt
 
 The matching grant won't likely last all day. Good news is that Facebook will waive all fees for online donations made through Facebook - *see update below*. ~~on #givingtuesday all day. That means **100%** of your donation goes to the nonprofit, instead of the usual **95%**. cf. "[Donations to US-based charitable organizations that have been approved to receive donations through Facebook Payments are assessed a 5% fee.](https://www.facebook.com/help/901370616673951)"~~ ~~In other words, Facebook donations made on #GivingTuesday get a **5%** boost. Do donors care about that? If a donor gave **$100**, does a donor care if all $100 goes to the cause, or only $95 goes to the cause and $5 goes to administrative costs? Hey, **$5 is $5**!~~
 
-![hand-heart-card](https://djchuang.com/wp-content/uploads/2017/11/hand-heart-card.png)
+![hand-heart-card](/wp-content/uploads/2017/11/hand-heart-card.png)
 
 The [announcement](https://donations.fb.com/givingtuesday/) about how fast the matching fund ran out was "unprecedented":
 
@@ -27,7 +27,7 @@ We are so inspired by how the community came together to give back this Giving T
 
 How fast was did it run out? The answer to that question is: somewhere between 10 and 15 minutes (cf. [10 minutes](https://www.facebook.com/maisan.chan/posts/10155626305265219); [15 minutes](https://www.facebook.com/nonprofits/photos/a.85612830917.95996.41130665917/10154971432800918/?type=3); the timestamp [6:07am](https://www.facebook.com/nonprofits/photos/a.85612830917.95996.41130665917/10154971432800918/?type=3) @ Nonprofits on Facebook page might be a late announcement). Supposedly last year, the matching fund lasted [a couple of hours](https://www.facebook.com/events/1942954942586261/permalink/1952746324940456/?comment_id=1952755044939584&reply_comment_id=1952755488272873&comment_tracking=%7B%22tn%22%3A%22R0%22%7D).
 
-![fb-givingtues-info](https://djchuang.com/wp-content/uploads/2017/11/fb-givingtues-info.png)
+![fb-givingtues-info](/wp-content/uploads/2017/11/fb-givingtues-info.png)
 
 Want more info? This excerpt from the [PND](http://philanthropynewsdigest.org/news/facebook-gates-to-match-up-to-2-million-for-givingtuesday) article about #GivingTuesday 2017 gives some details that nonprofit organizations and some donors would want to know:
 

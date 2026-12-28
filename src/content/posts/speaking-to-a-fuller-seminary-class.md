@@ -1,7 +1,7 @@
 ---
 title: speaking to a Fuller Seminary class
 date: 2026-02-06T06:06:53Z
-image: https://djchuang.com/wp-content/uploads/2026/02/img_4598.jpg
+image: /wp-content/uploads/2026/02/img_4598.jpg
 categories:
   - journal
   - mental health
@@ -52,4 +52,4 @@ See event website for more, at [ourflourishing.org](http://ourflourishing.org/);
 
 ---
 
-[![](https://djchuang.com/wp-content/uploads/2026/02/ourflourishing.png)](http://ourflourishing.org/)
+[![](/wp-content/uploads/2026/02/ourflourishing.png)](http://ourflourishing.org/)

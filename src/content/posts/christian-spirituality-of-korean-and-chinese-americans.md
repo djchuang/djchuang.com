@@ -1,7 +1,7 @@
 ---
 title: Christian Spirituality of Korean and Chinese Americans
 date: 2018-11-25T04:18:55Z
-image: https://djchuang.com/wp-content/uploads/2018/11/tapestry-of-grace.jpg
+image: /wp-content/uploads/2018/11/tapestry-of-grace.jpg
 categories:
   - Asian American
   - church
@@ -12,7 +12,7 @@ tags:
 
 While both Chinese Americans and Korean Americans are included under the broad umbrella grouping of Asian Americans, general differences and also similarities can be observed in how they practice their Christian faith.
 
-[![Tapestry of Grace](https://djchuang.com/wp-content/uploads/2018/11/tapestry-of-grace.jpg)](http://amzn.to/2xcITA7)
+[![Tapestry of Grace](/wp-content/uploads/2018/11/tapestry-of-grace.jpg)](http://amzn.to/2xcITA7)
 
 In Chapter 5 of [*Tapestry of Grace: Untangling the Cultural Complexities in Asian American Life and Ministry*](http://amzn.to/2xcITA7) (by Benjamin C. Shin and Sheryl Takagi Silzer), the authors carefully disclaim that their observations are broad general tendencies that may not apply to every single person of these groups.
 

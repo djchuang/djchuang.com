@@ -1,7 +1,7 @@
 ---
 title: "Origin Story: Parable of the Three Bricklayers"
 date: 2021-11-23T20:45:48Z
-image: https://djchuang.com/wp-content/uploads/2021/11/michael-jasmund-nCF8Q0McTAs-unsplash.jpg
+image: /wp-content/uploads/2021/11/michael-jasmund-nCF8Q0McTAs-unsplash.jpg
 categories:
   - internet
 tags:

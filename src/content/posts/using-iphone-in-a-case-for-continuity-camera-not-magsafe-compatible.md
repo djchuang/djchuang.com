@@ -2,7 +2,7 @@
 title: Using iPhone in a case for continuity camera, not MagSafe compatible
 date: 2024-03-09T00:28:51Z
 description: How to use continuity camera with your iPhone that has a case, by using a mount or stand, instead of MagSafe
-image: https://djchuang.com/wp-content/uploads/2024/03/Untitled-design-1.png
+image: /wp-content/uploads/2024/03/Untitled-design-1.png
 categories:
   - video
 tags:

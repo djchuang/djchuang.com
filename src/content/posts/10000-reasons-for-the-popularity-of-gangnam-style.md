@@ -1,7 +1,7 @@
 ---
 title: 10,000 reasons for the popularity of Gangnam style
 date: 2012-09-15T17:29:49Z
-image: https://djchuang.com/wp-content/uploads/2012/09/psy-gangnam-style.jpeg
+image: /wp-content/uploads/2012/09/psy-gangnam-style.jpeg
 categories:
   - journal
   - social media
@@ -9,7 +9,7 @@ categories:
 
 What's up with this crazy wild viral popularity of PSY and [Gangnam style](http://www.youtube.com/watch?v=9bZkp7q19f0)? Are millions being entertained because they're laughing **at** Psy or laughing **with**Psy? What's struck the nerve?
 
-![](https://djchuang.com/wp-content/uploads/2012/09/psy-gangnam-style-300x181.jpeg)
+![](/wp-content/uploads/2012/09/psy-gangnam-style.jpeg)
 
 First on [YouTube](http://www.youtube.com/watch?v=9bZkp7q19f0), then appearances on mainstream media on the likes of [Saturday Night Live](http://www.nbc.com/saturday-night-live/video/lids/1417085) (9/15), [TODAY](http://video.today.msnbc.msn.com/today/49031539) show (9/14), [The Ellen Show](http://www.ellentv.com/videos/0-iyieua72/) (9/10), [MTV Video Music Awards](http://www.mtv.com/news/articles/1693362/vma-2012-psy.jhtml) (9/6), has fanned the flame, and extended the bandwagon for other coat-tailing trend-followers. There's a surge of color commentaries all over social media and traditional mainstream media speculating as to why:
 

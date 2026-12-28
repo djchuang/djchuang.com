@@ -9,7 +9,7 @@ tags:
 ---
 
 There's something ugly about moralism and self-righteousness, the exhausting effort of trying to be good and to do the right thing all the time. Doing good is a good thing. This isn't to say we give up and give in to our lustful desires and "animal" instincts.  
-[![http://www.flickr.com/photos/raftwetjewell/3262032234/in/photostream/](https://djchuang.com/wp-content/uploads/2011/11/3262032234_a7d9d0092c_s.jpg)](http://www.flickr.com/photos/raftwetjewell/3262032234/in/photostream/)  
+[![http://www.flickr.com/photos/raftwetjewell/3262032234/in/photostream/](/wp-content/uploads/2011/11/3262032234_a7d9d0092c_s.jpg)](http://www.flickr.com/photos/raftwetjewell/3262032234/in/photostream/)  
 What I'm realizing as I revisit this topic is: the point isn't to try harder to be moral and to feel more badly when we fail. The point is to be more honest in acknowledging this aspect of our humanity, to humbly confess them to a few trusted others *\[ed.note: the hardest thing to do!\]*, and to freely choose to depend on God's spiritual habits to do the slow work of changing the very depths of my heart.
 
 Dr. John Coe has given these spiritual formation talks on numerous occasions, about **why we still sin when we know so much**. Hearing these talks is so freeing and liberating. During his seminary-level course, he'd take 5 lectures to unpack this thorough understanding of our heart (the core of our being: intellect, will, and desire) and its innate remnant capacity to sin. Here's several recordings for you. Those who have ears, let them hear.

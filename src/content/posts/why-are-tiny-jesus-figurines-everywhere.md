@@ -1,7 +1,7 @@
 ---
 title: why are little Jesus figurines everywhere?
 date: 2026-01-04T06:02:52Z
-image: https://djchuang.com/wp-content/uploads/2026/01/tinyjesus-oct25.jpg
+image: /wp-content/uploads/2026/01/tinyjesus-oct25.jpg
 imageAlt: Tiny Jesus figurines everywhere
 categories:
   - internet

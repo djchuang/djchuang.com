@@ -16,6 +16,6 @@ As September 2014 marked the start a new school year, [Saddleback Church](http:/
 -   [Learning My True Identity in Christ](http://saddleback.com/watch/media/learning-my-true-identity-in-christ) (1 Peter 2:9-10)
 -   [Set Free from Me](http://saddleback.com/watch/media/set-free-from-me) (aka Winning the Battle Inside Me) (Romans 8:1-39)
 
-[![](https://djchuang.com/wp-content/uploads/2014/09/14806-2800x7802800x780_thebest-scaled.jpg)](http://saddleback.com/watch/media/series/2269/The-Best-Messages)
+[![](/wp-content/uploads/2014/09/14806-2800x7802800x780_thebest-scaled.jpg)](http://saddleback.com/watch/media/series/2269/The-Best-Messages)
 
 If you're local to one of Saddleback's many [locations](http://saddleback.com/visit/locations), this is a great opportunity to experience the community at Saddleback Church. If you're not local, you can participate by watching [Saddleback Church's Online Campus](http://saddleback.com/online) on-demand any time.

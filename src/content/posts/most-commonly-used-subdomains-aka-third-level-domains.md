@@ -60,7 +60,7 @@ Other ways to use subdomains:
 -   videos.example.website
 -   lists.example.website
 
-![domainame](https://djchuang.com/wp-content/uploads/2015/04/domainame.gif)
+![domainame](/wp-content/uploads/2015/04/domainame.gif)
 
 As illustrated in this diagram, technically, "www" is a third-level domain, and the second-level domain is part of a domain name "before the dot" and the top-level domain is the suffix or extension to the "right of the dot." What's usually called a domain name, generically, most often refers to both the second-level domain and the top-level domain. In mathematical notation, then, **domain name** = **second-level domain** + **top-level domain**.
 

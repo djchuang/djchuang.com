@@ -17,7 +17,7 @@ Getting a meaningful and memorable .CHURCH domain name is only part of the equat
 
 [See the list on list.ly](https://list.ly/list/RdQ)
 
-![dotchurch](https://djchuang.com/wp-content/uploads/2014/09/fbcdallas2.jpg)
+![dotchurch](/wp-content/uploads/2014/09/fbcdallas2.jpg)
 
 The concept called "first mover" used to be an advantage. In our 21st century today, the low entry barrier in this instant digital publishing world means second-movers and late-comers can learn from those who've launched first, and leap-frog past the first-movers by being **nimble** and **agile** to develop something better fairly quickly. In other words, the first movers might have a head start, but it's easier than ever for others to catch up.
 

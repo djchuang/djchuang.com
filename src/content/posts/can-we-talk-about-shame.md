@@ -1,7 +1,7 @@
 ---
 title: Can we talk about shame?
 date: 2018-02-04T05:08:45Z
-image: https://djchuang.com/wp-content/uploads/2018/02/erasing-shame.jpg
+image: /wp-content/uploads/2018/02/erasing-shame.jpg
 categories:
   - Asian American
   - dialogue
@@ -11,7 +11,7 @@ tags:
 
 Yes, we have launched a podcast called [Erasing Shame](http://eraaingshame.com) where we will have honest talk for healthy living—emotionally, relationally, mentally, and personally. DJ Chuang and Eunice Lee will co-host Season 1 together.
 
-[![erasing shame](https://djchuang.com/wp-content/uploads/2018/02/erasing-shame.jpg)](http://erasingshame.com)
+[![erasing shame](/wp-content/uploads/2018/02/erasing-shame.jpg)](http://erasingshame.com)
 
 I'm particular grateful for Eunice making time to do this podcast together, because the topic of shame is so big, what resources we have currently isn't quite enough to alleviate the stigma over issues of mental illness, certain diseases, imperfections, generational and cultural and racial tensions, and many more aspects to be unearthed and revealed to be healed.
 

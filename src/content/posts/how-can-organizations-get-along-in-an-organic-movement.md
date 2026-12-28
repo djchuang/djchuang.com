@@ -7,7 +7,7 @@ categories:
 
 There's something about a movement that attracts attention, people and/or media and/or whatever. Some more than others. There's the Tea Party movement.. Occupy movement.. Arab Spring movement.. movements can be social, political, even religious.
 
-![](https://djchuang.com/wp-content/uploads/2012/02/cause-movement-300x287.png)
+![](/wp-content/uploads/2012/02/cause-movement.png)
 
 Some people have a degree of uneasiness with calling something that's orchestrated by an organization as a movement, insinuating that a movement is more pure or more real if it is entirely organic and no one person or no one organization can be pin-pointed as the starting point of the phenomena occurring. Yes, there's something more interesting about the organic thing, the random and uncontrolled.
 

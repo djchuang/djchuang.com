@@ -2,7 +2,7 @@
 title: When Words Change Someone and You Don't Even Know It
 date: 2020-02-17T04:18:53Z
 description: listen to this John Townsend story about a throw away comment that changes the trajectory of someone's life in a short elevator ride
-image: https://djchuang.com/wp-content/uploads/2020/02/drtownsend-screencap-e1581913951997-1.png
+image: /wp-content/uploads/2020/02/drtownsend-screencap-e1581913951997-1.png
 categories:
   - journal
 tags:

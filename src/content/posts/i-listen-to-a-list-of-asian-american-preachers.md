@@ -1,7 +1,7 @@
 ---
 title: I listen to a list of Asian American preachers 2026
 date: 2026-12-09T23:10:23Z
-image: https://djchuang.com/wp-content/uploads/2026/12/Gemini_Generated_Image_y7nvloy7nvloy7nv.jpeg
+image: /wp-content/uploads/2026/12/Gemini_Generated_Image_y7nvloy7nvloy7nv.jpeg
 categories:
   - Asian American
   - church
@@ -26,7 +26,7 @@ This is a list of some preachers I listen to regularly on Spotify, in no particu
 
 ### Outreach Magazine Covers with Asian Americans
 
-[![](https://djchuang.com/wp-content/uploads/2026/12/Gemini_Generated_Image_y7nvloy7nvloy7nv.jpeg)](https://outreachmagazine.com/)
+[![](/wp-content/uploads/2026/12/Gemini_Generated_Image_y7nvloy7nvloy7nv.jpeg)](https://outreachmagazine.com/)
 
 Though I don't know the selection process of who gets their face on the cover of [Outreach Magazine](https://outreachmagazine.com/), I did notice these covers with Asian American speakers, women and men.
 

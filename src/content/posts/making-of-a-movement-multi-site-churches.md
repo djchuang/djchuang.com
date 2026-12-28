@@ -16,4 +16,4 @@ One of the most significant movements in recent church history is an (organized)
 What stood out for you on the video, regarding the essential ingredients for accelerating a movement? Are you eager to start a movement? Add a comment --
 
 Tech note: apologies for the quality of the recorded video, but the content was too good to just discard. I think we were both on wifi (wireless internet) connections, so that made for less than optimal conditions.  
-[![](https://djchuang.com/wp-content/uploads/2012/10/0310270154.jpg)](http://amzn.to/2hu9gM7) [![](https://djchuang.com/wp-content/uploads/2012/10/0310293944.jpg)](http://amzn.to/2iYaPlT)
+[![](/wp-content/uploads/2012/10/0310270154.jpg)](http://amzn.to/2hu9gM7) [![](/wp-content/uploads/2012/10/0310293944.jpg)](http://amzn.to/2iYaPlT)

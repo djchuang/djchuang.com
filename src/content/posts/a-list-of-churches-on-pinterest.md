@@ -7,7 +7,7 @@ categories:
 ---
 
 While there are articles ([here](http://www.godvertiser.com/2012/03/20/pinterest-in-church-marketing/), [here](http://www.churchmarketingsucks.com/2012/02/churches-reaching-out-with-pinterest/), [here](http://churchjuice.com/blog/pinterest-for-churches-part-1-the-basics/), [here](http://mediaoutreach.com/2012/04/can-your-church-use-pinterest/), there) that give great ideas for how a church could be using [Pinterest](http://pinterest.com), right now it's kinda elusive to find churches **actually** actively using **Pinterest**.  
-[![](https://djchuang.com/wp-content/uploads/2012/05/Logo.png)](http://pinterest.com/djchuang/)  
+[![](/wp-content/uploads/2012/05/Logo.png)](http://pinterest.com/djchuang/)  
 Aside: I myself have [624 pins](http://pinterest.com/djchuang/) and my dear wife has over [2,127 pins](http://pinterest.com/rachellewchuang/).
 
 Here's a list of churches on Pinterest I'd found, with a current count of pins when this list was compiled (please do add more) ::
@@ -28,6 +28,6 @@ http://pinterest.com/gopcmodesto/ (1 pin)
 
 At the moment, Pinterest is **invite-only**. Add a comment and I'd be more than happy to give you an invite.
 
-[![](https://djchuang.com/wp-content/uploads/2012/05/follow-me-on-pinterest-button.png)](http://pinterest.com/djchuang/)
+[![](/wp-content/uploads/2012/05/follow-me-on-pinterest-button.png)](http://pinterest.com/djchuang/)
 
-[![](https://djchuang.com/wp-content/uploads/2012/05/my-pinterest.jpg)](http://pinterest.com/djchuang/)
+[![](/wp-content/uploads/2012/05/my-pinterest.jpg)](http://pinterest.com/djchuang/)

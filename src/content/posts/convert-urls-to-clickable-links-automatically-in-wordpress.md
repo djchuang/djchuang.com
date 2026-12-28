@@ -1,7 +1,7 @@
 ---
 title: Convert URLs to Clickable Links Automatically in WordPress
 date: 2023-07-01T02:00:48Z
-image: https://djchuang.com/wp-content/uploads/2023/06/laptop-editor-screen-1.jpeg
+image: /wp-content/uploads/2023/06/laptop-editor-screen-1.jpeg
 categories:
   - internet
 tags:

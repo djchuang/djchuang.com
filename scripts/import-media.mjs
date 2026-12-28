@@ -16,25 +16,39 @@ const files = (await readdir('src/content', { recursive: true })).filter((f) => 
 const paths = new Set();
 for (const f of files) for (const [, p] of (await readFile(f, 'utf8')).matchAll(REMOTE)) paths.add(p);
 
-const have = new Set();
+// Hosts and GitHub reject or struggle with very large files (Cloudflare Pages stops at 25 MB).
+const MAX = 20e6;
+const have = new Map(); // address in the content -> address of the copy
 const failed = [];
 const queue = [...paths];
 let bytes = 0;
+async function copy(p) {
+  const to = join('public', decodeURIComponent(p));
+  if (!to.startsWith('public/')) throw new Error('unsafe path');
+  if (!(await stat(to).catch(() => null))) {
+    const res = await fetch('https://djchuang.com' + p);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (/text\/html/.test(res.headers.get('content-type') ?? '')) throw new Error('got a web page, not a file');
+    const size = Number(res.headers.get('content-length'));
+    if (size > MAX) {
+      await res.body.cancel();
+      throw new Error(`too large (${(size / 1e6).toFixed(0)} MB)`);
+    }
+    await mkdir(dirname(to), { recursive: true });
+    await pipeline(Readable.fromWeb(res.body), createWriteStream(to + '.part'));
+    await rename(to + '.part', to);
+  }
+  bytes += (await stat(to)).size;
+}
 async function worker() {
   for (let p; (p = queue.pop()); ) {
-    const to = join('public', decodeURIComponent(p));
+    // WordPress loses resized copies (name-300x200.jpg) more often than originals, so fall back to those.
+    const original = p.replace(/-\d+x\d+(?=\.\w+$)/, '');
     try {
-      if (!to.startsWith('public/')) throw new Error('unsafe path');
-      if (!(await stat(to).catch(() => null))) {
-        const res = await fetch('https://djchuang.com' + p);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        if (/text\/html/.test(res.headers.get('content-type') ?? '')) throw new Error('got a web page, not a file');
-        await mkdir(dirname(to), { recursive: true });
-        await pipeline(Readable.fromWeb(res.body), createWriteStream(to + '.part'));
-        await rename(to + '.part', to);
-      }
-      bytes += (await stat(to)).size;
-      have.add(p);
+      await copy(p).then(() => have.set(p, p), (e) => {
+        if (original === p || !/HTTP 404/.test(e.message)) throw e;
+        return copy(original).then(() => have.set(p, original));
+      });
     } catch (e) {
       failed.push(`${p}: ${e.cause?.message ?? e.message}`);
     }
@@ -44,7 +58,7 @@ await Promise.all(Array.from({ length: 6 }, worker));
 
 for (const f of files) {
   const before = await readFile(f, 'utf8');
-  const after = before.replace(REMOTE, (url, p) => (have.has(p) ? p : url));
+  const after = before.replace(REMOTE, (url, p) => have.get(p) ?? url);
   if (after !== before) await writeFile(f, after);
 }
 console.log(`${have.size} of ${paths.size} files copied (${(bytes / 1e6).toFixed(1)} MB)`);

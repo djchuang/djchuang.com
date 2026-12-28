@@ -11,7 +11,7 @@ tags:
 ---
 
 Found this set of 5 questions in my inbox from a new visitor to my [website / blog](/).  
-![via http://dimland.blogspot.com/2011/04/dimland-radio-4-16-11-show-notes.html](https://djchuang.com/wp-content/uploads/2011/07/WeigtingApplesAndOranges_3-300x225.jpg)
+![via http://dimland.blogspot.com/2011/04/dimland-radio-4-16-11-show-notes.html](/wp-content/uploads/2011/07/WeigtingApplesAndOranges_3.jpg)
 
 > I have few questions that I would like to ask:  
 > 1\. Who is your primary audience for the website?  

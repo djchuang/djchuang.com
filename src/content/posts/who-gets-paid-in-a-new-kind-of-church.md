@@ -9,7 +9,7 @@ tags:
 
 The recurring question of the times in 21st century America is: "What is the church?"
 
-My flight is cancelled. That gives me time to blog. As I'm trying to get to Orlando for a couple of days at [Exponential Conference](http://exponentialconference.com/) with 4,000 other church leaders getting invigorated about church planting, there'll be quite the mix of questions in its partnership with the Verge Network, where the conversation will veer towards more about being the church, and that typically looks different than a weekly worship gathering.![exponential](https://djchuang.com/wp-content/uploads/2011/04/exve.png)
+My flight is cancelled. That gives me time to blog. As I'm trying to get to Orlando for a couple of days at [Exponential Conference](http://exponentialconference.com/) with 4,000 other church leaders getting invigorated about church planting, there'll be quite the mix of questions in its partnership with the Verge Network, where the conversation will veer towards more about being the church, and that typically looks different than a weekly worship gathering.![exponential](/wp-content/uploads/2011/04/exve.png)
 
 One question in the rethinking church subtext that's rarely ever discussed is: if the church isn't about the weekly worship gathering, who gets paid? (And, along with that, what kind of buildings are needed?) On the one hand, ministers who are doing the work of pastoring can be paid and deserve it. In, he Apostle Paul explained that laborers deserve to get paid, but he decided to not exercise those rights. (cf. [1 Cor 9:13-17](http://bible.us/1Cor9.13.ESV))
 

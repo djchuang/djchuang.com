@@ -2,7 +2,7 @@
 title: Multilingual Churches with Multiple Languages
 date: 2013-03-27T15:09:31Z
 description: Churches are adapting to serving a multicultural global village with worship services and ministries in multiple languages to reach more people.
-image: https://djchuang.com/wp-content/uploads/2019/12/75336281_10218192356619105_3739473611962974208_o-1.jpg
+image: /wp-content/uploads/2019/12/75336281_10218192356619105_3739473611962974208_o-1.jpg
 categories:
   - church
   - multiethnic

@@ -1,7 +1,7 @@
 ---
 title: How much sleep do you need?
 date: 2018-03-13T17:42:02Z
-image: https://djchuang.com/wp-content/uploads/2018/03/patrick-tomasso-406271-unsplash.jpg
+image: /wp-content/uploads/2018/03/patrick-tomasso-406271-unsplash.jpg
 categories:
   - journal
 tags:

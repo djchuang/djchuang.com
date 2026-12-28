@@ -2,7 +2,7 @@
 title: What can we learn from Pastor Rick Warren's succession process?
 date: 2022-06-03T22:18:45Z
 description: Pastor Rick Warren announced his intentions to retire from Saddleback Church and found his successor a year later, Pastor Andy Wood. What can we learn?
-image: https://djchuang.com/wp-content/uploads/2022/06/img_1033-e1654310138641-1.jpg
+image: /wp-content/uploads/2022/06/img_1033-e1654310138641-1.jpg
 categories:
   - church
 tags:

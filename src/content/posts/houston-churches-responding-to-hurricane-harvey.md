@@ -1,7 +1,7 @@
 ---
 title: Houston Churches Responding to Hurricane Harvey
 date: 2017-08-29T18:12:33Z
-image: https://djchuang.com/wp-content/uploads/2017/08/21167706_10154526967220666_7722529078968679439_o.jpg
+image: /wp-content/uploads/2017/08/21167706_10154526967220666_7722529078968679439_o.jpg
 categories:
   - church
 tags:
@@ -51,7 +51,7 @@ Help keep this list updated by adding a comment or [contacting](/contact/).
 
 ## Best Social Media Updates
 
-[![](https://djchuang.com/wp-content/uploads/2017/08/21167706_10154526967220666_7722529078968679439_o-1024x512.jpg)](https://www.facebook.com/GreggMatte/)
+[![](/wp-content/uploads/2017/08/21167706_10154526967220666_7722529078968679439_o.jpg)](https://www.facebook.com/GreggMatte/)
 
 ## Articles about churches helping with disaster relief
 

@@ -2,7 +2,7 @@
 title: Where Asian American Pastors Can Get Coaching
 date: 2018-02-23T19:45:38Z
 description: You have choices for coaching cohorts as Asian American pastors; coaching helps you to grow your effectiveness as pastors, church leaders, church planters, spiritually, relationally and personally.
-image: https://djchuang.com/wp-content/uploads/2016/02/12642838_10153483888083915_1162811155918126953_n.jpg
+image: /wp-content/uploads/2016/02/12642838_10153483888083915_1162811155918126953_n.jpg
 categories:
   - Asian American
 tags:

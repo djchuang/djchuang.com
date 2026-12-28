@@ -1,7 +1,7 @@
 ---
 title: Asian American Sermons on Shame
 date: 2018-10-20T04:51:34Z
-image: https://djchuang.com/wp-content/uploads/2018/10/Screen-Shot-2018-10-19-at-9.53.53-PM.png
+image: /wp-content/uploads/2018/10/Screen-Shot-2018-10-19-at-9.53.53-PM.png
 categories:
   - Asian American
   - church

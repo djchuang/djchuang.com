@@ -1,14 +1,14 @@
 ---
 title: Does Eddie Huang Represent Asian Americans?
 date: 2015-01-17T21:25:13Z
-image: https://djchuang.com/wp-content/uploads/2015/01/fobbook.jpg
+image: /wp-content/uploads/2015/01/fobbook.jpg
 categories:
   - Asian American
 tags:
   - celebrity
 ---
 
-So there's this guy Eddie Huang getting a lot of buzz in mainstream media, a part of the machinery to promote the new ABC television show, **[Fresh Off the Boat](http://abc.go.com/shows/fresh-off-the-boat)**, coming on air in Feburary 2015. [Eddie Huang](http://en.wikipedia.org/wiki/Eddie_Huang) authored his memoirs in [Fresh Off the Boat](http://www.amazon.com/gp/product/0812983351/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0812983351&linkCode=as2&tag=djchuang&linkId=BTEG42JPZBDYGWL3), a national bestselling book. And the book is the inspiration and source material for the sitcom television show, just to connect all the dots there for ya.[![fobbook](https://djchuang.com/wp-content/uploads/2015/01/fobbook.jpg)](http://www.amazon.com/gp/product/0812983351/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0812983351&linkCode=as2&tag=djchuang&linkId=BTEG42JPZBDYGWL3)
+So there's this guy Eddie Huang getting a lot of buzz in mainstream media, a part of the machinery to promote the new ABC television show, **[Fresh Off the Boat](http://abc.go.com/shows/fresh-off-the-boat)**, coming on air in Feburary 2015. [Eddie Huang](http://en.wikipedia.org/wiki/Eddie_Huang) authored his memoirs in [Fresh Off the Boat](http://www.amazon.com/gp/product/0812983351/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0812983351&linkCode=as2&tag=djchuang&linkId=BTEG42JPZBDYGWL3), a national bestselling book. And the book is the inspiration and source material for the sitcom television show, just to connect all the dots there for ya.[![fobbook](/wp-content/uploads/2015/01/fobbook.jpg)](http://www.amazon.com/gp/product/0812983351/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0812983351&linkCode=as2&tag=djchuang&linkId=BTEG42JPZBDYGWL3)
 
 Since the Fresh Off the Boat sitcom hasn't run yet, there's no telling how different or similar it will be to Margaret Cho's 1994 [All American Girl](http://en.wikipedia.org/wiki/All-American_Girl_%281994_TV_series%29) sitcom, other than both were produced for ABC broadcast television, and both of the main characters have had standup comedy stints. And, some people might say they're both loud and opinionated. Some uncomfortableness is already starting to stir among the mainstream chatter. How far have we come in 20 years? Not very far, as you can see from this opening excerpt from [‘Fresh Off The Boat’s Eddie Huang Stirs Pot Vigorously To Plug Show – TCA](http://deadline.com/2015/01/fresh-off-the-boat-creator-stirs-pot-vigorously-to-plug-show-tca-1201349469/)  by Lisa de Moraes (Deadline) —
 

@@ -2,7 +2,7 @@
 title: Asian American Pastors on Megachurch Staff
 date: 2015-06-02T04:41:27Z
 description: Churches intent on reaching as many people as possible, like megachurches, some are staffing up with BIPOC pastors like Asian Americans
-image: https://djchuang.com/wp-content/uploads/2015/06/Saddleback-Church-Staff-740x416.jpg
+image: /wp-content/uploads/2015/06/Saddleback-Church-Staff-740x416.jpg
 categories:
   - Asian American
   - church

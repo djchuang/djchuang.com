@@ -27,4 +27,4 @@ Quite a long run for these preachers with fruitful ministries. There's something
 
 BTW, the late [Rev. Noah Smith was oldest practicing preacher in America](http://www.christianpost.com/news/americas-oldest-practicing-preacher-bids-good-night-then-dies-peacefully-at-107-146754/) until September 2015 when he died at 107.
 
-[![Succession-Facts-FINAL](https://djchuang.com/wp-content/uploads/2016/01/Succession-Facts-FINAL.png)](http://leadnet.org/infographic-every-pastor-is-an-interim-pastor-even-if-youre-there-30-years/)
+[![Succession-Facts-FINAL](/wp-content/uploads/2016/01/Succession-Facts-FINAL.png)](http://leadnet.org/infographic-every-pastor-is-an-interim-pastor-even-if-youre-there-30-years/)

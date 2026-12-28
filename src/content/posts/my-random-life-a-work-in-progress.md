@@ -1,14 +1,14 @@
 ---
 title: "My Random Life: A Work In Progress"
 date: 2012-05-08T03:43:38Z
-image: https://djchuang.com/wp-content/uploads/2012/05/14082517_6c1e.jpg
+image: /wp-content/uploads/2012/05/14082517_6c1e.jpg
 categories:
   - journal
 ---
 
 I'm authoring a book about episodes in my life and **thought I'd share the work in progress while it's in progress**. The idea of the book is to honestly share about (some of the) **struggles** in my life in a **transparent** and **vulnerable** way so that people, especially **Asian Americans**, can know that they're not alone in their struggles. I also intend for this to be an example of how to **come out from hiding behind shame** and to finding courage to be vulnerable, getting healing, and helping others.
 
-[![](https://djchuang.com/wp-content/uploads/2012/05/14082517_6c1e.jpg)](http://www.amazon.com/dp/B0080ZN5B8/ref=nosim?tag=djchuang&linkCode=sb1&camp=212353&creative=380549)
+[![](/wp-content/uploads/2012/05/14082517_6c1e.jpg)](http://www.amazon.com/dp/B0080ZN5B8/ref=nosim?tag=djchuang&linkCode=sb1&camp=212353&creative=380549)
 
 Though I wasn't able to list it on Amazon as a free ebook (but I did list [my eBook](http://www.amazon.com/dp/B0080ZN5B8/ref=nosim?tag=djchuang&linkCode=sb1&camp=212353&creative=380549) there for [easier download](http://www.amazon.com/dp/B0080ZN5B8/ref=nosim?tag=djchuang&linkCode=sb1&camp=212353&creative=380549)), I can post it here as a [free download](http://smashwords.com/books/view/159237).
 

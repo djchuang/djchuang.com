@@ -1,7 +1,7 @@
 ---
 title: top 10 insights about Asian American churches
 date: 2025-12-20T22:27:40Z
-image: https://djchuang.com/wp-content/uploads/2013/11/34712-1.jpg
+image: /wp-content/uploads/2013/11/34712-1.jpg
 categories:
   - Asian American
   - church

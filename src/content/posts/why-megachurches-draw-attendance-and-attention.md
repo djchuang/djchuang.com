@@ -1,7 +1,7 @@
 ---
 title: why Megachurches draw attendance and attention
 date: 2012-08-29T15:30:29Z
-image: https://djchuang.com/wp-content/uploads/2019/09/pexels-1615788-1.jpg
+image: /wp-content/uploads/2019/09/pexels-1615788-1.jpg
 categories:
   - church
 tags:

@@ -9,7 +9,7 @@ tags:
 
 Too often I'm finding podcasts that only have an iTunes feed, and neglecting the significant numbers of people using Android and non-iOS devices and/or don't have iTunes installed on the desktop (and don't want to).
 
-![podcasts](https://djchuang.com/wp-content/uploads/2013/08/Screenshot_091013_022743_PM-170x300.jpg)**Hey podcasters**, please post **both** the iTunes feed **and** the RSS feed for all your listeners; maximize your listening audience size and increase it by [24.9%](#androidstats)!
+![podcasts](/wp-content/uploads/2013/08/Screenshot_091013_022743_PM.jpg)**Hey podcasters**, please post **both** the iTunes feed **and** the RSS feed for all your listeners; maximize your listening audience size and increase it by [24.9%](#androidstats)!
 
 Yet all is not lost! Underneath every iTunes podcast feed link is embedded a simple RSS feed! There are 3 ways to get at that:
 

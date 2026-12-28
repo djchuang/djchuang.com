@@ -2,7 +2,7 @@
 title: Consulting Services
 date: 2026-04-18T21:09:57Z
 description: DJ Chuang is a strategy consultant with over 20 years of experience in developing digital strategies and effective team workflow for businesses, nonprofits and churches, accruing a reputation for pioneering innovations, developing effective resource, and strategically connecting people.
-image: https://djchuang.com/wp-content/uploads/2022/03/djchuang-on-yellow2-1.jpg
+image: /wp-content/uploads/2022/03/djchuang-on-yellow2-1.jpg
 imageAlt: DJ Chuang
 ---
 

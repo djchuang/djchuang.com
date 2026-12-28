@@ -1,7 +1,7 @@
 ---
 title: a list of Asian American church consultants
 date: 2026-04-18T19:11:00Z
-image: https://djchuang.com/wp-content/uploads/2026/04/Gemini_Generated_Image_tliofmtliofmtlio-scaled.png
+image: /wp-content/uploads/2026/04/Gemini_Generated_Image_tliofmtliofmtlio-scaled.png
 imageAlt: Asian American church consultants
 categories:
   - Asian American

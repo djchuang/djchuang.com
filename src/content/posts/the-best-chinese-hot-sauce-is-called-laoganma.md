@@ -1,7 +1,7 @@
 ---
 title: The best Chinese hot sauce is called Laoganma
 date: 2012-07-13T03:12:03Z
-image: https://djchuang.com/wp-content/uploads/2012/07/CameraZOOM-20120712193049094.jpg
+image: /wp-content/uploads/2012/07/CameraZOOM-20120712193049094.jpg
 categories:
   - journal
 tags:

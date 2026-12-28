@@ -1,7 +1,7 @@
 ---
 title: There was a blog for Asian American Christian voices
 date: 2018-11-30T15:34:00Z
-image: https://djchuang.com/wp-content/uploads/2018/11/Screenshot-2024-09-30-at-10.45.24 AM.png
+image: /wp-content/uploads/2018/11/Screenshot-2024-09-30-at-10.45.24%E2%80%AFAM.png
 categories:
   - Asian American
   - church

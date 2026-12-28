@@ -31,8 +31,8 @@ Recipe: [Chilled sour plum infusion with osmanthus blossoms](http://carolynjphil
 
 A pre-bottled version of #suanmeitang otc as Gudao Plum Drink.
 
-![suanmeitang-bottle](https://djchuang.com/wp-content/uploads/2016/08/suanmeitang-bottle.jpg)
+![suanmeitang-bottle](/wp-content/uploads/2016/08/suanmeitang-bottle.jpg)
 
-![CZxn9HJWYAAZMVe](https://djchuang.com/wp-content/uploads/2016/08/CZxn9HJWYAAZMVe.jpg)
+![CZxn9HJWYAAZMVe](/wp-content/uploads/2016/08/CZxn9HJWYAAZMVe.jpg)
 
 *(photo credit: [@chinadotcom\_en](https://twitter.com/chinadotcom_en/status/692542743948742656))*

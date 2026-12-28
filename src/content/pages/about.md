@@ -10,7 +10,7 @@ Welcome to [djchuang.com](/), where I've been blogging since 1999. I love to fin
 
 My name is DJ Chuang, and I work as a freelance digital strategy consultant. With over 20+ years of experience working with individuals and organizations, I bring together ideas, resources, and connections that help you find breakthrough in your particular context using current innovations, digital technologies, and relational equity. [Contact me](/contact/) to discuss how I can help you with developing breakthrough ideas, digital strategies, speaking and training.
 
-![DJ Chuang](https://djchuang.com/wp-content/uploads/2024/07/djchuang-2025-sq800.jpg)
+![DJ Chuang](/wp-content/uploads/2024/07/djchuang-2025-sq800.jpg)
 
 ### bio (full version)
 
@@ -44,13 +44,13 @@ DJ is the program director of [Christian Asian Mental Health](https://camh.netwo
 
 [Press Mentions on Mainstream Media](/about/press/)—including PBS, NBC News, Los Angeles Times, OC Register, Christian Post, NPR, Christianity Today
 
-![](https://djchuang.com/wp-content/uploads/2014/08/ocregister2014.png)
+![](/wp-content/uploads/2014/08/ocregister2014.png)
 
-![](https://djchuang.com/wp-content/uploads/2024/08/pbs-logo.jpg)
+![](/wp-content/uploads/2024/08/pbs-logo.jpg)
 
-![](https://djchuang.com/wp-content/uploads/2024/08/latimes-logo.png)
+![](/wp-content/uploads/2024/08/latimes-logo.png)
 
-![](https://djchuang.com/wp-content/uploads/2024/08/nbcnews400p-245x245.png)
+![](/wp-content/uploads/2024/08/nbcnews400p-245x245.png)
 
 ---
 

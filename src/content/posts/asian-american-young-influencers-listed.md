@@ -1,7 +1,7 @@
 ---
 title: Christian Asian American Young Influencers List
 date: 2015-11-03T15:31:21Z
-image: https://djchuang.com/wp-content/uploads/2015/11/1440076157340.png
+image: /wp-content/uploads/2015/11/1440076157340.png
 categories:
   - Asian American
 tags:

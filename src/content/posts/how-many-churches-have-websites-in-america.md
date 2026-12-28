@@ -1,7 +1,7 @@
 ---
 title: How many churches have websites in America
 date: 2011-12-19T15:47:27Z
-image: https://djchuang.com/wp-content/uploads/2018/09/elcerrito.png
+image: /wp-content/uploads/2018/09/elcerrito.png
 categories:
   - church
   - internet

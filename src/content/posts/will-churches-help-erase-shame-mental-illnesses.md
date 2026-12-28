@@ -1,7 +1,7 @@
 ---
 title: Will churches help to erase shame about mental illnesses?
 date: 2014-04-01T16:52:15Z
-image: https://djchuang.com/wp-content/uploads/2014/04/church-mental-health-39132-1.webp
+image: /wp-content/uploads/2014/04/church-mental-health-39132-1.webp
 categories:
   - church
   - mental health

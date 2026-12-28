@@ -1,7 +1,7 @@
 ---
 title: Where is God when good people hurt?
 date: 2013-07-14T18:00:39Z
-image: https://djchuang.com/wp-content/uploads/2013/07/1004406_10152885623375317_1148996213_n.jpg
+image: /wp-content/uploads/2013/07/1004406_10152885623375317_1148996213_n.jpg
 categories:
   - dialogue
   - journal
@@ -15,7 +15,7 @@ The message was very well received, I think. The sermon was translated live side
 
 <iframe src="https://creators.spotify.com/pod/profile/djchuang/embed/episodes/Where-is-God-when-good-people-hurt-e361jhr/a-ac2opk7" title="Embedded content" height="102" loading="lazy" allowfullscreen></iframe>
 
-![preached](https://djchuang.com/wp-content/uploads/2013/07/1004406_10152885623375317_1148996213_n.jpg)
+![preached](/wp-content/uploads/2013/07/1004406_10152885623375317_1148996213_n.jpg)
 
 Very grateful for the opportunity and the receptiveness. What I experienced was just how much emotion is under the surface for my kin among the Chinese/Asian people, but it's too often unexpressed and suppressed, so when there is an inviting and safe opportunity to begin exploring those feelings, it can be a rather surprising and even disorienting experience. That's how I interpreted how the emcee (aka moderator) described it as he shared some closing words to wrap up the worship service. And also personally very touched by the kind words of introduction from my friend Paul Wang Jr. who serves as English Pastor there.
 

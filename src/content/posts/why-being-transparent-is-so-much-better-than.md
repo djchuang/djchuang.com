@@ -1,7 +1,7 @@
 ---
 title: why being transparent is so much better than
 date: 2026-05-25T21:50:20Z
-image: https://djchuang.com/wp-content/uploads/2026/05/pexels-photo-14082556.jpeg
+image: /wp-content/uploads/2026/05/pexels-photo-14082556.jpeg
 imageAlt: clear glass in close up photography
 categories:
   - journal

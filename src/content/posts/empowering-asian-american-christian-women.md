@@ -2,7 +2,7 @@
 title: empowering Asian American Christian women
 date: 2023-10-25T03:32:59Z
 description: Several efforts are doing great things to empower Asian American Christian women in many ways, like in the area of leadership development, developing their voices, forming communities, and so on.
-image: https://djchuang.com/wp-content/uploads/2023/10/Untitled-design-1.png
+image: /wp-content/uploads/2023/10/Untitled-design-1.png
 categories:
   - Asian American
 tags:

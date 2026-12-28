@@ -1,7 +1,7 @@
 ---
 title: Top Churches and Pastors on YouTube
 date: 2022-02-08T05:26:13Z
-image: https://djchuang.com/wp-content/uploads/2022/02/Screen-Shot-2022-02-07-at-10.07.10-PM-1.png
+image: /wp-content/uploads/2022/02/Screen-Shot-2022-02-07-at-10.07.10-PM-1.png
 imageAlt: YouTube channel
 categories:
   - church

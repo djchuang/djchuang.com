@@ -1,7 +1,7 @@
 ---
 title: What's Next in Church Innnovations
 date: 2012-05-01T15:38:01Z
-image: https://djchuang.com/wp-content/uploads/2012/04/lnwhatsnext.jpg
+image: /wp-content/uploads/2012/04/lnwhatsnext.jpg
 categories:
   - church
 tags:
@@ -9,7 +9,7 @@ tags:
 ---
 
 "[What's Next? A Look Over the Next Hill for Innovative Churches and Their Leaders](http://www.amazon.com/gp/product/B007SXM6H2/ref=as_li_ss_tl?ie=UTF8&tag=djchuang&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007SXM6H2)" is a new mini-book by [Dave Travis](http://twitter.com/davetravis) of [Leadership Network](http://leadnet.org). The book appears to be a report or white paper that was written to inform **executive-type leaders** of larger churches and that same kind of intel' is now being made available to the public. And this kind of **insider info** may well be a glimpse of things to come, in some way like a self-fulfilling prophecy. I was very **eager** to read this 64-pager (print edition) and devoured it all in **1 sitting**.  
-[![](https://djchuang.com/wp-content/uploads/2012/04/lnwhatsnext.jpg)](http://www.amazon.com/gp/product/B007SXM6H2/ref=as_li_ss_tl?ie=UTF8&tag=djchuang&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007SXM6H2)
+[![](/wp-content/uploads/2012/04/lnwhatsnext.jpg)](http://www.amazon.com/gp/product/B007SXM6H2/ref=as_li_ss_tl?ie=UTF8&tag=djchuang&linkCode=as2&camp=1789&creative=390957&creativeASIN=B007SXM6H2)
 
 Dave notes that innovations could happen on the fringe or in smaller contexts that are nimble to try new things ("**some would insist that innovation happens at the edges**... smaller churches often seed new ideas and innovations into the Christian ecosystem...") but asserts how an innovative idea spreads requires influentials and influencers on a larger scale -- "... **pushing an idea across the broad expanse, from an obscure starting point**... there is **a need for 'opinion leaders'** to get on board... the **diffusers of innovation**..." And those influencers are by and large leaders in very large churches. Size attracts attention.
 

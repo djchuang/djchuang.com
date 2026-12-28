@@ -1,7 +1,7 @@
 ---
 title: Orange County is where many Asian Americans live
 date: 2014-07-13T21:41:00Z
-image: https://djchuang.com/wp-content/uploads/2014/01/COC_2014-OC-Cover-Web2.jpg
+image: /wp-content/uploads/2014/01/COC_2014-OC-Cover-Web2.jpg
 categories:
   - Asian American
 tags:
@@ -9,7 +9,7 @@ tags:
   - OC
 ---
 
-Orange County, California, affectionately known as the O.C., has the **third-largest Asian American population** in the United States. This statistic recently got some attention (in [LA Times](http://www.latimes.com/local/lanow/la-me-ln-oc-asian-american-growth-20140707-story.html), [NPR](http://www.scpr.org/blogs/multiamerican/2014/07/08/16978/report-asian-american-population-orange-county/), [Cal State Fullerton](http://news.fullerton.edu/2014su/Community-of-Contrasts.asp), [press release](http://www.advancingjustice-la.org/media-and-publications/press-releases/new-report-shows-asian-americans-pacific-islanders-are-orange)) from the publication of a report titled "[A Community of Contrasts: Asian Americans, Native Hawaiians and Pacific Islanders in Orange County, 2014](http://www.advancingjustice-la.org/media-and-publications/publications/community-contrasts-asian-americans-native-hawaiians-and-pacif-1)" produced by [Orange County Asian and Pacific Islander Community Alliance](http://ocapica.org) and [Asian Americans Advancing Justice](http://www.advancingjustice-la.org/).[![2014 A Community of Contrasts, Orange County](https://djchuang.com/wp-content/uploads/2014/01/COC_2014-OC-Cover-Web2-232x300.jpg)](http://www.advancingjustice-la.org/media-and-publications/publications/community-contrasts-asian-americans-native-hawaiians-and-pacif-1)
+Orange County, California, affectionately known as the O.C., has the **third-largest Asian American population** in the United States. This statistic recently got some attention (in [LA Times](http://www.latimes.com/local/lanow/la-me-ln-oc-asian-american-growth-20140707-story.html), [NPR](http://www.scpr.org/blogs/multiamerican/2014/07/08/16978/report-asian-american-population-orange-county/), [Cal State Fullerton](http://news.fullerton.edu/2014su/Community-of-Contrasts.asp), [press release](http://www.advancingjustice-la.org/media-and-publications/press-releases/new-report-shows-asian-americans-pacific-islanders-are-orange)) from the publication of a report titled "[A Community of Contrasts: Asian Americans, Native Hawaiians and Pacific Islanders in Orange County, 2014](http://www.advancingjustice-la.org/media-and-publications/publications/community-contrasts-asian-americans-native-hawaiians-and-pacif-1)" produced by [Orange County Asian and Pacific Islander Community Alliance](http://ocapica.org) and [Asian Americans Advancing Justice](http://www.advancingjustice-la.org/).[![2014 A Community of Contrasts, Orange County](/wp-content/uploads/2014/01/COC_2014-OC-Cover-Web2.jpg)](http://www.advancingjustice-la.org/media-and-publications/publications/community-contrasts-asian-americans-native-hawaiians-and-pacif-1)
 
 "With over a half million Asian Americans, Orange County is home to the nation’s third-largest Asian American population. Asian Americans make up 20% of the county’s total population, the largest concentration of Asian Americans in California outside of the Bay Area."
 

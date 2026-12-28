@@ -1,7 +1,7 @@
 ---
 title: Churches near me in Rockville and Bethesda Maryland
 date: 2018-12-09T16:09:52Z
-image: https://djchuang.com/wp-content/uploads/2018/12/restoration-church-1h.jpg
+image: /wp-content/uploads/2018/12/restoration-church-1h.jpg
 categories:
   - church
 tags:

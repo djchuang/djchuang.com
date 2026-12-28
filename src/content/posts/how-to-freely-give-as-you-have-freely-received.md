@@ -1,7 +1,7 @@
 ---
 title: How to freely give as you have freely received
 date: 2015-06-06T22:06:31Z
-image: https://djchuang.com/wp-content/uploads/2015/06/5457549998_23fe26dd7a_c-1.jpg
+image: /wp-content/uploads/2015/06/5457549998_23fe26dd7a_c-1.jpg
 categories:
   - generosity
 tags:
@@ -19,7 +19,7 @@ Well, I am not like many people who seem to be motivated by making more money. I
 
 There's so much more to life than making money. To be clear, for the record, I am not financially independent and don't foresee that happening in my lifetime, so I will need to be working for many years to come. (Granted, that's easier to say when I've got enough to live on and have a good job; there are many in the world that live below the American poverty level and would need more money to have their basic needs met.)
 
-[![seeds](https://djchuang.com/wp-content/uploads/2015/06/IMG_0275.jpg)](https://flic.kr/p/9jgntC)
+[![seeds](/wp-content/uploads/2015/06/IMG_0275.jpg)](https://flic.kr/p/9jgntC)
 
 ### Sharing Freely with No Expectations
 

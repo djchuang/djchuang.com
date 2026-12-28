@@ -11,7 +11,7 @@ With the popular [StrengthsFinder assessment](http://www.strengthsfinder.com/), 
 
 Recently, I've learned from [a certified StrengthsFinder coach](https://www.linkedin.com/in/christinabkim) that you can [pay to get a report with all 34 themes](http://strengths.gallup.com/help/general/126224/themes.aspx) in sequence! And this sequence is kinda like a DNA sequence, in the sense that probabilistically no two people have the same sequence. This coach described that the top 10 or 12 themes are most significant and that the bottom 10 are informative for how to "staff my weaknesses."
 
-[![clifton-storefront](https://djchuang.com/wp-content/uploads/2016/11/clifton-storefront.png)](https://www.gallupstrengthscenter.com/Purchase/)
+[![clifton-storefront](/wp-content/uploads/2016/11/clifton-storefront.png)](https://www.gallupstrengthscenter.com/Purchase/)
 
 Yes, and when you see what's at the bottom of my sequence, you can see why I have absolutely no interest in competition. Yup, none whatsoever.
 

@@ -1,7 +1,7 @@
 ---
 title: 2018's Top Posts & Pages
 date: 2018-12-31T05:03:22Z
-image: https://djchuang.com/wp-content/uploads/2018/12/Screen-Shot-2018-12-30-at-9.04.00-PM.png
+image: /wp-content/uploads/2018/12/Screen-Shot-2018-12-30-at-9.04.00-PM.png
 categories:
   - internet
   - journal

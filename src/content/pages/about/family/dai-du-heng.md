@@ -11,9 +11,9 @@ date: 2024-12-18T19:44:05Z
 
 Commemorative Anthology of Mr. Dai Du-Heng: Remember a Democracy and Freedom Fighter. By Li Zhan 李瞻 and Zhao Ting-jun 趙廷俊. Dai Du-Heng Journalism Scholarships Foundation Committee; February 2001; 363 pages; (free) not for sale.
 
-![戴杜衡 Dail Du-Heng](https://djchuang.com/wp-content/uploads/2024/12/dai-du-heng.jpg)
+![戴杜衡 Dail Du-Heng](/wp-content/uploads/2024/12/dai-du-heng.jpg)
 
-![戴杜衡先生紀念集](https://djchuang.com/wp-content/uploads/2024/12/dai-cover.png)
+![戴杜衡先生紀念集](/wp-content/uploads/2024/12/dai-cover.png)
 
 戴杜衡 Dai Du-Heng, a thinker, writer, literary critic, syndicated columnist and a pioneer freedom fighter in Taiwan, died on November 17th 1964, aged 58. The collection included Du’s “Liberty Without Prejudices,” “Story Writing Techniques,” news reports and articles honoring his literary legacy. The most interesting period of Du’s life coincided with the rise of Chinese communism and after the defeat and retreat of the KMT to Taiwan. Du moved away from anti-communism, to which he had almost given allegiance in the 1930s, and subsequently played an important part in preventing the KMT from using the media as a political vehicle in post war Taiwan.
 

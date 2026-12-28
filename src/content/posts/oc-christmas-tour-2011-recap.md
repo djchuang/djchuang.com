@@ -1,7 +1,7 @@
 ---
 title: OC Christmas Tour 2011 recap
 date: 2011-12-27T18:37:03Z
-image: https://djchuang.com/wp-content/uploads/2011/12/381484_10150448766453915_501183914_8719064_1059969523_n.jpg
+image: /wp-content/uploads/2011/12/381484_10150448766453915_501183914_8719064_1059969523_n.jpg
 categories:
   - church
   - journal
@@ -29,7 +29,7 @@ Thanks to all the staff and volunteers at each of the **10** churches for celebr
 9.  [Kingsfield Church](http://www.kingsfieldchurch.org/), Aliso Viejo
 10.  [Coast Hills Church](http://www.coasthillschurch.org/), Aliso Viejo
 
-   [![](https://djchuang.com/wp-content/uploads/2011/12/381484_10150448766453915_501183914_8719064_1059969523_n-160x160.jpg) ![](https://djchuang.com/wp-content/uploads/2011/12/399250_10150443647508915_501183914_8689147_898244927_n-160x160.jpg) ![](https://djchuang.com/wp-content/uploads/2011/12/386342_10150445079688915_501183914_8695166_907745729_n-160x160.jpg) ![](https://djchuang.com/wp-content/uploads/2011/12/408907_155654637870419_100002776518318_156660_361466591_n-160x160.jpg)](http://www.facebook.com/media/set/?set=a.10150448764808915.372994.501183914&type=1&l=290c32f076)  
+   [![](/wp-content/uploads/2011/12/381484_10150448766453915_501183914_8719064_1059969523_n-160x160.jpg) ![](/wp-content/uploads/2011/12/399250_10150443647508915_501183914_8689147_898244927_n-160x160.jpg) ![](/wp-content/uploads/2011/12/386342_10150445079688915_501183914_8695166_907745729_n-160x160.jpg) ![](/wp-content/uploads/2011/12/408907_155654637870419_100002776518318_156660_361466591_n-160x160.jpg)](http://www.facebook.com/media/set/?set=a.10150448764808915.372994.501183914&type=1&l=290c32f076)  
 While I won't name any one particular church service as a favorite or as the best, I will list these highlights and comments:
 
 -   Biggest Surprise: big-band-style concert band at Friends Church

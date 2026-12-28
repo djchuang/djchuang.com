@@ -2,7 +2,7 @@
 title: What do you want to learn about mental health?
 date: 2018-07-16T10:55:01Z
 description: Save the date, Saturday, October 20, 2018, for a mental health seminar in Thousand Oaks, California. I’m planning to be there; let’s meetup.
-image: https://djchuang.com/wp-content/uploads/2018/09/39468124_1894935353878518_2369845739980324864_o.jpg
+image: /wp-content/uploads/2018/09/39468124_1894935353878518_2369845739980324864_o.jpg
 categories:
   - mental health
 ---

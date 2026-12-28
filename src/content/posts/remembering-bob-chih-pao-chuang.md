@@ -11,7 +11,7 @@ This past week has been a hard time for my family (of origin) with the passing o
 
 My brother Deef and I hosted an online event to share about **Dad's life and legacy, as well as offer a glimpse into caregiving for my Dad** during the past 2.5 years. <ins title="2011-05-26T01:14:29" datetime="2011-05-26T01:14:29"><a href="http://djchuang.com/2011/caregiving-for-my-chinese-father/">You can watch the recorded video.</a></ins> Also, [see the memorial page for more](/about/family/father/).
 
-![](https://djchuang.com/wp-content/uploads/2024/02/bobchuang_header_6429ab0f6.jpg)
+![](/wp-content/uploads/2024/02/bobchuang_header_6429ab0f6.jpg)
 
 **莊 志 寶**  
 In loving memory of Bob Chih-Pao Chuang

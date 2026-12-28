@@ -10,7 +10,7 @@ I stumbled upon something valuable from hangin' out with millennials and we've d
 
 Here's how it goes down. When I'm meeting up with people and having an engaging conversation, I'll do a public Facebook check-in on my timeline and tag the place and person I'm meeting with and use the hashtag **[#chatnotes](https://www.facebook.com/hashtag/chatnotes)**. Then, as we talk about things and mention useful resources and links, we'll add comments to that post! (Apparently, invented the hashtag back in November 2015.)
 
-[![chatnotes](https://djchuang.com/wp-content/uploads/2016/04/chatnotes-1.png)](https://www.facebook.com/djchuang/posts/10153334903198915)
+[![chatnotes](/wp-content/uploads/2016/04/chatnotes-1.png)](https://www.facebook.com/djchuang/posts/10153334903198915)
 
 1\. **Real-time updates**. We live in a 24/7 world and we don't have to delay sharing something meaningful and useful with the world. cf. [I love real-time updates and open information](/i-love-real-time-updates-and-open-information/).
 
@@ -32,6 +32,6 @@ A couple of quirky caveats.
 -   Hashtag  [#chatnotes](https://www.facebook.com/hashtag/chatnotes) (https://www.facebook.com/hashtag/chatnotes) **IS** viewable by the public on a desktop browser, even if not logged-in.
 -   But these Facebook posts are not (currently) crawled by search engines, even Facebook's.
 
-![chatnotes-search](https://djchuang.com/wp-content/uploads/2016/04/chatnotes-search.png)
+![chatnotes-search](/wp-content/uploads/2016/04/chatnotes-search.png)
 
-![chatnotes-not-found](https://djchuang.com/wp-content/uploads/2016/04/chatnotes-not-found.png)
+![chatnotes-not-found](/wp-content/uploads/2016/04/chatnotes-not-found.png)

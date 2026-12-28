@@ -1,7 +1,7 @@
 ---
 title: Rev. Thomas Wang, a Chinese Leader in World Missions
 date: 2018-01-12T16:52:07Z
-image: https://djchuang.com/wp-content/uploads/2018/01/Rev-Wang.jpg
+image: /wp-content/uploads/2018/01/Rev-Wang.jpg
 categories:
   - Asian American
 tags:
@@ -15,7 +15,7 @@ Rev. Thomas Yung-Hsin Wang (王永信) was highly regarded as an influential Chi
 
 I had met Rev. Wang on a couple of occasions. I was particularly inspired by him, as a Chinese pastor and ministry leader, for his burden and concern for Chinese and non-Chinese, for Chinese-speaking and English-speaking peoples everywhere. That is a rare find.
 
-![](https://djchuang.com/wp-content/uploads/2018/01/Rev-Wang.jpg)
+![](/wp-content/uploads/2018/01/Rev-Wang.jpg)
 
 Rev. Wang did many ministries among the Chinese, including [Chinese Christian Mission](http://www.ccmusa.org/engl/engl.aspx), [Chinese Coordination Center for World Evangelization](http://www.cccowe.org/lang.php?lang=en&url=http://www.cccowe.org/), and the [Great Commission Center International](http://www.gcciusa.org).
 

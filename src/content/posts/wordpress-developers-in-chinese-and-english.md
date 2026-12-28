@@ -1,7 +1,7 @@
 ---
 title: WordPress developers in Chinese and English?
 date: 2018-09-13T01:35:34Z
-image: https://djchuang.com/wp-content/uploads/2018/09/cccnc-phil.jpg
+image: /wp-content/uploads/2018/09/cccnc-phil.jpg
 categories:
   - internet
 tags:
@@ -20,11 +20,11 @@ In the United States and Canada, namely North America, the Chinese diaspora gath
 
 [channelchurch.org](http://channelchurch.org)
 
-[![](https://djchuang.com/wp-content/uploads/2018/09/Screen-Shot-2018-09-12-at-6.16.01-PM.png)](http://channelchurch.org)
+[![](/wp-content/uploads/2018/09/Screen-Shot-2018-09-12-at-6.16.01-PM.png)](http://channelchurch.org)
 
 [ecccc.net](http://ecccc.net)
 
-[![](https://djchuang.com/wp-content/uploads/2018/09/elcerrito.png)](http://ecccc.net)
+[![](/wp-content/uploads/2018/09/elcerrito.png)](http://ecccc.net)
 
 [cccnc.org](https://cccnc.org)
 
@@ -32,11 +32,11 @@ In the United States and Canada, namely North America, the Chinese diaspora gath
 
 [english.ccuc.net](http://english.ccuc.net)
 
-[![](https://djchuang.com/wp-content/uploads/2018/09/ccuc-chicago.png)](http://english.ccuc.net)
+[![](/wp-content/uploads/2018/09/ccuc-chicago.png)](http://english.ccuc.net)
 
 [crosspointchurchsv.org](http://www.crosspointchurchsv.org)
 
-[![](https://djchuang.com/wp-content/uploads/2018/09/crosspointsv.png)](http://www.crosspointchurchsv.org)
+[![](/wp-content/uploads/2018/09/crosspointsv.png)](http://www.crosspointchurchsv.org)
 
 ### More info about Chinese churches
 

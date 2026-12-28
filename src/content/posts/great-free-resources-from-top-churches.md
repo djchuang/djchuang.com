@@ -6,7 +6,7 @@ categories:
   - generosity
 ---
 
-This is a list of websites with free resources for churches, a good demonstration that churches can be generous to share with other churches. I think it was Jesus who said: "[Freely you have received; freely give.](http://bible.us/111/mat.10.8.niv)" First a list of websites dedicated to giving away free resources, and then a list of churches that produce high-quality content they use in-house and then share these resources out of their overflow and abundance:![free-church-graphics](https://djchuang.com/wp-content/uploads/2013/08/Fullscreen_8_21_13_8_39_PM-283x300.jpg)
+This is a list of websites with free resources for churches, a good demonstration that churches can be generous to share with other churches. I think it was Jesus who said: "[Freely you have received; freely give.](http://bible.us/111/mat.10.8.niv)" First a list of websites dedicated to giving away free resources, and then a list of churches that produce high-quality content they use in-house and then share these resources out of their overflow and abundance:![free-church-graphics](/wp-content/uploads/2013/08/Fullscreen_8_21_13_8_39_PM.jpg)
 
 1.  http://www.openchurch.com - free downloadable resources + ideas from the global church
 2.  http://www.openresources.org - an entire library of creative materials – absolutely free

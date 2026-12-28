@@ -1,7 +1,7 @@
 ---
 title: Switching back to Silverlight from Flash Player on Amazon Instant Video
 date: 2015-05-14T03:53:58Z
-image: https://djchuang.com/wp-content/uploads/2015/05/Screen-Shot-2015-05-13-at-8.50.46-PM.png
+image: /wp-content/uploads/2015/05/Screen-Shot-2015-05-13-at-8.50.46-PM.png
 categories:
   - internet
 tags:
@@ -18,6 +18,6 @@ Scroll down and you will see where the amazon player preferences are located. It
 
 Look for something that looks like this::
 
-![Screen Shot 2015-05-13 at 8.50.46 PM](https://djchuang.com/wp-content/uploads/2015/05/Screen-Shot-2015-05-13-at-8.50.46-PM.png)
+![Screen Shot 2015-05-13 at 8.50.46 PM](/wp-content/uploads/2015/05/Screen-Shot-2015-05-13-at-8.50.46-PM.png)
 
 Allegedly you can experience less buffering and enjoy HD titles with Microsoft Silverlight on your Amazon Instant Video streaming. According to Player Preferences, your setting applies to Firefox, Internet Explorer and Safari. Silverlight is no longer supported by Chrome.

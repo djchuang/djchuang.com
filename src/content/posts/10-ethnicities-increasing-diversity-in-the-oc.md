@@ -11,7 +11,7 @@ tags:
 
 The OC Register put together a colorful photo slideshow to shed light on the many immigrant groups in Orange County, California, in [O.C.'s top 10 immigrant populations](http://www.ocregister.com/articles/survey-335971-born-foreign.html). The content of this post is excerpted from the slideshow's caption text by Cindy Carcamo, with demographic data attributed to the [2010 American Community Survey](http://www.census.gov/acs/www/) and [2010 U.S. Census](http://2010.census.gov/2010census/). \[ed.note: the captions note for every group that "It's unclear what portion of this population are U.S. citizens, legal residents or in the country illegally because survey officials don't ask."\]
 
-![](https://djchuang.com/wp-content/uploads/2012/01/OC10-immigrant-populations.png)
+![](/wp-content/uploads/2012/01/OC10-immigrant-populations.png)
 
 An estimated [918,000 foreign-born people](http://www.facebook.com/ocrimmigration/posts/358138004213312) lived in Orange County in 2010... More than half of this population is from Latin America, closely followed by Asia with about 400,000 people ...
 

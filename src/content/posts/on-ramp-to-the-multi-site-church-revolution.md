@@ -1,7 +1,7 @@
 ---
 title: On-Ramp to the Multi-Site Church Revolution
 date: 2013-10-08T09:20:21Z
-image: https://djchuang.com/wp-content/uploads/2013/10/On-Ramp_to_the_Multi-Site_Church_Revolution.jpg
+image: /wp-content/uploads/2013/10/On-Ramp_to_the_Multi-Site_Church_Revolution.jpg
 categories:
   - church
 ---

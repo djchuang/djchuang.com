@@ -10,7 +10,7 @@ tags:
 
 I'm sitting here minding my own business, actually trying to do some work, and my friend Brent Wong ([@EpicBdub](https://twitter.com/epicbdub)) asks me about what podcasts I listen to. He also asked how to get more Twitter followers, and I don't have a good answer, other than to ask you to consider following him: use **Follow [@EpicBdub](https://twitter.com/epicbdub)**.
 
-![podcasts](https://djchuang.com/wp-content/uploads/2013/08/Screenshot_091013_022743_PM.jpg)Rather than just sending him my podcast subscription list (powered by [Pocket Casts](http://www.shiftyjelly.com/pocketcasts) running on Android) alone, why not share the wealth? So I'll go ahead and share it with the whole world here on my blog: [DJ Chuang's export.opml (12/16/13)](https://djchuang.com/podcast/podcasts-djchuang-list-export.opml).
+![podcasts](/wp-content/uploads/2013/08/Screenshot_091013_022743_PM.jpg)Rather than just sending him my podcast subscription list (powered by [Pocket Casts](http://www.shiftyjelly.com/pocketcasts) running on Android) alone, why not share the wealth? So I'll go ahead and share it with the whole world here on my blog: [DJ Chuang's export.opml (12/16/13)](https://djchuang.com/podcast/podcasts-djchuang-list-export.opml).
 
 I'll get around to putting in the names of the podcasts later; scroll below for the raw output of the OPML [converted](http://geekyweekly.com/wp-content/uploads/parseOPML.html) into HTML. (Sure would save me a ton of time if there was a better OMPL to HTML converter out there; help?!) \[~~had found this [OptimalBrowser.com](http://optimalbrowser.com) widget to make the list browse-able~~\]
 

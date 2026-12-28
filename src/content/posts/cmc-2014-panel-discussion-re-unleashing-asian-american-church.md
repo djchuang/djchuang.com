@@ -1,7 +1,7 @@
 ---
 title: "CMC 2014 Panel Discussion re: Unleashing Asian American Church"
 date: 2015-05-24T02:35:24Z
-image: https://djchuang.com/wp-content/uploads/2014/12/CMC2014_English_slide12.png
+image: /wp-content/uploads/2014/12/CMC2014_English_slide12.png
 categories:
   - Asian American
 tags:
@@ -18,4 +18,4 @@ Recently found the recorded video from the [CMC West Coast](http://www.cmc-westc
 
 The raw notes to my opening remarks are posted at [djchuang.com/2014/unleashing-potential-chinese-american-churches](/unleashing-potential-chinese-american-churches/) ... after you've watched the video, what did you find helpful? What else needs to be discussed about this topic?
 
-![](https://djchuang.com/wp-content/uploads/2014/12/CMC2014_English_slide12.png)
+![](/wp-content/uploads/2014/12/CMC2014_English_slide12.png)

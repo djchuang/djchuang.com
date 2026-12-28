@@ -1,7 +1,7 @@
 ---
 title: Caregiving for my Chinese Father
 date: 2011-06-19T12:54:00Z
-image: https://djchuang.com/wp-content/uploads/2011/06/deef-dj-caretaking.png
+image: /wp-content/uploads/2011/06/deef-dj-caretaking.png
 categories:
   - Asian American
   - journal

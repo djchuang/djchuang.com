@@ -1,7 +1,7 @@
 ---
 title: what does it mean that depression is treatable?
 date: 2024-12-11T04:32:05Z
-image: https://djchuang.com/wp-content/uploads/2024/12/chinigraphy-CdEhjEF1C4M-unsplash-scaled.jpg
+image: /wp-content/uploads/2024/12/chinigraphy-CdEhjEF1C4M-unsplash-scaled.jpg
 categories:
   - journal
   - mental health

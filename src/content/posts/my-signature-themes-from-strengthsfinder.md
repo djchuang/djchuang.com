@@ -9,7 +9,7 @@ tags:
 
 Found this old report of my [StrengthFinders](http://StrengthFinders.com) Top 5 Themes, one of the much more helpful personal assessment (aka personality test) for me. It's the 1.0 version and I don't think a 2.0 version is going to make much difference for my particular profile. **What are yours?**
 
-[![](https://djchuang.com/wp-content/uploads/2012/02/Clifton-StrengthsFinder.png)](http://strengthsfinder.com)
+[![](/wp-content/uploads/2012/02/Clifton-StrengthsFinder.png)](http://strengthsfinder.com)
 
 > Many years of research conducted by The Gallup Organization suggest that the most effective people are those who understand their strengths and behaviors.
 > 

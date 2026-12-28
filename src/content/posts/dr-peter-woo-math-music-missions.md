@@ -1,7 +1,7 @@
 ---
 title: "Dr. Peter Woo: math, music, missions"
 date: 2024-12-17T05:51:57Z
-image: https://djchuang.com/wp-content/uploads/2024/12/CleanShot-2024-12-16-at-21.47.41.png
+image: /wp-content/uploads/2024/12/CleanShot-2024-12-16-at-21.47.41.png
 categories:
   - journal
 tags:

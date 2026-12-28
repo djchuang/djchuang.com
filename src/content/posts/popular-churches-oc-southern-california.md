@@ -1,7 +1,7 @@
 ---
 title: Popular Churches in the OC and Southern California
 date: 2011-10-07T21:41:10Z
-image: https://djchuang.com/wp-content/uploads/2019/09/pexels-1615788-1.jpg
+image: /wp-content/uploads/2019/09/pexels-1615788-1.jpg
 categories:
   - church
 ---

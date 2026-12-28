@@ -1,7 +1,7 @@
 ---
 title: Towards Erasing the Shame of Mental Illness
 date: 2017-02-16T01:06:47Z
-image: https://djchuang.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-14-at-3.23.43-PM.png
+image: /wp-content/uploads/2017/01/Screen-Shot-2017-01-14-at-3.23.43-PM.png
 categories:
   - mental health
   - social media
@@ -17,7 +17,7 @@ In my case, it so happens, I'm getting the bonus of doing workshop preparations 
 
 The timing is quite amazing, really. The [Honor Shame Conference](https://honorshame-conference.com) already has 130 registered and might nearly double that (my hunch) before the registration desk opens on June 19, 2017. I particularly like how the organizers have a creative pricing structure, where the earliest registrants get a discount rate, and then the rates go up as more people get registered. Instead of the artificial deadline of "super early bird" or "early bird discount" or "discount code", this is real-time discounting of the you'd-better-get-registered-now-before-someone-else-does if-you'd-like-a-discount-today flavor.
 
-[![](https://djchuang.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-14-at-3.23.43-PM.png)](https://honorshame-conference.com)
+[![](/wp-content/uploads/2017/01/Screen-Shot-2017-01-14-at-3.23.43-PM.png)](https://honorshame-conference.com)
 
 While the main stage speakers are mostly non-Asians, there's a good diversity mix of Asians and non-Asians in the workshop lineup. (not going to read into this as Asians having a harder time talking about shame than non-Asians) At the moment, the listing for the [conference workshops list](https://honorshame-conference.com/sessions/workshops/) is sorted by alphabetical order of last names, and that's the reason I'm listed first. (Someone named Chan or Cho can easily displace me, though I don't know if they're taking any more conference proposals; yes, it could be Francis Chan nor Eugene Cho, who knows, right?)
 
@@ -33,4 +33,4 @@ Sadly, even though 2/3 of the world is steeped in honor-shame cultures, much of 
 
 *\[ed.note: the website linked that has a search engine for keywords in the Bible doesn't work in all browsers; if I can find a better alternative, I'll update the "All over the Bible" link\]*
 
-[![](https://djchuang.com/wp-content/uploads/2017/02/shame-word-frequency.png)](http://www.pitchinteractive.com/bibleQuran/#shame)
+[![](/wp-content/uploads/2017/02/shame-word-frequency.png)](http://www.pitchinteractive.com/bibleQuran/#shame)

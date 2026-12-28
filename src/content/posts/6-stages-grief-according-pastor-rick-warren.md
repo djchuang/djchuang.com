@@ -1,7 +1,7 @@
 ---
 title: 6 Stages of Grief, according to Pastor Rick Warren
 date: 2013-09-21T19:12:11Z
-image: https://djchuang.com/wp-content/uploads/2013/09/13739-2800x780GetThrough_masthead_v1_go-scaled-1.jpg
+image: /wp-content/uploads/2013/09/13739-2800x780GetThrough_masthead_v1_go-scaled-1.jpg
 categories:
   - church
 tags:

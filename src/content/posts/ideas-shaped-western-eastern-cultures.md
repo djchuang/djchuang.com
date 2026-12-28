@@ -1,7 +1,7 @@
 ---
 title: Ideas that shaped Western and Eastern cultures
 date: 2014-06-25T00:55:54Z
-image: https://djchuang.com/wp-content/uploads/2014/06/5418393232_6a7474ee1c_z.jpg
+image: /wp-content/uploads/2014/06/5418393232_6a7474ee1c_z.jpg
 categories:
   - Asian American
   - dialogue
@@ -25,7 +25,7 @@ The 3 major influences of (many) Asian cultures are **Confucianism**, **Buddhism
 
 Here's the question, then: **What would it look like if Christianity were to influence Asian cultures more?**
 
-![Church of the Holy Mother. Sheshan. Shanghai, China](https://djchuang.com/wp-content/uploads/2014/06/5418393232_6a7474ee1c_z.jpg)
+![Church of the Holy Mother. Sheshan. Shanghai, China](/wp-content/uploads/2014/06/5418393232_6a7474ee1c_z.jpg)
 
 \[photo credit: [santochino](https://www.flickr.com/photos/santochino/5418393232)\]
 

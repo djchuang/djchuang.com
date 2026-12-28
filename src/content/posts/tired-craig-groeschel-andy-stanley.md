@@ -16,10 +16,10 @@ Check your calendar for **April 2-4, 2014** and put **Catalyst West Conference**
 
 Not only is the lineup refreshingly different, the theme is powerfully striking at the core of who each of us are: identity, calling, legacy. I think this green banner about leading from who you are is more legible than the venn diagram below.
 
-![Catalyst_West_Coast_2014__ Catalyst-4](https://djchuang.com/wp-content/uploads/2014/02/Catalyst_West_Coast_2014__%C2%A0Catalyst-4-1024x163.jpg)
+![Catalyst_West_Coast_2014__ Catalyst-4](/wp-content/uploads/2014/02/Catalyst_West_Coast_2014__%C2%A0Catalyst-4.jpg)
 
 **Lowest Discounted Rates on Catalyst West tickets are ending this Thursday 2/13**, so please [**REGISTER NOW**](http://catalystwestcoast.com). Call 888.334.6569 to speak to a Catalyst Concierge, or register online at [www.catalystwestcoast.com](http://www.catalystwestcoast.com). Use Rate Code **BLOG** to receive a special rate of only $209 per person (regularly $300 minus $1).
 
-![Catalyst_West_Coast_2014__ Catalyst-3](https://djchuang.com/wp-content/uploads/2014/02/Catalyst_West_Coast_2014__%C2%A0Catalyst-3.jpg)
+![Catalyst_West_Coast_2014__ Catalyst-3](/wp-content/uploads/2014/02/Catalyst_West_Coast_2014__%C2%A0Catalyst-3.jpg)
 
 (#satirealert The title of this blog post is written in jest, tongue-in-cheek. I'd anticipate both Craig and Andy have much to say and will have many opportunities and platforms for years to come. Regrettably, I will not be there at Catalyst West myself, due to having a previously scheduled event. But knowing how hard the Catalyst crew works to capture the content and package the experience, there'll be the DVD kit and other goodies available for purchase during and after the event happens.. )

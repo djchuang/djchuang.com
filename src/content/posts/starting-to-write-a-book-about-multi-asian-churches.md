@@ -1,7 +1,7 @@
 ---
 title: Starting to Write a Book about Multi-Asian Churches
 date: 2016-04-24T01:12:50Z
-image: https://djchuang.com/wp-content/uploads/2012/06/c880adec09f1e4303f8cf39f598c2cd6.jpg
+image: /wp-content/uploads/2012/06/c880adec09f1e4303f8cf39f598c2cd6.jpg
 categories:
   - Asian American
   - church

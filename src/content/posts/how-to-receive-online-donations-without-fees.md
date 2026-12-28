@@ -1,7 +1,7 @@
 ---
 title: How to Receive Online Donations without Fees
 date: 2023-11-23T20:06:13Z
-image: https://djchuang.com/wp-content/uploads/2023/11/michael-lima-Q9aqU6g49iw-unsplash-1.jpg
+image: /wp-content/uploads/2023/11/michael-lima-Q9aqU6g49iw-unsplash-1.jpg
 categories:
   - generosity
   - internet
@@ -33,7 +33,7 @@ Refer to this free ebook report of 20+ giving platforms and fees, from ChurchTec
 
 And, see [givingfees.com](https://givingfees.com) for a handy-dandy comparison chart
 
-[![](https://djchuang.com/wp-content/uploads/2023/11/Screenshot-2023-11-23-at-12.04.25%E2%80%AFPM-454x245.png)](givingfees.com)
+[![](/wp-content/uploads/2023/11/Screenshot-2023-11-23-at-12.04.25%E2%80%AFPM-454x245.png)](givingfees.com)
 
 ---
 

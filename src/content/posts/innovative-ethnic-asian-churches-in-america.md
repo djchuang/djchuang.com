@@ -2,7 +2,7 @@
 title: Innovative ethnic Chinese churches in America
 date: 2012-04-02T15:08:05Z
 description: List of Chinese churches that are known to have a good reputation for innovation in multi-lingual, multi-generational, and missional ministries.
-image: https://djchuang.com/wp-content/uploads/2012/03/Bay-Area-Chinese-Bible-Church.png
+image: /wp-content/uploads/2012/03/Bay-Area-Chinese-Bible-Church.png
 categories:
   - Asian American
   - church

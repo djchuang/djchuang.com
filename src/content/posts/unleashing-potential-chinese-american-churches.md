@@ -1,7 +1,7 @@
 ---
 title: Unleashing the Potential of Chinese American Churches
 date: 2014-12-31T03:50:34Z
-image: https://djchuang.com/wp-content/uploads/2014/12/CMC2014_English_slide12.png
+image: /wp-content/uploads/2014/12/CMC2014_English_slide12.png
 categories:
   - Asian American
   - church

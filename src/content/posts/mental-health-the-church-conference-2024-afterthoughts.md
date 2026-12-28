@@ -1,7 +1,7 @@
 ---
 title: Mental Health & the Church Conference 2024, afterthoughts
 date: 2024-09-27T22:25:28Z
-image: https://djchuang.com/wp-content/uploads/2024/09/Screenshot-2024-09-27-at-4.52.33 PM.png
+image: /wp-content/uploads/2024/09/Screenshot-2024-09-27-at-4.52.33%E2%80%AFPM.png
 categories:
   - church
   - conference

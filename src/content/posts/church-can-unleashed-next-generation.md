@@ -1,7 +1,7 @@
 ---
 title: How the Church can be Unleashed for the Next Generation
 date: 2015-01-03T04:54:38Z
-image: https://djchuang.com/wp-content/uploads/2014/12/CMC2014_English_slide12.png
+image: /wp-content/uploads/2014/12/CMC2014_English_slide12.png
 categories:
   - church
 ---

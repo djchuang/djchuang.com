@@ -1,7 +1,7 @@
 ---
 title: When a Pastor Leaves a Church for Unknown Reason
 date: 2015-10-10T23:10:05Z
-image: https://djchuang.com/wp-content/uploads/2015/10/2232216926_ef97366c78_b.jpg
+image: /wp-content/uploads/2015/10/2232216926_ef97366c78_b.jpg
 categories:
   - church
   - dialogue
@@ -15,7 +15,7 @@ What's shocking and disillusioning is when there's a scandal due to moral failur
 
 What's **harder to understand** is when a senior pastor ends his ministry at one church (formally, that's called tendering a resignation in organization-speak) without a clear next position where that pastor is leaving to.
 
-[![Jesus wept](https://djchuang.com/wp-content/uploads/2015/10/2232216926_ef97366c78_b-200x300.jpg)](https://www.flickr.com/photos/terry_alexander/2232216926)This leaves most everyone **perplexed** and **confused**. And, in the midst of the silence, people will do what people will do, which is to fill in that silence with their own story to make sense of what's happened, or what didn't happen, some mixture of real and imaginary life experiences.
+[![Jesus wept](/wp-content/uploads/2015/10/2232216926_ef97366c78_b.jpg)](https://www.flickr.com/photos/terry_alexander/2232216926)This leaves most everyone **perplexed** and **confused**. And, in the midst of the silence, people will do what people will do, which is to fill in that silence with their own story to make sense of what's happened, or what didn't happen, some mixture of real and imaginary life experiences.
 
 In today's digital and social age, churches are not known for being the best example of transparency but quite the opposite. For reasons of genuine concern and avoiding misunderstanding, church leaders err on the side of saying less and being cordial. But that does leave some people dissatisfied and frustrated.
 

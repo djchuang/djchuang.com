@@ -11,7 +11,7 @@ tags:
   - worship
 ---
 
-Here at the [National Worship Leader Conference 2011](http://www.nationalworshipleaderconference.com/) in Kansas City this week. Facilitating a couple of workshops. Managing the [NWLC mobile site](http://nwlc.mobi). Moderating the live Twitter feed #nwlc11 powered by twubs.com. Great heart and spirit here. Good mix of older and younger generations. All are here eager to learn.[![](https://djchuang.com/wp-content/uploads/2011/06/nwlc201150h.jpg)](http://www.nationalworshipleaderconference.com/)
+Here at the [National Worship Leader Conference 2011](http://www.nationalworshipleaderconference.com/) in Kansas City this week. Facilitating a couple of workshops. Managing the [NWLC mobile site](http://nwlc.mobi). Moderating the live Twitter feed #nwlc11 powered by twubs.com. Great heart and spirit here. Good mix of older and younger generations. All are here eager to learn.[![](/wp-content/uploads/2011/06/nwlc201150h.jpg)](http://www.nationalworshipleaderconference.com/)
 
 One lingering question on the back burner of my mind is about the expression of awe and reverence and respect for God in our approach to worship in today's worship experience. Regarding musical instruments, for many churches and Christ-followers, worship music is commonly accompanied with keyboards and guitars and drums. A few may use an organ. A few may go a cappella sans musical instruments.
 

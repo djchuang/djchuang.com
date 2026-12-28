@@ -2,7 +2,7 @@
 title: Asian Americans with Bipolar Disorder
 date: 2021-07-21T00:39:32Z
 description: Asian-Americans are 3 times less likely than their white counterparts to seek treatment for their mental health concerns.
-image: https://djchuang.com/wp-content/uploads/2020/02/nov2019-bol-1.png
+image: /wp-content/uploads/2020/02/nov2019-bol-1.png
 categories:
   - Asian American
   - mental health

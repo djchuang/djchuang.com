@@ -11,7 +11,7 @@ tags:
 
 YouTube has become quite the pop culture shaper and launched a little cottage industry for thousands. I'd anticipate that will only continue to grow. That's entertainment!
 
-Wired magazine recently featured a dozen or so Partners in [The YouTube Laugh Factory: A Studio System for Viral Video](http://www.wired.com/magazine/2011/12/ff_youtube/all/1) (December 2011) and distilled these **5 rules** for getting noticed according to [YouTube Partners](http://www.youtube.com/partners) (people making money via YouTube):[![](https://djchuang.com/wp-content/uploads/2012/01/Charts-YouTube.png)](http://www.youtube.com/charts)
+Wired magazine recently featured a dozen or so Partners in [The YouTube Laugh Factory: A Studio System for Viral Video](http://www.wired.com/magazine/2011/12/ff_youtube/all/1) (December 2011) and distilled these **5 rules** for getting noticed according to [YouTube Partners](http://www.youtube.com/partners) (people making money via YouTube):[![](/wp-content/uploads/2012/01/Charts-YouTube.png)](http://www.youtube.com/charts)
 
 1.  Make a lot of content. A lot.
 2.  Target a niche.

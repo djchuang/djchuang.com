@@ -1,7 +1,7 @@
 ---
 title: Food Tours in San Gabriel Valley, aka 626
 date: 2016-11-25T20:11:49Z
-image: https://djchuang.com/wp-content/uploads/2016/11/Screen-Shot-2016-11-25-at-12.10.43-PM.png
+image: /wp-content/uploads/2016/11/Screen-Shot-2016-11-25-at-12.10.43-PM.png
 categories:
   - journal
 tags:
@@ -13,7 +13,7 @@ Thought I'd share what I'm finding while researching an informal foodie tour in 
 
 Before I share my research, here's my quick foodie hack when I don't have time to research or I'm travelling to a different city: I do a Yelp search on restaurants and use the filter "Sort By: Most Reviewed," e.g. [most reviewed restaurants in Monterey Park, CA](https://www.yelp.com/search?find_desc=restaurants&find_loc=Monterey+Park,+CA&start=0&sortby=review_count).
 
-[![elite's foods](https://djchuang.com/wp-content/uploads/2016/11/Screen-Shot-2016-11-25-at-12.10.43-PM.png)](https://www.yelp.com/biz_photos/elite-restaurant-monterey-park?tab=food)
+[![elite's foods](/wp-content/uploads/2016/11/Screen-Shot-2016-11-25-at-12.10.43-PM.png)](https://www.yelp.com/biz_photos/elite-restaurant-monterey-park?tab=food)
 
 Sure, there are formal (pay-to-play) guided tours, [12 Los Angeles food tours listed at TripAdvisor](https://www.tripadvisor.com/Attractions-g32655-Activities-c42-t204-Los_Angeles_California.html). My search engine results included websites for [Melting Pot Food Tours](http://www.meltingpottours.com) (tours named Original Farmers Market, Old Pasadena, East LA Latin Flavors, and Chef Tila Thai Town) + [Six Taste](http://www.sixtaste.com) (Hollywood, Santa Monica, DTLA, Little Tokyo, Thai Town, New Chinatown, Koreatown, and more) + [Foody Field Trips](http://www.foodyfieldtrips.com) (tours in Pasadena and Culver City).
 

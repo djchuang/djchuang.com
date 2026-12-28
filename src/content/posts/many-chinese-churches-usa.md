@@ -1,7 +1,7 @@
 ---
 title: How many Chinese churches are in the USA?
 date: 2014-07-19T17:59:45Z
-image: https://djchuang.com/wp-content/uploads/2018/09/ccuc-chicago.png
+image: /wp-content/uploads/2018/09/ccuc-chicago.png
 categories:
   - Asian American
   - church
@@ -9,7 +9,7 @@ tags:
   - Chinese
 ---
 
-[![CCUC Chinatown Chicago](https://djchuang.com/wp-content/uploads/2014/07/4333548141_2c276b5778_m.jpg)](https://www.flickr.com/photos/reallyboring/4333548141)
+[![CCUC Chinatown Chicago](/wp-content/uploads/2014/07/4333548141_2c276b5778_m.jpg)](https://www.flickr.com/photos/reallyboring/4333548141)
 
 Statistics are useful for strategic planning for the future of churches and ministries, or any organization for that matter, even if they're estimates.
 

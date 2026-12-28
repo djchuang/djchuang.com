@@ -2,7 +2,7 @@
 title: Asian American churches around the OC and the world
 date: 2013-01-27T16:31:26Z
 description: 2013 OC Register article, "O.C. exports Asian American churches to the world" featured the stories of next generation Asian American churches in Orange County, California..
-image: https://djchuang.com/wp-content/uploads/2013/01/ocexport-e1359515914654.jpg
+image: /wp-content/uploads/2013/01/ocexport-e1359515914654.jpg
 categories:
   - Asian American
   - church

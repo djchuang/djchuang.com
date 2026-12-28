@@ -2,7 +2,7 @@
 title: What does Asian American Christian spirituality look like?
 date: 2018-11-03T15:38:25Z
 description: This video by Pastor John Shin on Facebook Live got several engaging comments, and this extended comment from Pastor Joe Suh suggested particular areas in which our Asian American culture can create barriers that we need to be aware of so that the gospel can penetrate
-image: https://djchuang.com/wp-content/uploads/2018/11/johnshin-fblive-s.png
+image: /wp-content/uploads/2018/11/johnshin-fblive-s.png
 categories:
   - Asian American
   - church

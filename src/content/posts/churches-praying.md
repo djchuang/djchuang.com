@@ -2,7 +2,7 @@
 title: Churches Praying in a 24/7 World
 date: 2015-12-26T21:21:32Z
 description: How then shall we pray? We live in a interconnected digital world where anything can be shared online through social media. And there are churches that are listening for prayer requests and praying...
-image: https://djchuang.com/wp-content/uploads/2015/12/Screen-Shot-2015-12-25-at-3.20.19-PM.png
+image: /wp-content/uploads/2015/12/Screen-Shot-2015-12-25-at-3.20.19-PM.png
 categories:
   - church
 tags:
@@ -19,11 +19,11 @@ Have you noticed that most church websites have basic info about its worship ser
 
 Here's some examples of churches that offer to pray for people by taking **prayer requests** anytime::
 
-[![table-prayer-count](https://djchuang.com/wp-content/uploads/2015/12/Screen-Shot-2015-12-25-at-3.20.19-PM.png)](http://table.org/features/prayer/)
+[![table-prayer-count](/wp-content/uploads/2015/12/Screen-Shot-2015-12-25-at-3.20.19-PM.png)](http://table.org/features/prayer/)
 
 [Gateway Church](http://gatewaypeople.com) (Southlake Texas) has "[Pray](http://praytoday.gatewaypeople.com)" featured in its top navigation menu; and has also developed the **[Table](http://table.org)** mobile app to faciliate millions of [prayers shared and prayed](http://table.org/features/prayer/) in thousands of churches.
 
-[![140404-TSC-letuspray](https://djchuang.com/wp-content/uploads/2015/12/140404-TSC-letuspray.jpg)](http://www.tscnyc.org/prayer/) [Times Square Church > About > Prayer >](http://www.tscnyc.org/prayer/) Worldwide Prayer Meeting + [itstimetopray.org](http://itstimetopray.org) + Text wwpray to 88202
+[![140404-TSC-letuspray](/wp-content/uploads/2015/12/140404-TSC-letuspray.jpg)](http://www.tscnyc.org/prayer/) [Times Square Church > About > Prayer >](http://www.tscnyc.org/prayer/) Worldwide Prayer Meeting + [itstimetopray.org](http://itstimetopray.org) + Text wwpray to 88202
 
 International House of Prayer has a **[24/7 Prayer Room](http://www.ihopkc.org/prayerroom/)** with 2-hour sessions livestreamed around the clock.
 

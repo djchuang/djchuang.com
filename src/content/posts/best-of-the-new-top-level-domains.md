@@ -10,10 +10,10 @@ tags:
 In our crowdsourced world today, indicators of what's best could be measured by: what's most popular, the best reviews, the highest ratings, the most likes, the most shares, the highest score. In this new era of the Internet namespace, with nearly a thousand new domain extensions (technically known as generic top-level domains or gTLDs), there are different ways to consider what are the best new domain name extensions, like: most applications (aka highly-contested), most pre-registered interest, most registrations. Here's what that looks like:
 
 [ntldstats.com](https://ntldstats.com) visualizes the top 10 registered gTLDs in a pie chart:  
-[![ntldstats top gTLDs](https://djchuang.com/wp-content/uploads/2016/05/Screen-Shot-2016-05-07-at-1.19.36-PM.png)](https://ntldstats.com)
+[![ntldstats top gTLDs](/wp-content/uploads/2016/05/Screen-Shot-2016-05-07-at-1.19.36-PM.png)](https://ntldstats.com)
 
 [namestat.org](https://namestat.org) displays the top 20 registered & fastest growing gTLDs in a table:  
-[![namestat-top](https://djchuang.com/wp-content/uploads/2016/05/namestat-top.png)](http://namestat.org)
+[![namestat-top](/wp-content/uploads/2016/05/namestat-top.png)](http://namestat.org)
 
 To look at the data another way, this list of the [Most Highly Contested TLDs](http://icannwiki.com/New_gTLD_Stats#Most_Highly_Contested_TLDs) (via icannwiki.com) had the most applicants, meaning these had the most interest from investors, but in the end, only one applicant will win the rights to operate a top-level domain:
 
@@ -38,7 +38,7 @@ To look at the data another way, this list of the [Most Highly Contested TLDs](h
 -   .news, 7 applicants
 
 Or here's an earlier projection— [Top new extensions based on pre-registrations](https://www.uniteddomains.com/newgtld-ranking/) at uniteddomains.com:  
-[![Screen Shot 2016-05-07 at 1.17.38 PM](https://djchuang.com/wp-content/uploads/2016/05/Screen-Shot-2016-05-07-at-1.17.38-PM.png)](https://www.uniteddomains.com/newgtld-ranking/)
+[![Screen Shot 2016-05-07 at 1.17.38 PM](/wp-content/uploads/2016/05/Screen-Shot-2016-05-07-at-1.17.38-PM.png)](https://www.uniteddomains.com/newgtld-ranking/)
 
 The real question is this: what's best for you or your company, organization, event, service, product, website?
 

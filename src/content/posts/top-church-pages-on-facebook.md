@@ -14,7 +14,7 @@ Who are the churches that are good examples of using Facebook and social media w
 
 \[update\] I've updated this list over at SocialMediaChurch.net == [**top churches on Facebook**](http://socialmediachurch.net/data/facebook/) with the most likes updated in **real-time**
 
-![church-search](https://djchuang.com/wp-content/uploads/2011/01/mosaix-grid-300x298.jpg) Before we dive in, there are different metrics for success and there are different ways of using social media, so it would seem to me to be unfair to make a list with scores or rankings. In other words, there isn't a one-size-fits-all of how a church should use social media or Facebook.
+![church-search](/wp-content/uploads/2011/01/mosaix-grid.jpg) Before we dive in, there are different metrics for success and there are different ways of using social media, so it would seem to me to be unfair to make a list with scores or rankings. In other words, there isn't a one-size-fits-all of how a church should use social media or Facebook.
 
 Social media / Facebook can be used for much more than marketing and broadcasting. Social media gives voice to every person. Social media can give an inside look at the life of a church. The voice of the people, who are the church, can be seen and heard by anyone online, and that can be a far more powerful witness than an organizational one.
 

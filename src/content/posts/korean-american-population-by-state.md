@@ -1,7 +1,7 @@
 ---
 title: Korean American Population by State
 date: 2018-09-18T14:27:04Z
-image: https://djchuang.com/wp-content/uploads/2018/09/korean-am-population-2016.jpg
+image: /wp-content/uploads/2018/09/korean-am-population-2016.jpg
 categories:
   - Asian American
 tags:
@@ -18,7 +18,7 @@ If the table above is not displaying properly, [use this link to view table](htt
 
 2016 total estimate of Korean Americans was 1,447,252. Census figures were taken from the "Korean alone" category, not the "Korean alone or in any combination."
 
-Download this data of [Korean Americans by State](https://djchuang.com/wp-content/uploads/2018/09/korean-americans-by-state-2016-est.csv), in CSV format.
+Download this data of [Korean Americans by State](/wp-content/uploads/2018/09/korean-americans-by-state-2016-est.csv), in CSV format.
 
 This map illustrates 2016 [Korean American population by state](https://asiamattersforamerica.org/korea/publications) in the broader "Korean alone or in any combination" category.
 

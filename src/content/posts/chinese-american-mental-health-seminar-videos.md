@@ -1,7 +1,7 @@
 ---
 title: Chinese American Mental Health Seminar Videos
 date: 2019-01-13T05:19:29Z
-image: https://djchuang.com/wp-content/uploads/2018/09/39468124_1894935353878518_2369845739980324864_o.jpg
+image: /wp-content/uploads/2018/09/39468124_1894935353878518_2369845739980324864_o.jpg
 categories:
   - Asian American
   - mental health

@@ -1,7 +1,7 @@
 ---
 title: 7 of the ways to debunking myths of shame
 date: 2017-01-14T21:18:49Z
-image: https://djchuang.com/wp-content/uploads/2017/01/15591427_10106376870931356_5281677907696509663_o.jpg
+image: /wp-content/uploads/2017/01/15591427_10106376870931356_5281677907696509663_o.jpg
 categories:
   - dialogue
   - mental health
@@ -11,7 +11,7 @@ tags:
 
 When 2 young Asian Americans tackle the enormously huge topic of shame, that is quite extraordinary. Several non-Asian Caucasians have recently addressed the concept of shame, most popularly among them is [Brené Brown](http://brenebrown.com), but it's a whole 'nother thing when someone Asian American (or someone Asian) goes public with their battles thru shame.
 
-[![](https://djchuang.com/wp-content/uploads/2017/01/15591427_10106376870931356_5281677907696509663_o-200x300.jpg)](http://amzn.to/2jRuSRu)This bold step takes the shape of a new book by [Eddie H. Park](https://eddiehpark.com), with Hyo Kim, titled: "[***The Shame Myth: 7 Steps to Advance Your Career, Relationships, and Purpose***](http://amzn.to/2jRuSRu)" + description:
+[![](/wp-content/uploads/2017/01/15591427_10106376870931356_5281677907696509663_o.jpg)](http://amzn.to/2jRuSRu)This bold step takes the shape of a new book by [Eddie H. Park](https://eddiehpark.com), with Hyo Kim, titled: "[***The Shame Myth: 7 Steps to Advance Your Career, Relationships, and Purpose***](http://amzn.to/2jRuSRu)" + description:
 
 > People pleasing. Fear of failure. Insecurity. Lack of vision. Loneliness.
 > 
@@ -43,7 +43,7 @@ Notice how its list of [recommended books](https://www.biola.edu/torrey2016#reso
 
 While these are certainly helpful, there's a level that might not connect with the depths and nuances of being an Asian and/or Asian American reader. Plus, there's a sense of empowerment to be had when someone Asian American or Asian writes with their own voice, and in so doing, experience a breakthru over shame.
 
-[![](https://djchuang.com/wp-content/uploads/2017/01/Screen-Shot-2017-01-14-at-3.23.43-PM.png)](https://honorshame-conference.com)
+[![](/wp-content/uploads/2017/01/Screen-Shot-2017-01-14-at-3.23.43-PM.png)](https://honorshame-conference.com)
 
 On another note about shame, better framed as honor-shame cultures, a [brand new conference](https://honorshame-conference.com) is convening this June 2017 in the Chicago area, on the theme, "**[Honor, Shame and the Gospel: Reframing Our Message for 21st Century Ministry](https://honorshame-conference.com)**." 1 of the 6 plenary speakers is Asian (from India). I'd encourage you to consider coming so we can be present with one another. I'll be there myself, and I'm honored to be included as a workshop speaker on "[Towards Erasing the Shame of Mental Illness](https://honorshame-conference.com/sessions/workshops/)"—
 

@@ -2,7 +2,7 @@
 title: Conferences for Asian American Christian Women?
 date: 2019-03-18T04:51:30Z
 description: Finding a Christian women's conference for Asian Americans isn't easy. There's one for clergy women and 2 churches that host women's retreats known
-image: https://djchuang.com/wp-content/uploads/2019/03/aaron-burden-759770-unsplash.jpg
+image: /wp-content/uploads/2019/03/aaron-burden-759770-unsplash.jpg
 categories:
   - Asian American
   - conference

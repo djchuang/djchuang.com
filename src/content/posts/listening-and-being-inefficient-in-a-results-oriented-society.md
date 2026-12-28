@@ -7,7 +7,7 @@ categories:
 
 Attended the [Mosaix Global Network](http://mosaix.info) members retreat in Chicago this week for the first time. So sweet to be with a wide variety of multiethnic church and ministry leaders who took the time and energy to invest in relationships that will no doubt bear long-term fruit and impact, though it may not quite look like what people tend took for in so-called measurable results.
 
-[![](https://djchuang.com/wp-content/uploads/2012/09/Mosaix-2012-Retreat-Group-Pix-1024x681.jpg)](https://djchuang.com/wp-content/uploads/2012/09/Mosaix-2012-Retreat-Group-Pix.jpg)
+[![](/wp-content/uploads/2012/09/Mosaix-2012-Retreat-Group-Pix.jpg)](/wp-content/uploads/2012/09/Mosaix-2012-Retreat-Group-Pix.jpg)
 
 There could be many pages written about those 2 days together, as the conversations delved into a handful of big issues that seem to hinder the American church from breaking free from being the most segregated hour in society. One study found that [only 8% of Christian congregations in the U.S. are considered racially or ethnically “mixed,” meaning no one group makes up more than 80% of the congregation](http://www.religionlink.com/tip_070514.php). One of the things about diversifying is how much work it takes, and how much time it takes, to really understand being in someone else's shoes.
 

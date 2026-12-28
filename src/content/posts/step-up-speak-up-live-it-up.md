@@ -1,7 +1,7 @@
 ---
 title: Step Up, Speak Up, Live it Up
 date: 2012-12-28T21:29:20Z
-image: https://djchuang.com/wp-content/uploads/2012/12/djchuang-u12-pana.jpg
+image: /wp-content/uploads/2012/12/djchuang-u12-pana.jpg
 categories:
   - Asian American
   - conference

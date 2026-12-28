@@ -7,7 +7,7 @@ tags:
   - money
 ---
 
-![image](https://djchuang.com/wp-content/uploads/2011/10/wpid-Skitched-image0.png)
+![image](/wp-content/uploads/2011/10/wpid-Skitched-image0.png)
 
 Some people get paid to do what they're great at doing, some don't. Getting paid doesn't mean the best performance. The thing can be whatever: singing, speaking, teaching, blogging, marketing, managing, etc. Here's the random thing I'm thinking about this Saturday.
 

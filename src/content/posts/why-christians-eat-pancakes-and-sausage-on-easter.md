@@ -1,7 +1,7 @@
 ---
 title: Why Christians eat pancakes and sausage on Easter?
 date: 2024-03-31T17:04:22Z
-image: https://djchuang.com/wp-content/uploads/2024/03/img_7309-1-1.png
+image: /wp-content/uploads/2024/03/img_7309-1-1.png
 categories:
   - church
 tags:

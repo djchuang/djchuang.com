@@ -2,7 +2,7 @@
 title: Can we talk about suicide and mental illness now?
 date: 2018-06-09T20:58:25Z
 description: Will we finally pay attention? If successful people like celebrities have a hard life, what about the rest of us? To be honest, many lives are at risk now
-image: https://djchuang.com/wp-content/uploads/2018/06/Myth5.jpg
+image: /wp-content/uploads/2018/06/Myth5.jpg
 categories:
   - mental health
 tags:

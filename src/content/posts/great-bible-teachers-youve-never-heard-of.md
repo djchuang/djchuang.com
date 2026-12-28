@@ -1,7 +1,7 @@
 ---
 title: Great Bible teachers you've never heard of
 date: 2011-02-28T17:37:56Z
-image: https://djchuang.com/wp-content/uploads/2011/02/upside-down-church.jpg
+image: /wp-content/uploads/2011/02/upside-down-church.jpg
 categories:
   - church
   - dialogue
@@ -10,7 +10,7 @@ tags:
   - speaker
 ---
 
-![counter-cultural church](https://djchuang.com/wp-content/uploads/2011/02/upside-down-church-300x300.jpg)
+![counter-cultural church](/wp-content/uploads/2011/02/upside-down-church.jpg)
 
 There are a handful of preachers / pastors I personally know that stay off the grid. Whether by calling or by choice, or some combination of various factors, these are people who are ministering the Gospel under the radar and hold an inconspicuous posture that's reluctant of being thrust into the spotlight of mainstream Christian media. While part of me wants to tell you who they are, I'm reluctant to because I do want to honor their desire of keeping a low profile.  
 

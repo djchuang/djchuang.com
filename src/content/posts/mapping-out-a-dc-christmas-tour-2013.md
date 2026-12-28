@@ -15,6 +15,6 @@ Merry Christmas! What better way is there than to worship God in Jesus Christ du
 
 <iframe src="https://docs.google.com/spreadsheet/pub?key=0AtEbcIuh6W3vdF93dnFPa2k1RTJJaUZmTnRFME1ENnc&amp;single=true&amp;gid=0&amp;output=html&amp;widget=true" title="Embedded content" height="500" loading="lazy" allowfullscreen></iframe>
 
-![](https://djchuang.com/wp-content/uploads/2024/02/best-christmas_cgorxi.png)
+![](/wp-content/uploads/2024/02/best-christmas_cgorxi.png)
 
 And, then after Christmas, I'll be up in Baltimore for #CMC2013, a [Chinese Mission Convention](http://cmc2013.org/) hosted by [AFC Inc.](http://afcinc.org/)

@@ -9,7 +9,7 @@ tags:
   - twitter
 ---
 
-Thanks to [ksablan](http://twitter.com/#!/ksablan/status/129939751670255616) (Kevin Sablan) for noticing [![](https://djchuang.com/wp-content/uploads/2011/10/Twitter-_-@ksablan_-According-to-@twitaholic-...-300x126.png)](http://twitter.com/#!/ksablan/status/129939751670255616) [my earliest adoption](http://twitaholic.com/djchuang/) of Twitter. (Granted, back in July 2006 when I signed up for Twitter, I was a resident in the metro DC area and not in the OC, I have lived in the OC since July 2007.) See the top 100 list of who "[joined twitter first in Orange County](http://twitaholic.com/top100/joined/bylocation/Orange%20County,%20CA/)".
+Thanks to [ksablan](http://twitter.com/#!/ksablan/status/129939751670255616) (Kevin Sablan) for noticing [![](/wp-content/uploads/2011/10/Twitter-_-@ksablan_-According-to-@twitaholic-....png)](http://twitter.com/#!/ksablan/status/129939751670255616) [my earliest adoption](http://twitaholic.com/djchuang/) of Twitter. (Granted, back in July 2006 when I signed up for Twitter, I was a resident in the metro DC area and not in the OC, I have lived in the OC since July 2007.) See the top 100 list of who "[joined twitter first in Orange County](http://twitaholic.com/top100/joined/bylocation/Orange%20County,%20CA/)".
 
 In over 5 years of twittering, here's some things I've noticed and/or learned:
 

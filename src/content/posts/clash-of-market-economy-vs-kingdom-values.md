@@ -10,7 +10,7 @@ tags:
 What do you do when the free market economy doesn't match Kingdom values (Kingdom as in "Kingdom of God," however you might conceive of a higher power's activities towards making an ideal world)?
 
 In the reality of the real world we live in, a free-market economy in the United States, customers pay money in exchange for products and services provided by businesses & vendors.  
-![](https://djchuang.com/wp-content/uploads/2011/01/photo-1-300x244.jpg)  
+![](/wp-content/uploads/2011/01/photo-1.jpg)  
 But the market alone does not account for everything.
 
 A couple other economies are at work, and they don't quite get as much spotlight or airplay as the business world. Namely, the government sector and the non-profit charity sector (aka NGO in other parts). Governments are funded (mostly) by taxes. Non-profit organizations are (mostly) funded by charitable donations.

@@ -1,7 +1,7 @@
 ---
 title: Asian American Pastor Louis Lee
 date: 2019-05-04T17:53:53Z
-image: https://djchuang.com/wp-content/uploads/2019/05/14444884_10154576729508094_5488632928084420223_o.jpg
+image: /wp-content/uploads/2019/05/14444884_10154576729508094_5488632928084420223_o.jpg
 categories:
   - Asian American
 tags:
@@ -12,7 +12,7 @@ One of the pastors that pioneered Christian church ministries for English-speaki
 
 I got to reconnect with Louis over an informal lunch fellowship, his very words, during this **Asian American and Pacific Islander Heritage Month**. I reflected upon how his life and ministry has made a difference organically through relationships and curated these artifacts to share with pastors today. (it's a much better thing to celebrate someone's life while they're here with us instead of when they're not.) In a time where so many people are looking for the next innovation, we need to remember those who paved the way and on whose shoulders we stand upon.
 
-![DJ Chuang on left, Tommy Dyo (Epic, CCC) in middle, Louis Lee (MESA) on right. Photo taken in VA near DC.](https://djchuang.com/wp-content/uploads/2019/05/190774_4376058914_5662_n.jpg)
+![DJ Chuang on left, Tommy Dyo (Epic, CCC) in middle, Louis Lee (MESA) on right. Photo taken in VA near DC.](/wp-content/uploads/2019/05/190774_4376058914_5662_n.jpg)
 
 *[a 2007 photo](https://www.facebook.com/photo.php?fbid=4376058914&set=t.592051851&type=3&theater) of Louis, Tommy Dyo, and me (right to left)*
 

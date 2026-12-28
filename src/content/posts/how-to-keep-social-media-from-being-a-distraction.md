@@ -6,7 +6,7 @@ categories:
 ---
 
 All too often I hear people complain about how distracting social media is. That's not a fair comment, because there are far greater distractions like interruptions of a phone call or a person that stops by your desk (office, or cubicle), and wouldn't you know it, that happens right when you're getting traction on your work. What social media might be doing is adding and compounding the issue of distractions and interruptions that derail us from productive work.  
-![](https://djchuang.com/wp-content/uploads/2012/10/trackviatimewasteaug20121-409x1024.jpeg)
+![](/wp-content/uploads/2012/10/trackviatimewasteaug20121.jpeg)
 
 The **biggest time-waster** at work is **inefficient meetings** ([only 8% say that meetings are 100% productive](http://www.techrepublic.com/blog/career/social-media-not-the-biggest-distraction-at-work/4525)).  
 And depending on who you ask (or survey), the numbers may differ. This different survey puts more blame of time-wasting on the digital rather than the physical:

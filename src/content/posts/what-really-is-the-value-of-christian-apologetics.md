@@ -1,7 +1,7 @@
 ---
 title: What really is the value of Christian apologetics?
 date: 2018-03-11T17:06:43Z
-image: https://djchuang.com/wp-content/uploads/2018/03/2n11mm-1peter-bible.png
+image: /wp-content/uploads/2018/03/2n11mm-1peter-bible.png
 categories:
   - church
   - dialogue
@@ -17,7 +17,7 @@ Content of all kinds swirl around the internet and one category has been grouped
 
 @djchuang's answer: Yes, I think there is value to Christian apologetics. I don't think of it having value in the traditional sense of how that term is used; let me briefly describe what I can within the limited time and space I have here.
 
-[![](https://djchuang.com/wp-content/uploads/2018/03/2n11mm-1peter-bible-147x300.png)](https://1peter.bible/1-peter-3-15/)Christian apologists often refer to [1 Peter 3:15](https://1peter.bible/1-peter-3-15/) as the key Bible verse for developing apologetics. That verse says: "But in your hearts revere Christ as Lord. Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect."
+[![](/wp-content/uploads/2018/03/2n11mm-1peter-bible.png)](https://1peter.bible/1-peter-3-15/)Christian apologists often refer to [1 Peter 3:15](https://1peter.bible/1-peter-3-15/) as the key Bible verse for developing apologetics. That verse says: "But in your hearts revere Christ as Lord. Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect."
 
 Much effort has been made in publishing books and running conferences to circulate Christian apologetic resources. The impetus for creating all of these resources comes from an emphasis on the phrase, "always be prepread to give an answer to everyone."
 

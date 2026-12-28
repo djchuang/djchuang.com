@@ -2,7 +2,7 @@
 title: Where to download a shared custom voice for Waze app
 date: 2018-05-26T18:23:10Z
 description: Waze app for iOS and Android let's users share custom voices for driving directions. Here's a list of ones you can download, freely available now. Add more.
-image: https://djchuang.com/wp-content/uploads/2018/05/img_0261-1-1.jpg
+image: /wp-content/uploads/2018/05/img_0261-1-1.jpg
 categories:
   - internet
 tags:
@@ -16,7 +16,7 @@ My voice may not be of great interest. On the other hand, celebrity voices would
 
 ### Download Custom Waze Voices
 
-![waze](https://djchuang.com/wp-content/uploads/2018/05/img_0261-1-1.jpg)
+![waze](/wp-content/uploads/2018/05/img_0261-1-1.jpg)
 
 Here's some custom voices for you to try out on Waze. Check out these custom turn-by-turn voice directions! Listen to them on your next drive with Waze:
 

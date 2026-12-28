@@ -16,7 +16,7 @@ Many of you, like me, use both Twitter and Facebook. But given the disparity in 
 
 I didn't want to be insensitive to my friends on Facebook; I've recently asked them if I should continue feeding my Facebook status updates with my latest tweets, or keep the two separated. The results ended in a close heat, by a margin of **9** votes, more of my friends wanted to keep my tweets connected!
 
-![](https://djchuang.com/wp-content/uploads/2012/01/1-Facebook.png)
+![](/wp-content/uploads/2012/01/1-Facebook.png)
 
 The wisdom of the crowd is **split** on whether you **should or shouldn't** have social networks connected with mirrored content. My counsel: be considerate of your Facebook friends, yours may be more Twitter-averse.
 

@@ -1,7 +1,7 @@
 ---
 title: my first time doing standup comedy
 date: 2022-11-11T19:03:19Z
-image: https://djchuang.com/wp-content/uploads/2022/11/trying-standup-1.png
+image: /wp-content/uploads/2022/11/trying-standup-1.png
 categories:
   - journal
   - video

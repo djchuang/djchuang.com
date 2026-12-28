@@ -2,7 +2,7 @@
 title: Choosing the Important Things in Your Life
 date: 2022-04-11T04:25:00Z
 description: When life affords you the privilege to think about more than survival, it's human to explore questions of meaning, purpose, and what's important
-image: https://djchuang.com/wp-content/uploads/2022/04/daniele-franchi-GbAEJUJKJ88-unsplash.jpg
+image: /wp-content/uploads/2022/04/daniele-franchi-GbAEJUJKJ88-unsplash.jpg
 categories:
   - journal
 tags:

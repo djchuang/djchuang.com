@@ -26,4 +26,4 @@ Can someone out there recommend other good internationally-accessible free email
 
 [GreatFire.org](https://en.greatfire.org/) brings transparency to the Great Firewall of China. We have monitored blocked websites and keywords since 2011.
 
-![greatfire-logo-big](https://djchuang.com/wp-content/uploads/2014/12/greatfire-logo-big.png)
+![greatfire-logo-big](/wp-content/uploads/2014/12/greatfire-logo-big.png)

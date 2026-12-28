@@ -1,7 +1,7 @@
 ---
 title: Next Gen Multi-Asian Churches
 date: 2022-02-03T02:14:00Z
-image: https://djchuang.com/wp-content/uploads/2012/06/c880adec09f1e4303f8cf39f598c2cd6.jpg
+image: /wp-content/uploads/2012/06/c880adec09f1e4303f8cf39f598c2cd6.jpg
 ---
 
 With the publication of the new book by DJ Chuang, ***[MultiAsian.Church: A Future for Asian Americans in a Multiethnic World](http://multiasian.church)***, this web page is being expanded beyond its previous scope.

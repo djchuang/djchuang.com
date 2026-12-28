@@ -1,7 +1,7 @@
 ---
 title: Asian American Christians church attendance; where are they?
 date: 2024-11-02T22:09:33Z
-image: https://djchuang.com/wp-content/uploads/2024/11/Screenshot-2024-05-01-at-12.08.34 PM.png
+image: /wp-content/uploads/2024/11/Screenshot-2024-05-01-at-12.08.34%E2%80%AFPM.png
 categories:
   - Asian American
   - church

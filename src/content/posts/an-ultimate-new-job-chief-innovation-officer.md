@@ -15,7 +15,7 @@ And what is innovation? Mark W. Johnson describes in [Viewpoint:The Role of the 
 
 > ... A common language that is used across the entire organization helps frame a company's principles of innovation. The starting point for that shared language is a practical definition of innovation. The definition I favor depicts innovation as something new: a product, service, process, business model, or combination thereof that can be commercialized because it solves the problem of a "job to be done" for the customer. Whatever language is used, it should distinguish between innovation in the core business and innovation that creates platforms for new-business creation. That distinction is critically important because the chief innovation officer's raison d'etre is to lead new-business innovation that will ensure the company's continued survival and growth.
 
-[![Orchestrating-to-get-things-Done1](https://djchuang.com/wp-content/uploads/2013/03/Orchestrating-to-get-things-Done1-300x245.png)](http://cims.ncsu.edu/cims_newsletter/spring-2012/the-real-role-of-a-chief-innovation-officer/)What does s/he do? Gina Colarelli O’Connor explains in [The Real Role of a Chief Innovation Officer](http://cims.ncsu.edu/cims_newsletter/spring-2012/the-real-role-of-a-chief-innovation-officer/) that this person is an orchestrator, and it's an exciting trend for 2 reasons:
+[![Orchestrating-to-get-things-Done1](/wp-content/uploads/2013/03/Orchestrating-to-get-things-Done1-300x245.png)](http://cims.ncsu.edu/cims_newsletter/spring-2012/the-real-role-of-a-chief-innovation-officer/)What does s/he do? Gina Colarelli O’Connor explains in [The Real Role of a Chief Innovation Officer](http://cims.ncsu.edu/cims_newsletter/spring-2012/the-real-role-of-a-chief-innovation-officer/) that this person is an orchestrator, and it's an exciting trend for 2 reasons:
 
 > First, it signals a recognition that innovation is distinct from other functions, including R&D, Corporate Strategy and Marketing. In other words, innovation is accepted as incorporating both invention and new business creation. Secondly, it shows there is a mandate for companies to build a strong capability for breakthrough innovation.”
 > 
@@ -23,4 +23,4 @@ And what is innovation? Mark W. Johnson describes in [Viewpoint:The Role of the 
 
 Plus, I'd add that not all innovations are the big game-changers. Most look smaller. This chart from [The Four Levels of Innovation: Assess the Time, Effort, and Resources Necessary to Join the Ranks of Innovation](http://gbr.pepperdine.edu/2010/10/the-four-levels-of-innovation/) (Kris Miner, 2010) shows 4 levels:
 
-[![Innovation-levels-miner](https://djchuang.com/wp-content/uploads/2013/03/Innovation-levels-miner.gif)](http://gbr.pepperdine.edu/2010/10/the-four-levels-of-innovation/)
+[![Innovation-levels-miner](/wp-content/uploads/2013/03/Innovation-levels-miner.gif)](http://gbr.pepperdine.edu/2010/10/the-four-levels-of-innovation/)

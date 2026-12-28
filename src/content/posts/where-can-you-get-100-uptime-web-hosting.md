@@ -9,7 +9,7 @@ tags:
 ---
 
 When a service declares a 99.9% uptime guarantee might sounds kinda impressive. But [do the math](http://ezutc.com/info.php), and it turns out that 99.9% allows for 43 minutes of downtime per month or over 8 hours in a year, while 99.99% uptime is up to 4 minutes of downtime per month.  
-![](https://djchuang.com/wp-content/uploads/2011/09/100percentuptime.png)  
+![](/wp-content/uploads/2011/09/100percentuptime.png)  
 With [managed wordpress hosting](https://www.knownhost.com/wordpress-hosting.html) becoming more and more essential to our lives - work, play, personal, and e-commerce -- finding a reliable web hosting service can be elusive. Even with thorough research, past performance is no guarantee of future reliability and tech support responsiveness.
 
 So you do what you can with the time and effort you've got. Think about it, what can a company do to make good on a guarantee anyways? Pro-rated credit? Tech support response time? Battery backup? Network redundancy? Multiple data centers?

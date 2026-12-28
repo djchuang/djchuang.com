@@ -16,7 +16,7 @@ For me, what is of much greater interest and exciting and motivating is the powe
 
 **Just saying**. The way I love seeing communications work is like the big screen at the airport or train station, with real-time updated info for what is going on and when things are happening. No need to wait for everything to be finalized before communicating because sometimes things do change. In a digital world, change is as easy as a click to update.
 
-[![7914332_e1fa129541_o](https://djchuang.com/wp-content/uploads/2015/11/7914332_e1fa129541_o.jpg)](https://www.flickr.com/photos/johnseb/7914332)
+[![7914332_e1fa129541_o](/wp-content/uploads/2015/11/7914332_e1fa129541_o.jpg)](https://www.flickr.com/photos/johnseb/7914332)
 
 The corollary to this personal value of mine is this: when I cannot find or get information online for events or projects or things, in real-time or in progress, then I tend to think to myself, what a missed opportunity. Too bad too sad. Not a good thing to keep people in the dark, right? Don't we live in the 21st century and most people have a mobile device or smartphone at their fingertips to get the most current info right there right now?
 

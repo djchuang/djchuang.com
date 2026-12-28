@@ -1,7 +1,7 @@
 ---
 title: 7 Asian American Christian Philanthropy Examples
 date: 2018-11-04T16:18:01Z
-image: https://djchuang.com/wp-content/uploads/2018/11/antony-xia-506825-unsplash.jpg
+image: /wp-content/uploads/2018/11/antony-xia-506825-unsplash.jpg
 categories:
   - Asian American
   - generosity

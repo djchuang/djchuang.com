@@ -1,7 +1,7 @@
 ---
 title: "Silent Exodus: Asian American Christians Leaving Churches"
 date: 2017-12-09T06:57:43Z
-image: https://djchuang.com/wp-content/uploads/2017/12/15554567909_f1decc31eb_b.jpg
+image: /wp-content/uploads/2017/12/15554567909_f1decc31eb_b.jpg
 categories:
   - Asian American
   - church

@@ -12,7 +12,7 @@ Not every version of the Amazon Kindle has the **text-to-speech** function. Thes
 
 These **Amazon Kindle Fire Tablets** have Screen Reader, featuring "IVONA's award-winning natural language text-to-speech voice" ::
 
-[![Amazon Fire HD 8 Tablets](https://djchuang.com/wp-content/uploads/2019/06/f8_updated_p1_v2._CB478470759_.jpg)](https://amzn.to/2XfEixO)
+[![Amazon Fire HD 8 Tablets](/wp-content/uploads/2019/06/f8_updated_p1_v2._CB478470759_.jpg)](https://amzn.to/2XfEixO)
 
 -   **[Fire 7 Tablet](https://amzn.to/31xxriq)** (9th gen)
 -   **[Fire HD 8 with 16gb](https://amzn.to/2QlBhF8)** (8th gen)
@@ -55,6 +55,6 @@ E Ink Display Kindle readers that have "Read-to-Me: reads select books out loud 
 
 Or, if you just want any other Amazon Kindle eReader, with or without text-to-speech, you can get the latest and greatest at [amazon.com](http://amzn.to/28VTsjm)
 
-[![kindle-readers](https://djchuang.com/wp-content/uploads/2014/04/kindle-readers.jpg)](http://amzn.to/28VTsjm)
+[![kindle-readers](/wp-content/uploads/2014/04/kindle-readers.jpg)](http://amzn.to/28VTsjm)
 
 I hope this helps you find what you're looking for. (I just wanted to find a short list like this, is that too much to ask?)

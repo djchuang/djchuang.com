@@ -2,7 +2,7 @@
 title: 2 Best Directories to Find Asian American Therapists
 date: 2022-04-30T19:24:44Z
 description: Finding an Asian American counselor or therapist, mental health professional, is a little easier with these directories.
-image: https://djchuang.com/wp-content/uploads/2022/04/asianmhc-1-1.png
+image: /wp-content/uploads/2022/04/asianmhc-1-1.png
 categories:
   - Asian American
   - mental health
@@ -20,13 +20,13 @@ On this go around, let me share the 2 most valuable listings of race-conscious c
 
 ## Asian American Therapist Directory for [USA](https://www.asianmhc.org/therapists-us/) and [Canada](https://www.asianmhc.org/therapists-can/) @ [Asian Mental Health Collective](https://asianmhc.org)
 
-![](https://djchuang.com/wp-content/uploads/2022/04/asianmhc-.png)
+![](/wp-content/uploads/2022/04/asianmhc-.png)
 
 ---
 
 ## Asian for Mental Health Directory @ [asiansformentalhealth.com](https://asiansformentalhealth.com/)
 
-[![](https://djchuang.com/wp-content/uploads/2022/04/asianmh.png)](https://asiansformentalhealth.com/)
+[![](/wp-content/uploads/2022/04/asianmh.png)](https://asiansformentalhealth.com/)
 
 "Asians for Mental Health was created to help Asians feel seen, heard, and empowered in their journeys towards better mental health."
 
@@ -48,4 +48,4 @@ Asian Mental Health Collective (AMHC) is hosting the 2nd annual virtual [Transfo
 
 [The TransformAsian 2022 theme – “Breaking the Cycle”](https://www.asianmhc.org/transformasian2022/) – speaks to our commitment to destigmatize mental health issues important to Asian communities. Hear from speakers on topics such as internalized stigma, intergenerational trauma, and the model minority myth, as well as from special guests and performers.
 
-[![](https://djchuang.com/wp-content/uploads/2022/04/Register-Now-FB_TWT.png)](https://www.asianmhc.org/transformasian2022/)
+[![](/wp-content/uploads/2022/04/Register-Now-FB_TWT.png)](https://www.asianmhc.org/transformasian2022/)

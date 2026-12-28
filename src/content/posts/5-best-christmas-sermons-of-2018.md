@@ -1,7 +1,7 @@
 ---
 title: 5 Best Christmas Sermons of 2018
 date: 2018-12-28T16:08:58Z
-image: https://djchuang.com/wp-content/uploads/2018/12/newstoryla-fish.png
+image: /wp-content/uploads/2018/12/newstoryla-fish.png
 categories:
   - church
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Asian American pastors 10/29 lunch: Shared Power - Learning to Lead Well"
 date: 2013-10-21T22:00:34Z
-image: https://djchuang.com/wp-content/uploads/2013/10/1381532_10151634150917651_115234554_n.jpg
+image: /wp-content/uploads/2013/10/1381532_10151634150917651_115234554_n.jpg
 categories:
   - Asian American
   - church
@@ -19,4 +19,4 @@ tags:
 > 
 > This event is sponsored by [Talbot's Asian-American Doctor of Ministry Track](http://www.talbot.edu/dmin/asian-american/). Co-sponsors: NexGen and Jama's New Awakening '13
 
-[![talbot-aa-lunch-oct2013](https://djchuang.com/wp-content/uploads/2013/10/1381532_10151634150917651_115234554_n.jpg)](https://www.facebook.com/events/604607292911122/)
+[![talbot-aa-lunch-oct2013](/wp-content/uploads/2013/10/1381532_10151634150917651_115234554_n.jpg)](https://www.facebook.com/events/604607292911122/)

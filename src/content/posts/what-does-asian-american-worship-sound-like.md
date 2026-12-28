@@ -1,7 +1,7 @@
 ---
 title: What does Asian American worship sound like?
 date: 2018-07-03T16:11:07Z
-image: https://djchuang.com/wp-content/uploads/2017/12/15554567909_f1decc31eb_b.jpg
+image: /wp-content/uploads/2017/12/15554567909_f1decc31eb_b.jpg
 categories:
   - Asian American
   - church

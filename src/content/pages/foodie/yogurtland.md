@@ -7,7 +7,7 @@ Welcome to the first Yogurtland fan page on the Internet! [Yogurtland](http://ww
 
 The [**official Yogurtland website**](http://www.yogurt-land.com/) is [www.yogurt-land.com](http://www.yogurt-land.com/) - note the dash in the domain name. Go get [franchise information](http://www.yogurt-land.com/franchise/) at [the official company website](http://www.yogurt-land.com/franchise/).
 
-[![](https://djchuang.com/wp-content/uploads/2011/08/yogurtland_1.jpg)](http://yogurt-land.com)
+[![](/wp-content/uploads/2011/08/yogurtland_1.jpg)](http://yogurt-land.com)
 
 **Got a tip?** [Send in the scoop + add to this page >>](/contact/)
 
@@ -15,7 +15,7 @@ Yogurtland :: on Twitter [@YogurtlandInc](http://twitter.com/YogurtlandInc) + [Y
 
 *ed.note: since the launch of this page in 2011, Yogurtland has a professional marketing team and I'm no longer able to keep this up-to-date with the latest; this page is kept online for historical purposes*
 
-![Yogurtland Experience](https://djchuang.com/wp-content/uploads/2019/08/yogurtland-experience-768x344.png)
+![Yogurtland Experience](/wp-content/uploads/2019/08/yogurtland-experience.png)
 
 **List of flavors and toppings** \[compiled from [the official website](http://www.yogurt-land.com/flavors/) 9/29/11\] --
 

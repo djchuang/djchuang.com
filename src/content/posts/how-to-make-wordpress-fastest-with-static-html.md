@@ -2,7 +2,7 @@
 title: How to Make WordPress Fastest with Static HTML
 date: 2023-01-30T03:56:13Z
 description: .. affordable web hosting servers often aren't delivering WordPress content as fast as users would like or as fast as Google would want.
-image: https://djchuang.com/wp-content/uploads/2023/01/tran-mau-tri-tam-tZnbakTUcTI-unsplash-1.jpg
+image: /wp-content/uploads/2023/01/tran-mau-tri-tam-tZnbakTUcTI-unsplash-1.jpg
 categories:
   - internet
 tags:

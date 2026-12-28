@@ -10,7 +10,7 @@ tags:
 
 Here at the [ICANN 51 conference](http://la51.icann.org/en/) ([Internet Corporation for Assigned Names and Numbers](https://www.icann.org/)) in Los Angeles this week, sitting in on lots of policy details being examined and re-examined, so as it goes with a multi-stakeholder model of governance, and there's sidebar presentations of technical layers too.
 
-By the way, did you know there's now over [418 new gTLDs](https://www.flickr.com/photos/djchuang/15527966851/) up and running already? [![418gtlds](https://djchuang.com/wp-content/uploads/2014/10/418gtlds.jpg)](https://www.flickr.com/photos/djchuang/15527966851/)
+By the way, did you know there's now over [418 new gTLDs](https://www.flickr.com/photos/djchuang/15527966851/) up and running already? [![418gtlds](/wp-content/uploads/2014/10/418gtlds.jpg)](https://www.flickr.com/photos/djchuang/15527966851/)
 
 A question I heard during [one](http://la51.icann.org/en/schedule/mon-new-gtld) of the proceedings **sparked** my thinking about new possibilities ushered in with the new gTLD program (generic Top-Leel Domains): "What is truly the innovation with new gTLDs?" In other words, "What can the Internet do with new gTLDs that it can't do now?"
 

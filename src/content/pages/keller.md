@@ -3,7 +3,7 @@ title: Pastor Tim Keller
 date: 2023-05-19T17:10:54Z
 ---
 
-![Pastor Timothy Keller](https://djchuang.com/wp-content/uploads/2023/05/tk-2-w-frame-2.png)
+![Pastor Timothy Keller](/wp-content/uploads/2023/05/tk-2-w-frame-2.png)
 
 **Dr. Tim Keller** ([Redeemer Presbyterian Church](http://www.redeemer.com), New York City) — the most insightful and intellectually honest Bible teachers I've heard, deeply theological without a belittling tone to those with differing convictions. Gifted to speak in a winsome Gospel-centered way to Christians and non-Christians alike. Not afraid to read and use pop culture references. cf. Read [14 reasons why I like Keller](https://djchuang.com/2006/why-i-like-keller-more-than-piper/).
 

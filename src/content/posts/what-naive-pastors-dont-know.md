@@ -1,7 +1,7 @@
 ---
 title: what naive pastors don't know
 date: 2024-09-17T02:56:54Z
-image: https://djchuang.com/wp-content/uploads/2024/09/preacher-3448651684.jpg
+image: /wp-content/uploads/2024/09/preacher-3448651684.jpg
 categories:
   - church
 tags:

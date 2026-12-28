@@ -1,7 +1,7 @@
 ---
 title: If I were half a billionaire
 date: 2012-03-30T14:31:21Z
-image: https://djchuang.com/wp-content/uploads/2012/03/lottery-346973-tickets-jackpot.jpeg
+image: /wp-content/uploads/2012/03/lottery-346973-tickets-jackpot.jpeg
 categories:
   - generosity
   - journal
@@ -10,7 +10,7 @@ tags:
   - values
 ---
 
-Today's humongous $540 million jackpot for the [Mega Millions lottery](http://www.megamillions.com/) could really mess with someone's or a group of someones' finances. ![](https://djchuang.com/wp-content/uploads/2012/03/lottery-346973-tickets-jackpot.jpeg)The odds are slightly better that several people will split the winning rather than one solitary person; even though it's [statistically impossible to win](http://hellertown.patch.com/articles/record-mega-millions-jackpot-incites-lottery-fever), someone does.
+Today's humongous $540 million jackpot for the [Mega Millions lottery](http://www.megamillions.com/) could really mess with someone's or a group of someones' finances. ![](/wp-content/uploads/2012/03/lottery-346973-tickets-jackpot.jpeg)The odds are slightly better that several people will split the winning rather than one solitary person; even though it's [statistically impossible to win](http://hellertown.patch.com/articles/record-mega-millions-jackpot-incites-lottery-fever), someone does.
 
 And what if I were to win the lottery and a large chunk of change? Here's what I'd do (and by blogging it I'm going on the record, so that means you could call me on it if I deviate off plan)  --
 

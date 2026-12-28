@@ -1,7 +1,7 @@
 ---
 title: Wisdom for Life Stages, Seasons, and Decades that Many People Go Through
 date: 2022-03-22T16:56:11Z
-image: https://djchuang.com/wp-content/uploads/2022/03/zero-take-LIeAPq4Ldx4-unsplash-scaled-1.jpeg
+image: /wp-content/uploads/2022/03/zero-take-LIeAPq4Ldx4-unsplash-scaled-1.jpeg
 imageAlt: seasons
 categories:
   - dialogue

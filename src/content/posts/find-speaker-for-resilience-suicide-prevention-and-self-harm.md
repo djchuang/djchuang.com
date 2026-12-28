@@ -1,7 +1,7 @@
 ---
 title: Find Speaker for Resilience, Suicide Prevention and Self Harm
 date: 2019-04-27T22:02:13Z
-image: https://djchuang.com/wp-content/uploads/2019/04/Screenshot-2019-04-28-at-1.30.39-PM.png
+image: /wp-content/uploads/2019/04/Screenshot-2019-04-28-at-1.30.39-PM.png
 categories:
   - conference
   - mental health

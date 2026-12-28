@@ -1,7 +1,7 @@
 ---
 title: influential pastors that the next generation are watching
 date: 2023-12-29T04:01:04Z
-image: https://djchuang.com/wp-content/uploads/2023/12/declining-trust-with-pastors-1.png
+image: /wp-content/uploads/2023/12/declining-trust-with-pastors-1.png
 categories:
   - church
 tags:
@@ -12,7 +12,7 @@ In our extra-polarized American society, who will be the role model and moral co
 
 This thing of pastoral leadership influence is such a fragile things nowadays. [Trust in pastors fell for the 3rd straight year and reached an all-time low of 34%, according to the latest Gallup survey in 2023.](https://research.lifeway.com/2023/01/30/public-trust-in-pastors-falls-to-historic-low/)
 
-![](https://djchuang.com/wp-content/uploads/2023/12/declining-trust-with-pastors-400x245.png)
+![](/wp-content/uploads/2023/12/declining-trust-with-pastors-400x245.png)
 
 What can we do? Who can we look to? Here's a list of younger pastors and preachers (in their 40s or younger) that seem to me to be doing decently well. (listed in no particular order; subjectively compiled)—
 

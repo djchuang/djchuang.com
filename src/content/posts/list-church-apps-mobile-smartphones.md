@@ -1,7 +1,7 @@
 ---
 title: List of church apps for mobile smartphones
 date: 2016-07-23T02:31:13Z
-image: https://djchuang.com/wp-content/uploads/2016/07/yura-fresh-n31x0hhnzOs-unsplash-scaled-1.jpg
+image: /wp-content/uploads/2016/07/yura-fresh-n31x0hhnzOs-unsplash-scaled-1.jpg
 imageAlt: smartphone with mobile apps
 categories:
   - church

@@ -12,15 +12,15 @@ What happens when someone does a web search on your name? Are you telling your o
 
 **You have to have a web presence.** Tell your own story. Having a personal website (or blog) is being called **personal branding**. There are books and many articles written about why it's important. Finding examples is sorta scattered all over the web. Here's 5 basic types of personal websites to help visualize what your web presence could look like:
 
-[![](https://djchuang.com/wp-content/uploads/2011/03/about-me-djchuang-300x212.png)](http://about.me/djchuang)
+[![](/wp-content/uploads/2011/03/about-me-djchuang.png)](http://about.me/djchuang)
 
-[![](https://djchuang.com/wp-content/uploads/2011/03/debbieweil-300x198.png)](http://www.debbieweil.com/)
+[![](/wp-content/uploads/2011/03/debbieweil.png)](http://www.debbieweil.com/)
 
-[![](https://djchuang.com/wp-content/uploads/2011/03/artiedavis-300x185.png)](http://artiedavis.com/)
+[![](/wp-content/uploads/2011/03/artiedavis.png)](http://artiedavis.com/)
 
-[![](https://djchuang.com/wp-content/uploads/2011/03/guykawasaki-300x188.png)](http://www.guykawasaki.com/)
+[![](/wp-content/uploads/2011/03/guykawasaki.png)](http://www.guykawasaki.com/)
 
-[![eventcaptureonline.com](https://djchuang.com/wp-content/uploads/2011/03/eventcapture-300x202.png)](http://eventcaptureonline.com/)
+[![eventcaptureonline.com](/wp-content/uploads/2011/03/eventcapture.png)](http://eventcaptureonline.com/)
 
 1\. **single web page** - A basic web presence; a landing page; a digital business card:
 

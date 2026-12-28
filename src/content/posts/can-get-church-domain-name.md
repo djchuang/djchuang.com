@@ -1,7 +1,7 @@
 ---
 title: How can I get a .CHURCH domain name?
 date: 2014-02-22T01:15:11Z
-image: https://djchuang.com/wp-content/uploads/2014/02/Screen-Shot-2023-06-27-at-10.05.47-PM-1.png
+image: /wp-content/uploads/2014/02/Screen-Shot-2023-06-27-at-10.05.47-PM-1.png
 categories:
   - church
   - internet

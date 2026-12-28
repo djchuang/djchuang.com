@@ -2,7 +2,7 @@
 title: Mental Health Therapists for People of Color
 date: 2021-07-23T21:51:49Z
 description: Let's make it easier to find mental health professionals, counselors, and therapists who are culturally competent for people of color and BIPOC.
-image: https://djchuang.com/wp-content/uploads/2019/10/chair-coffee-shop-counter-597929-1.jpg
+image: /wp-content/uploads/2019/10/chair-coffee-shop-counter-597929-1.jpg
 categories:
   - Asian American
   - mental health

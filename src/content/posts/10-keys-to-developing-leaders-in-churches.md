@@ -22,4 +22,4 @@ And, for you visual learners, here's a score card (below) that your organization
 
 But if you're serious about developing more leaders in your church (serious enough to invest in it) Leadership Network has a new experience for churches to develop a customized model for leadership developing, replicating, and multiplying leaders for both inside and outside of the church -- get all the info at [leadnet.org/leadershipdevelopment](http://leadnet.org/leadershipdevelopment).
 
-![LDLC-BLANK-10-ITEM-REPORT-CARD](https://djchuang.com/wp-content/uploads/2016/02/LDLC-BLANK-10-ITEM-REPORT-CARD.jpg)
+![LDLC-BLANK-10-ITEM-REPORT-CARD](/wp-content/uploads/2016/02/LDLC-BLANK-10-ITEM-REPORT-CARD.jpg)

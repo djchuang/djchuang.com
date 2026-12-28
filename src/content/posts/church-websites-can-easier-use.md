@@ -19,7 +19,7 @@ Right on! The most effective websites make the call-to-action as easy as possibl
 
 So I thought I'd take some time and **count** just how many **clicks** it takes, on the best-designed websites, according to ChurchRelevance's [40 Great Church Websites](http://churchrelevance.com/resources/top-75-church-websites/). With [99% of web visitors having a screen resolution of 1024x768 pixels or higher](http://www.w3schools.com/browsers/browsers_Display.asp), I chose to use a 1024x768 browser size. This exercise is to count the number of clicks (and scrolling, where applicable) it takes for me to find the worship service times and a location on a church website. Granted, it's more challenging for churches to present info for multiple locations (aka multi-site churches) but plenty of single-location churches make it harder than it needs to be to find service times & location.
 
-![Brainerd_Baptist_Church](https://djchuang.com/wp-content/uploads/2015/01/Brainerd_Baptist_Church___Chattanooga__Tennessee.png)
+![Brainerd_Baptist_Church](/wp-content/uploads/2015/01/Brainerd_Baptist_Church___Chattanooga__Tennessee.png)
 
 **0 click (no scrolling needed!)**
 

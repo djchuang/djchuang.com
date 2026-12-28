@@ -10,7 +10,7 @@ tags:
 
 Made a new discovery at Disneyland this weekend, proclaiming the great story of Christmas. First time I've heard of this tradition called [**Candlelight**](https://djchuang.com/on/candlelight-disneyland/), and even my huge-Disneyland-relative Rachelle didn't know about this most awesome annual experience.
 
-[![candlelight-disneyland](https://djchuang.com/wp-content/uploads/2014/12/candlelight-disneyland.png)](https://djchuang.com/on/candlelight-disneyland/)
+[![candlelight-disneyland](/wp-content/uploads/2014/12/candlelight-disneyland.png)](https://djchuang.com/on/candlelight-disneyland/)
 
 Last night as we were ready to close out our day and walking out towards Main Street for dinner off-site, there over the speakers was the beautiful sounds of beloved Christmas hymns accompanied by organ music. Of course, being worship lovers (with our own family tradition of the [**OC Christmas Tour**](/oc-christmas-tour-2011-recap/) \[[schedule for 2014](http://bit.ly/11Mpg1y)\] where we attend Christmas worship services at as many different churches [every](/mapping-out-a-dc-christmas-tour-2013/) [year](/12-days-before-christmas-eve/); our record is [10](/oc-christmas-tour-2011-recap/)), we sang along. Then as we worked our way to the Main Entrance and the giant Christmas tree, there before us was this mass choir with probably over 300 members! We caught a few minutes of the 1st session, and good thing there was a 2nd session at 7:50pm last night.
 

@@ -8,8 +8,8 @@ categories:
 ---
 
 Join in and watch the free livestream video for the Verge Conference 2012 today (Wed) and tomorrow (Thurs) at  [http://live.mediasocial.tv/verge](http://live.mediasocial.tv/verge) - amazing lineup of speakers speaking about being missional in the city and around the world as disciples of Christ. Join with over 500+ simulcast (livestream) locations in over 40+ countries around the world! \[update: [**scroll below to find the afternoon UNCONFERENCES**](#unconf)!\]  
-[![](https://djchuang.com/wp-content/uploads/2012/02/Verge-2012-Livestream-2-300x111.png)](http://live.mediasocial.tv/verge)  
-![](https://djchuang.com/wp-content/uploads/2012/02/Verge-2012-Day-2-192x300.png)See the liveblog with [Verge Conference 2012 notes](http://thegospelcoalition.org/blogs/justintaylor/) from Justin Taylor \[bookmark it!\]
+[![](/wp-content/uploads/2012/02/Verge-2012-Livestream-2.png)](http://live.mediasocial.tv/verge)  
+![](/wp-content/uploads/2012/02/Verge-2012-Day-2.png)See the liveblog with [Verge Conference 2012 notes](http://thegospelcoalition.org/blogs/justintaylor/) from Justin Taylor \[bookmark it!\]
 
 [Download the Verge 2012 Conference Booklet free](http://www.vergenetwork.org/2012/02/24/verge-2012-conference-booklet-free-advance-copy/) (for a tweet)
 

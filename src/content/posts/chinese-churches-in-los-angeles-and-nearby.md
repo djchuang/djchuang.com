@@ -1,7 +1,7 @@
 ---
 title: Chinese churches in Los Angeles and nearby
 date: 2025-05-31T21:00:47Z
-image: https://djchuang.com/wp-content/uploads/2025/05/cefcla-building.jpg
+image: /wp-content/uploads/2025/05/cefcla-building.jpg
 categories:
   - Asian American
   - church

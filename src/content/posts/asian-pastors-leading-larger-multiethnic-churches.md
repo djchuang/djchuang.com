@@ -1,7 +1,7 @@
 ---
 title: Asian Pastors Leading Larger Multiethnic Churches
 date: 2022-06-11T01:46:46Z
-image: https://djchuang.com/wp-content/uploads/2022/06/beulah-ca-danielim2022-1.jpg
+image: /wp-content/uploads/2022/06/beulah-ca-danielim2022-1.jpg
 imageAlt: Daniel Sangi Im at Beulah
 categories:
   - Asian American
@@ -57,6 +57,6 @@ When I authored the book in 2016, [MultiAsian.Church: A Future for Asian America
 
 Perhaps this is a sign of how the churches in North America are beginning to realize the global church is much more than a white normativity, which comprises the majority of publications, events, and content being produced by Christian media.
 
-[![](https://djchuang.com/wp-content/uploads/2022/06/global-christianity-768x559-1.png)](https://www.gordonconwell.edu/blog/the-100-year-shift-of-christianity-to-the-south/)
+[![](/wp-content/uploads/2022/06/global-christianity-768x559-1.png)](https://www.gordonconwell.edu/blog/the-100-year-shift-of-christianity-to-the-south/)
 
 With the [shifts in global Christianity moving south and east](https://www.gordonconwell.edu/blog/the-100-year-shift-of-christianity-to-the-south/), namely increasing numbers of Christians in South America, Africa, and Asia, while overall statistics have indicated declining numbers in North America and Europe, [for over 100 years](https://www.gordonconwell.edu/blog/the-100-year-shift-of-christianity-to-the-south/), not just in the current generation, as some voices raise an alarm of the American churches' decline.

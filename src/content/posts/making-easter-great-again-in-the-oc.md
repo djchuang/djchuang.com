@@ -1,7 +1,7 @@
 ---
 title: Making Easter Great Again in the OC
 date: 2016-03-19T17:49:36Z
-image: https://djchuang.com/wp-content/uploads/2016/03/Screen-Shot-2016-03-19-at-11.07.22-AM.png
+image: /wp-content/uploads/2016/03/Screen-Shot-2016-03-19-at-11.07.22-AM.png
 categories:
   - church
 tags:
@@ -20,4 +20,4 @@ You're welcome to come along with us or find worship times that work for your fa
 
 We have put our own schedule together yet—will update this blog post when we have a tentative run sheet planned out.
 
-[![oceaster2016](https://djchuang.com/wp-content/uploads/2016/03/Screen-Shot-2016-03-19-at-11.07.22-AM-1024x439.png)](https://www.pinterest.com/djchuang/easter-in-the-oc-2016/)
+[![oceaster2016](/wp-content/uploads/2016/03/Screen-Shot-2016-03-19-at-11.07.22-AM.png)](https://www.pinterest.com/djchuang/easter-in-the-oc-2016/)

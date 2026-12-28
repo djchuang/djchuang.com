@@ -1,7 +1,7 @@
 ---
 title: Least Churched Cities in America
 date: 2011-05-09T14:39:01Z
-image: https://djchuang.com/wp-content/uploads/2011/05/barna-unchurched-042215-ig-6.jpg
+image: /wp-content/uploads/2011/05/barna-unchurched-042215-ig-6.jpg
 categories:
   - church
   - internet
@@ -77,6 +77,6 @@ The 1000s of church leaders gathering at the [Exponential Conference - National 
 
 // \[Update April 2015: via Barna Group's [What Are the Least Churched Cities in the U.S.?](http://cities.barna.org/barna-cities-the-top-churchless-metro-areas/)\]
 
-[![barna-unchurched-042215](https://djchuang.com/wp-content/uploads/2011/05/barna-unchurched-042215-ig-6.jpg)](http://cities.barna.org/barna-cities-the-top-churchless-metro-areas/)
+[![barna-unchurched-042215](/wp-content/uploads/2011/05/barna-unchurched-042215-ig-6.jpg)](http://cities.barna.org/barna-cities-the-top-churchless-metro-areas/)
 
 Barna's definition of churchless and unchurched = Respondents who say they have not attended church within the past six months are classified as "Churchless." //

@@ -12,7 +12,7 @@ The Internet has already seen the launching of [250+ new generic top-level domai
 
 One of the statistics that's been quoted in several presentations (cf. [montymetzger](http://www.slideshare.net/montymetzger/digital-big-bang-new-tlds-new), [SparkDotMe](http://www.slideshare.net/SparkDotMe/sparkme-monty)) is that "**50% of Interbrand's Top 100 Global Brands applied"** for new gTLDs. You could verify this yourself by comparing the list of [Interbrand's Top 100 Global Brands](http://www.interbrand.com/en/best-global-brands/2013/top-100-list-view.aspx) and the [list of new gTLD applications](https://gtldresult.icann.org/application-result/applicationstatus).
 
-![](https://djchuang.com/wp-content/uploads/2024/02/ARI-The_New_TLD_Reveal_Day6c_hyh3dr.jpg)
+![](/wp-content/uploads/2024/02/ARI-The_New_TLD_Reveal_Day6c_hyh3dr.jpg)
 
 According to ARI Registry Services' [Infographic: A glimpse of what the Internet will look like in the near future](http://www.ariservices.com/news-infographic-a_glimpse_of_what_the_internet_will_look_like_in_the_near_future.php) \[emphasis added, and image above is an excerpt of that infographic\] --
 

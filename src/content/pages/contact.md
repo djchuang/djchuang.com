@@ -1,7 +1,7 @@
 ---
 title: Contact
 date: 2024-07-30T03:37:40Z
-image: https://djchuang.com/wp-content/uploads/2019/08/cellphone-communication-device-594452-1.jpg
+image: /wp-content/uploads/2019/08/cellphone-communication-device-594452-1.jpg
 ---
 
 Contact me using your preferred channel or [use contact form below](#form):

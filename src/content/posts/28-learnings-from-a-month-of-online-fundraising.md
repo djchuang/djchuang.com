@@ -10,7 +10,7 @@ tags:
 
 The campaign known as [February is Fundraising](/february-is-fundraising-every-day-all-month/) has ended. Here's a list of 28 things I learned in making a daily video update about my online fundraising effort to support my work as a [Strategy Consultant](https://djchuang.com/donate) for [Ambassador Network](http://ambassadornet.org) - a new church planting network of multiplying, multiethnic, missional churches. (This list is in no particular order)
 
-[![djchuang-feb](https://djchuang.com/wp-content/uploads/2013/03/djchuang-feb.png)](http://www.youtube.com/playlist?list=PLxFsha7uj8TPTBxUXMNez0NMFNE_14g74)
+[![djchuang-feb](/wp-content/uploads/2013/03/djchuang-feb.png)](http://www.youtube.com/playlist?list=PLxFsha7uj8TPTBxUXMNez0NMFNE_14g74)
 
 1.  Fundraising is not easy. I knew that going in. Doing this month-long campaign gave me a chance to experience it first-hand. And there's a particular challenge for any person, especially one of Asian heritage, to be asking for help. Very humbling; very hard.
 2.  Fundraising takes time. A staff-worker with a campus-ministry for over 25+ years passed along this insight based on his experience: "*... it really is a process with tough critical mass (8-30 months of near full-time effort) plus 4-10 hours week afterwards (forever).*"

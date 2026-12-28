@@ -7,8 +7,8 @@ categories:
 
 2 fast-growing religions were made in America: Mormonism and Jehovah's Witnesses. They may well still be on that growth-spurt, not just in the United States, but around the world. Both are adapted from Christianity and yet have diverged in ways that many call unorthodox or heretical. Most obviously, both make very significant additions and/or changes to the Bible that [40,000 other Christian sects & denominations](http://christianity.about.com/od/denominations/p/christiantoday.htm) [around the world](http://www.gordonconwell.edu/lifelong_learners/worldchristianencyclopedia) uphold as Gospel. Both exhibit qualities of conservative values and extremely high morals and American salesmanship. one might say they're the ultimate of religious franchising.
 
-[![](https://djchuang.com/wp-content/uploads/2011/06/mormon-video-series-300x196.jpg)](http://www.broadway.com/videos/153565/a-month-of-mormon-day-15-choreography/)  
-[![](https://djchuang.com/wp-content/uploads/2011/06/nbc-ishot-1106021-300x207.jpg)](http://www.latenightwithjimmyfallon.com/video/andrew-rannells-52411/1329926/)
+[![](/wp-content/uploads/2011/06/mormon-video-series.jpg)](http://www.broadway.com/videos/153565/a-month-of-mormon-day-15-choreography/)  
+[![](/wp-content/uploads/2011/06/nbc-ishot-1106021.jpg)](http://www.latenightwithjimmyfallon.com/video/andrew-rannells-52411/1329926/)
 
 And now they're mainstreaming.
 

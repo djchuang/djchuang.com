@@ -1,7 +1,7 @@
 ---
 title: Mental Health & Asian American Churches
 date: 2020-01-13T19:27:41Z
-image: https://djchuang.com/wp-content/uploads/2019/05/erasingshame-cover-1.jpg
+image: /wp-content/uploads/2019/05/erasingshame-cover-1.jpg
 ---
 
 "***Mental Health & Asian American Churches***" - presented by DJ Chuang, at Logos Seminary (January 14, 2020)

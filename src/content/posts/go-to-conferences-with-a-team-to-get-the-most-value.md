@@ -16,7 +16,7 @@ Being a conference junkie and having gone a few rounds with 'em, my top-of-mind 
 Too often, people go to a conference alone, get all jazzed about an idea, but have the hardest time getting the idea across to the others since the people back home didn't hear and experience the conference. Talk about hitting the brick wall. Yeah, there's some value for getting inspired and/or recharged. There's so much **more value** when you can take ideas home to implement and turn it into reality!
 
 That's why I love the way [Sticky Teams 2.0](http://northcoasttraining.org/conference/stickyteams-2/) is encouraging teams to come. Registration fee is $269 (early bird rate ends **9/2**) and the registered person gets to bring 2 others for free! And the conference organizers, who I got to meet earlier this week, are anticipating the event to sell out soon. Only 130 seats left at the time of this writing. (Aside: I like seeing that real-time seating countdown.)  
-[![](https://djchuang.com/wp-content/uploads/2011/08/sticky20.png)](http://northcoasttraining.org/conference/stickyteams-2/)
+[![](/wp-content/uploads/2011/08/sticky20.png)](http://northcoasttraining.org/conference/stickyteams-2/)
 
 And, I'll be there myself. I'm doing a breakout session on social media --
 

@@ -26,7 +26,7 @@ I'll be mentioning a curated set of articles, related resources, and other thing
 
 [**Links:** A Brief History of Evangelical Racial Insensitivity](/asian/#racism)
 
-[![](https://djchuang.com/wp-content/uploads/2020/06/ct-oct2014-46712.jpg)](http://www.christianitytoday.com/ct/2014/october/)
+[![](/wp-content/uploads/2020/06/ct-oct2014-46712.jpg)](http://www.christianitytoday.com/ct/2014/october/)
 
 [\[YouTube Playlist\] "Altered Egos: Gospel, Pop Culture + Asian American Identity" (May 21, 2016)](https://www.youtube.com/playlist?list=PLygQ8zLF2JZvg9TrRV9RoNoUICzHbfBjE) #videos
 

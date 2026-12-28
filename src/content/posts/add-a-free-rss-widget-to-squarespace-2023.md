@@ -2,7 +2,7 @@
 title: Add a Free RSS Feed Widget to Squarespace (2023)
 date: 2023-01-14T22:25:04Z
 description: Something so simple like an RSS feed widget shouldn't be so expensive.. found there are freemium ones in 2023.
-image: https://djchuang.com/wp-content/uploads/2023/01/1666186802062_RSS_hero-1.png
+image: /wp-content/uploads/2023/01/1666186802062_RSS_hero-1.png
 categories:
   - internet
 tags:

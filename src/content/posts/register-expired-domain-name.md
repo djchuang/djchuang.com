@@ -1,7 +1,7 @@
 ---
 title: How to register an expired domain name
 date: 2017-06-10T00:23:33Z
-image: https://djchuang.com/wp-content/uploads/2017/06/gtld-lifecycle.jpg
+image: /wp-content/uploads/2017/06/gtld-lifecycle.jpg
 categories:
   - internet
 tags:
@@ -19,7 +19,7 @@ Here's a typical timeline after a domain name expires:
 -   Redemption Grace Period (30 days)
 -   Pending Delete (up to 5 days)
 
-[![](https://djchuang.com/wp-content/uploads/2017/06/gtld-lifecycle.jpg)](https://www.icann.org/resources/pages/gtld-lifecycle-2012-02-25-en)
+[![](/wp-content/uploads/2017/06/gtld-lifecycle.jpg)](https://www.icann.org/resources/pages/gtld-lifecycle-2012-02-25-en)
 
 If the expired domain name was yours, then you might have around 30-60 days to renew it. Some additional fee may be required, but it's possible that renew without penalty within 30 days of expiration. Bottom line, if you want to **renew it**, do it **as soon as possible**.
 

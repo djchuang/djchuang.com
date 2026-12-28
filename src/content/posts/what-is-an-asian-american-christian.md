@@ -1,7 +1,7 @@
 ---
 title: What is an Asian American Christian?
 date: 2012-02-12T18:33:39Z
-image: https://djchuang.com/wp-content/uploads/2012/02/aafaces1.png
+image: /wp-content/uploads/2012/02/aafaces1.png
 categories:
   - Asian American
   - church
@@ -17,7 +17,7 @@ Astutely noted in [this New York Times article](http://www.nytimes.com/2012/02/1
 
 > Many in this country have probably never even heard of this subcategory on the religious spectrum. But if you are a relatively recent graduate of the Ivy League or another top-tier college, you will probably recognize the species. ... Like Lin, **many Asian-American Christians have deep personal faith, but they are also, notably, almost never culture warriors.** That is simply not what is emphasized in their churches and college Christian fellowships, including the one that played such a formative role in Lin’s life at Harvard.
 
-![](https://djchuang.com/wp-content/uploads/2012/02/aafaces1.png)
+![](/wp-content/uploads/2012/02/aafaces1.png)
 
 There are few faces to represent Asian American Christians. Yes, there are a few popular Christian pastors & ministry leaders who are Asian Americans: [Francis Chan](http://www.francischan.org/), [Ravi Zacharias](http://www.rzim.org/), [Sam Chand](http://samchand.com/home.html), [Bruce Fong](http://brucefong.wordpress.com/), [Dave Gibbons](http://davegibbons.tv/), [Ken Fong](https://djchuang.com/2006/the-ever-radical-pastor-ken-fong/), Paul Tokunaga, [Peter Cha,](http://www.faithandleadership.com/multimedia/peter-cha-my-own-jerusalem) Jeanette Yep, [Soong-Chan Rah](http://profrah.com/), [Eugene Cho](http://eugenecho.com/), [Charles Lee](http://charlestlee.com/); and yet not all of them would be necessarily fit in the subcategory of **Asian American Christianity**.
 

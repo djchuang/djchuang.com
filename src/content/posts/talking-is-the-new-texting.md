@@ -1,7 +1,7 @@
 ---
 title: talking is the new texting
 date: 2011-06-15T18:11:11Z
-image: https://djchuang.com/wp-content/uploads/2011/06/app-blipme.png
+image: /wp-content/uploads/2011/06/app-blipme.png
 categories:
   - dialogue
   - internet
@@ -11,12 +11,12 @@ tags:
   - talk
 ---
 
-There are times when you want to get a message to someone and typing a text message takes too long or won't fit in 140 characters. Or, you don't have the time to talk on the phone so you don't call because you're not sure they won't answer and you don't want to wait for voicemail. And you don't want to be **"that guy"** who calls someone in the middle of a meeting.![](https://djchuang.com/wp-content/uploads/2011/06/app-talkbox.png)  
-![](https://djchuang.com/wp-content/uploads/2011/06/app-heytell.jpg)  
-![](https://djchuang.com/wp-content/uploads/2011/06/app-kakaotalk.png)  
-![](https://djchuang.com/wp-content/uploads/2011/06/app-blipme.png)  
-![](https://djchuang.com/wp-content/uploads/2011/06/app-tikl.jpg)  
-![](https://djchuang.com/wp-content/uploads/2011/06/app-pingchat.jpg)  
+There are times when you want to get a message to someone and typing a text message takes too long or won't fit in 140 characters. Or, you don't have the time to talk on the phone so you don't call because you're not sure they won't answer and you don't want to wait for voicemail. And you don't want to be **"that guy"** who calls someone in the middle of a meeting.![](/wp-content/uploads/2011/06/app-talkbox.png)  
+![](/wp-content/uploads/2011/06/app-heytell.jpg)  
+![](/wp-content/uploads/2011/06/app-kakaotalk.png)  
+![](/wp-content/uploads/2011/06/app-blipme.png)  
+![](/wp-content/uploads/2011/06/app-tikl.jpg)  
+![](/wp-content/uploads/2011/06/app-pingchat.jpg)  
 Talking is faster than texting. What if you can send a voice message?
 
 There's an emerging genre of mobile apps that let's you send voice messages! These apps go by a different names, like: voice messenger, push-to-talk, touch-to-talk, walkie-talkie, voice notes, multimedia messaging. Here's what's out there:

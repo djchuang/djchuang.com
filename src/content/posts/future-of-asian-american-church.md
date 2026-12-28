@@ -1,7 +1,7 @@
 ---
 title: Future of Asian American Church
 date: 2013-10-09T21:26:59Z
-image: https://djchuang.com/wp-content/uploads/2010/12/asianpopul2008.png
+image: /wp-content/uploads/2010/12/asianpopul2008.png
 categories:
   - Asian American
   - church

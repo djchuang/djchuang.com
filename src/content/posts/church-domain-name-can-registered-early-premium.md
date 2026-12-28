@@ -13,7 +13,7 @@ tags:
 
 September 10th, 2014 at 9:00am PDT (16:00 UTC) will mark the start of a 7-day period called the Early Access Program (EAP) that allows anyone in the world to register a domain name ending with a **.CHURCH** extension on a first-come first-serve basis. The premiums are the highest on the first day, and then the premium becomes lower on the following days, and so does the opportunity to get the domain you might want.
 
-![fbcdallas2](https://djchuang.com/wp-content/uploads/2014/09/fbcdallas2.jpg)
+![fbcdallas2](/wp-content/uploads/2014/09/fbcdallas2.jpg)
 
 I found 3 registrars that have **EAP registration for .CHURCH domain names** (there may be more out there, but they don't make 'em easy to find) and the corresponding minimum EAP premium fees (as published on their website):
 

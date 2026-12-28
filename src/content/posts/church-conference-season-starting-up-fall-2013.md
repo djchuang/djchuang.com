@@ -6,7 +6,7 @@ categories:
   - conference
 ---
 
-![fall2013confs](https://djchuang.com/wp-content/uploads/2013/09/fall2013confs.png)When I connect with church leaders in person or online, one of the most frequently asked question is what conference should they go to. That's not an easy question. And in the coming months, I'll be at these 5 church conferences as a speaker in some way shape or form. I'm making time for these, maybe you should too. I'd **love** to connect with you pastors and church leaders at 1 or more of these events::
+![fall2013confs](/wp-content/uploads/2013/09/fall2013confs.png)When I connect with church leaders in person or online, one of the most frequently asked question is what conference should they go to. That's not an easy question. And in the coming months, I'll be at these 5 church conferences as a speaker in some way shape or form. I'm making time for these, maybe you should too. I'd **love** to connect with you pastors and church leaders at 1 or more of these events::
 
 -   Oct 7-10 **[Exponential LA](https://www.exponential.org/expo2013/)** at Saddleback Church @ Lake Forest, CA  
     The largest church planting conference west of the Mississippi! We need more new churches, plain and simple. I'll be facilitating 2 workshops on multi-site churches and multi-ethnic/multi-Asian churches.

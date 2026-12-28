@@ -1,7 +1,7 @@
 ---
 title: KevJumba Interview on Asian America Podcast
 date: 2017-11-19T03:03:26Z
-image: https://djchuang.com/wp-content/uploads/2017/11/Screen-Shot-2017-11-18-at-6.38.16-PM.png
+image: /wp-content/uploads/2017/11/Screen-Shot-2017-11-18-at-6.38.16-PM.png
 categories:
   - Asian American
   - social media
@@ -18,7 +18,7 @@ There's a little web chatter about KevJumba going dark in 2014, like at YOMYOMF,
 
 In September, [Ken Fong interviewed Kevin Wu](http://asianamericapodcast.com/?podcasts=kevjumba) on his podcast, [Asian America: the Ken Fong Podcast](http://asianamericapodcast.com). (I'm surprised it's not on the leaderboard as a most popular episode there, yet.) Depending on your interest, you might like the backstory of his YouTube popularity, his new ambition for acting in films, his near-death experience, and his spiritual journey in seeking different religions.
 
-[![](https://djchuang.com/wp-content/uploads/2017/11/Screen-Shot-2017-11-18-at-6.38.16-PM.png)](http://asianamericapodcast.com/?podcasts=kevjumba)
+[![](/wp-content/uploads/2017/11/Screen-Shot-2017-11-18-at-6.38.16-PM.png)](http://asianamericapodcast.com/?podcasts=kevjumba)
 
 *Episode description*: "YouTube star KevJumba talks about his early days as one of the internet's first social media sensations. Kevin also discusses his foray into feature films, his awesome dad, the car accident that almost killed him, and his focus on spirituality."
 

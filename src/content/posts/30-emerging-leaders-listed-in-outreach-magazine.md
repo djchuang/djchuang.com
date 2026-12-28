@@ -11,8 +11,8 @@ This article "**New Voices, New Directions**" (by Tim Willard and Lindy Lowry [@
 
 > "From pastors to social justice advocates to musicians and artists, the evangelical landscape brims with young leaders striving not for the limelight, but to cast a light..."
 
-[![](https://djchuang.com/wp-content/uploads/2011/08/outreach-92011.jpg)](http://www.outreachmagazine.com/magazine/recent-issues/4296-SeptOct-2011-The-Leadership-Issue.html)  
-![](https://djchuang.com/wp-content/uploads/2011/08/newvoices.gif) "**New Voices, New Directions**" introduces 30 emerging influencers who are reshaping leadership itself. Outreach Magazine partnered with [Catalyst](http://www.catalystspace.com/) Director [Brad Lomenick](http://BradLomenick.com) to assemble this list ::
+[![](/wp-content/uploads/2011/08/outreach-92011.jpg)](http://www.outreachmagazine.com/magazine/recent-issues/4296-SeptOct-2011-The-Leadership-Issue.html)  
+![](/wp-content/uploads/2011/08/newvoices.gif) "**New Voices, New Directions**" introduces 30 emerging influencers who are reshaping leadership itself. Outreach Magazine partnered with [Catalyst](http://www.catalystspace.com/) Director [Brad Lomenick](http://BradLomenick.com) to assemble this list ::
 
 Tyler Merrick [Project7.com](http://Project7.com)  
 Eugene Cho [OneDaysWages.org](http://OneDaysWages.org)  

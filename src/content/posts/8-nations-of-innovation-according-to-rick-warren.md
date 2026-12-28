@@ -10,7 +10,7 @@ tags:
 
 They probably had a good reason to call the TEDx event in Orange County [TEDxOrangeCoast](http://tedxorangecoast.com/) instead of TEDxOrangeCounty. Did you know there are (at least) 8 Orange Counties: [California](http://www.oc.ca.gov), [Florida](http://www.orangecountyfl.net), [North Carolina](http://www.co.orange.nc.us/), [New York](www.co.orange.ny.us), [Indiana](http://www.orangecountyindiana.info/), [Texas](http://www.co.orange.tx.us/), [Vermont](http://en.wikipedia.org/wiki/Orange_County,_Vermont), [Virginia](http://www.orangecova.com/)...
 
-[![](https://djchuang.com/wp-content/uploads/2011/06/tedxoc-300x201.png)](http://tedxorangecoast.com/videos/)  
+[![](/wp-content/uploads/2011/06/tedxoc.png)](http://tedxorangecoast.com/videos/)  
 
 <iframe src="https://www.youtube.com/embed/xPqNtOrTdlU" title="YouTube video" loading="lazy" allowfullscreen></iframe>
 

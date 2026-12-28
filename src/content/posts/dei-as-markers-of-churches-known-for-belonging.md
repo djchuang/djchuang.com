@@ -2,7 +2,7 @@
 title: DEI as markers of churches known for Belonging
 date: 2023-09-25T22:14:24Z
 description: "Dr. Arthur L. Satterwhite III explained: Diversity, equity, and inclusion should matter to us because they are the outworking of a critical truth embedded deeply within the Christian faith."
-image: https://djchuang.com/wp-content/uploads/2023/09/DSC09644-1.jpg
+image: /wp-content/uploads/2023/09/DSC09644-1.jpg
 categories:
   - church
   - multiethnic
@@ -32,7 +32,7 @@ There are churches now that staff for the work of DEI (Diversity, Equity and Inc
 
 **Barbara Curtis**, Diversity & Engagement Director at [Lakewood Church](https://www.lakewoodchurch.com) (Houston, Texas)
 
-[![](https://djchuang.com/wp-content/uploads/2023/09/barbara-curtis-lakewood.png)](https://www.youtube.com/watch?v=iWQlltPmXRw&t=2886s)
+[![](/wp-content/uploads/2023/09/barbara-curtis-lakewood.png)](https://www.youtube.com/watch?v=iWQlltPmXRw&t=2886s)
 
 ### Multiethnic Church
 

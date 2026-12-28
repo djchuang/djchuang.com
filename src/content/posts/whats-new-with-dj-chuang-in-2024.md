@@ -2,7 +2,7 @@
 title: what's new with DJ Chuang in 2024
 date: 2023-12-27T02:34:29Z
 description: 2023 is ending up with several miraculous divine provisions, after launching Christian Asian Mental Health to advance compassion and care through Asian American faith communities..
-image: https://djchuang.com/wp-content/uploads/2023/12/growth-of-CWA-CAMH-Erasing-Shame-1.png
+image: /wp-content/uploads/2023/12/growth-of-CWA-CAMH-Erasing-Shame-1.png
 categories:
   - Asian American
   - internet
@@ -18,7 +18,7 @@ tags:
 
 Last year, in 2022, we launched [Christian Asian Mental Health](https://camh.network) to advance compassion and care through Asian American faith communities for everyone. This year, we're launching [Catalyst Wellness Alliance](https://www.catalystwa.org) to empower AAPI thriving by facilitating collaborations and partnerships for churches, counselors, researchers, and nonprofits, so together we will better address AAPI, faith, and mental health. This nice visual illustrates how things have grown since my dedication to M.S.G., which first started with the [Erasing Shame podcast](http://erasingshame.com).
 
-![](https://djchuang.com/wp-content/uploads/2023/12/growth-of-CWA-CAMH-Erasing-Shame.png)
+![](/wp-content/uploads/2023/12/growth-of-CWA-CAMH-Erasing-Shame.png)
 
 The reason I am bookmarking this year as one of miraculous divine provisions is because of how God has orchestrated the times and events to bring one very significant people into my life and connecting me with many others. You can [watch this video](https://youtube.com/live/Gkmb5gjmB-s) to hear the whole back story.
 

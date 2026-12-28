@@ -11,7 +11,7 @@ flickr.com is one of the most popular photo sharing sites on the Internet, but i
 
 I've found [flickr](http://flickr.com) to be my favorite place to find photography inspiration and where I find photos in the Creative Commons, which may be used like free stock photography depending on its licensing. Flickr users have uploaded [almost 100 million photos](http://code.flickr.net/2014/10/15/the-ins-and-outs-of-the-yahoo-flickr-100-million-creative-commons-dataset/) associated with a Creative Commons license!
 
-[![flickr-samples](https://djchuang.com/wp-content/uploads/2015/02/flickr-samples.jpg)](https://www.flickr.com/photos/djchuang/16462947999/)
+[![flickr-samples](/wp-content/uploads/2015/02/flickr-samples.jpg)](https://www.flickr.com/photos/djchuang/16462947999/)
 
 Here's a list of the most prolific flickr users, with the most number of photos posted (randomly sampled at time of this post):
 

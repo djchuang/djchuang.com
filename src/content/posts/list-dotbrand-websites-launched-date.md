@@ -1,7 +1,7 @@
 ---
 title: List of dotBrand websites launched to date
 date: 2014-11-11T18:36:37Z
-image: https://djchuang.com/wp-content/uploads/2014/10/418gtlds.jpg
+image: /wp-content/uploads/2014/10/418gtlds.jpg
 categories:
   - internet
 tags:

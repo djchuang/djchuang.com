@@ -29,4 +29,4 @@ The internet opens all our churches and ministries to public view of the entire 
 Forgive me for words I've chosen imperfectly to express my encouragements; if you have better words to carry us forward together, let me know graciously. I'll gladly receive all the help I can get.
 
 \[update 10/12/13\] [Exponential Addressing Asian-American Leaders’ Concerns](http://blog.exponential.org/2013/10/exponential-addressing-asian-american-leaders-concerns/)  
-[![Exponential Addressing Asian-American Leaders’ Concerns](https://djchuang.com/wp-content/uploads/2013/10/Exponential_Addressing_Asian-American_Leaders%E2%80%99_Concerns___Exponential.jpg)](http://blog.exponential.org/2013/10/exponential-addressing-asian-american-leaders-concerns/)
+[![Exponential Addressing Asian-American Leaders’ Concerns](/wp-content/uploads/2013/10/Exponential_Addressing_Asian-American_Leaders%E2%80%99_Concerns___Exponential.jpg)](http://blog.exponential.org/2013/10/exponential-addressing-asian-american-leaders-concerns/)

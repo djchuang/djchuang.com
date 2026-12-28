@@ -2,7 +2,7 @@
 title: a list of churches with visual arts ministry
 date: 2024-03-01T04:12:35Z
 description: Here's a list of churches that make space for artists to share their visual arts beyond a worship service by fostering community, have art galleries, have creative collaborations, have more...
-image: https://djchuang.com/wp-content/uploads/2024/02/IMG_5089-scaled-1.jpg
+image: /wp-content/uploads/2024/02/IMG_5089-scaled-1.jpg
 categories:
   - church
 tags:

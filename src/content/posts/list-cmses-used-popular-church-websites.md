@@ -2,7 +2,7 @@
 title: List of CMSes used by Popular Church Websites
 date: 2014-08-19T04:51:42Z
 description: Would you like to know what popular churches are using to power their websites? Here's what my researched discovered about the church website CMSes being used by 80 popular churches...
-image: https://djchuang.com/wp-content/uploads/2014/08/churchcms-charted.png
+image: /wp-content/uploads/2014/08/churchcms-charted.png
 categories:
   - church
   - internet
@@ -12,7 +12,7 @@ tags:
 
 As the speed of communication increases with the mainstreaming of social media and mobile devices by your side, quicker updates and faster edits on church websites must be part of effective church communications. And from time to time, that also means changing the software (aka platform) used for managing the content on a church website. [Social proof](http://en.wikipedia.org/wiki/Social_proof) may be helpful to churches that are looking for the support of a website company for their current & future seasons of ministry.
 
-**What are [popular churches using to run their websites](https://goo.gl/lXvcZL)?** [![churchcms-charted](https://djchuang.com/wp-content/uploads/2014/08/churchcms-charted.png)](https://goo.gl/lXvcZL)I believe it's helpful to know what churches as a starting point of researching what'd be best for your church context. Here's what I found about the platform powering these 80 popular larger churches (click on chart to [view spreadsheet with details](https://goo.gl/lXvcZL)):
+**What are [popular churches using to run their websites](https://goo.gl/lXvcZL)?** [![churchcms-charted](/wp-content/uploads/2014/08/churchcms-charted.png)](https://goo.gl/lXvcZL)I believe it's helpful to know what churches as a starting point of researching what'd be best for your church context. Here's what I found about the platform powering these 80 popular larger churches (click on chart to [view spreadsheet with details](https://goo.gl/lXvcZL)):
 
 I'll leave it to you to do the math for percentages of church market share.
 

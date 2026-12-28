@@ -13,6 +13,6 @@ With this reality clearly in mind, this can also be an powerful opportunity for 
 
 [Liquid Church](http://liquidchurch.com) created the "[**Rebirth Your Church**](http://rebirthyourchurch.com)" documentary in hopes of inspiring church leaders to imagine a new future for their ministry. [**Watch this 15-minute documentary**](http://rebirthyourchurch.com) to witness a 191-year old congregation reborn to reach the next generation.
 
-[![rebirthyourchurch-s](https://djchuang.com/wp-content/uploads/2015/02/rebirthyourchurch-s.png)](http://rebirthyourchurch.com)
+[![rebirthyourchurch-s](/wp-content/uploads/2015/02/rebirthyourchurch-s.png)](http://rebirthyourchurch.com)
 
 Aside: in my recent presentation, [How the Church can be Unleashed for the Next Generation](/church-can-unleashed-next-generation/) (also in [video](/asian-americans-next-generation-turnaround-2020/) format), I tell the stories of 3 Asian-American/multi-ethnic churches that have transitioned from one generation to another.

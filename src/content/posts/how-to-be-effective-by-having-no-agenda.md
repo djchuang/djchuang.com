@@ -11,7 +11,7 @@ I enjoy meeting all kinds of people and it's easy for me to talk with people wit
 "[The best way to convince people you don't have an agenda is to not have an agenda.](https://twitter.com/Qideas/status/324233315550896128)" -- Kip Jacob via @Qideas
 
 "[It's great to have good friends who truly love me and don't have an agenda.](https://twitter.com/JanPlansATL/status/330744484973387776)" -- @JanPlansATL  
-![no-agenda](https://djchuang.com/wp-content/uploads/2013/05/Screenshot_5_8_13_6_30_PM-300x277.jpg)  
+![no-agenda](/wp-content/uploads/2013/05/Screenshot_5_8_13_6_30_PM.jpg)  
 I'm good at not having an agenda, being sincere, unassuming, and helpful. But maybe there's more to the story, or there's too much to explain that doesn't fit into a tweet, because just having no agenda doesn't quite work in cultivating business as a consultant or salesman, does it? I'm confused, when the tweets above are contrasted with these tips for success::
 
 via [3 Powerful Skills You Must Have to Succeed in Sales](http://www.forbes.com/sites/womensmedia/2011/08/22/3-powerful-skills-you-must-have-to-succeed-in-sales/) --

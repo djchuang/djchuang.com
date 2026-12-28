@@ -1,7 +1,7 @@
 ---
 title: How long will it take for church diversity?
 date: 2011-05-03T16:08:50Z
-image: https://djchuang.com/wp-content/uploads/2011/05/cdheader.jpg
+image: /wp-content/uploads/2011/05/cdheader.jpg
 categories:
   - church
   - dialogue
@@ -12,7 +12,7 @@ tags:
 ---
 
 How long will it take? [How long?](http://bible.us/Ps13.1.ESV) A diverse society is all around us in the United States and yet most of our Christian churches do not match that diversity. Most would agree the church should, whether a church leader or the average joe.  
-![](https://djchuang.com/wp-content/uploads/2011/05/cdheader-300x75.jpg)  
+![](/wp-content/uploads/2011/05/cdheader.jpg)  
 Scott Williams weighs in with another voice to reiterate this truth in the new book, [Church Diversity: Sunday the Most Segregated Day of the Week](http://www.amazon.com/gp/product/0892217030/ref=as_li_ss_tl?ie=UTF8&tag=djchuang&linkCode=as2&camp=217145&creative=399349&creativeASIN=0892217030). There are dozens of other mentions and book reviews already via the [blog book tour](http://www.newleafpublishinggroup.com/churchdiversity/blogtour/). It's a message that needs repeating because it hasn't sunk in yet.
 
 As I read the [book](http://churchdiversity.com/bonus-content) (which I confess I have not yet finished), it did prompt me to consider some other elephants in the room regarding church diversity.

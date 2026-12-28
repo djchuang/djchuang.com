@@ -1,7 +1,7 @@
 ---
 title: "Familiar Foreigners: Asian-Americans and White Majority Culture Churches"
 date: 2018-08-15T14:07:39Z
-image: https://djchuang.com/wp-content/uploads/2018/08/wes-hicks-480398-unsplash.jpg
+image: /wp-content/uploads/2018/08/wes-hicks-480398-unsplash.jpg
 categories:
   - Asian American
   - church

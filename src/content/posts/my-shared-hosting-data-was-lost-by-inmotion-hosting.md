@@ -2,7 +2,7 @@
 title: all my websites' data was lost by InMotion Hosting
 date: 2022-04-25T02:44:50Z
 description: Do you know what you're getting with your web hosting service? You probably can't rely on others. Here's why.
-image: https://djchuang.com/wp-content/uploads/2022/04/mulyadi-ZnLprInKM7s-unsplash-1.jpeg
+image: /wp-content/uploads/2022/04/mulyadi-ZnLprInKM7s-unsplash-1.jpeg
 imageAlt: sad
 categories:
   - internet

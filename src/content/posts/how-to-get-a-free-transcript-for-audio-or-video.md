@@ -1,7 +1,7 @@
 ---
 title: How to get a free transcript for audio or video
 date: 2024-09-02T03:10:27Z
-image: https://djchuang.com/wp-content/uploads/2024/09/Screenshot-2024-09-01-at-8.05.18 PM.png
+image: /wp-content/uploads/2024/09/Screenshot-2024-09-01-at-8.05.18%E2%80%AFPM.png
 categories:
   - internet
   - social media

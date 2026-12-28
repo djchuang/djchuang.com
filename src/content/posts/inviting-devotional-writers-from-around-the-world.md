@@ -1,7 +1,7 @@
 ---
 title: Inviting Devotional Writers from around the World
 date: 2023-06-28T04:56:48Z
-image: https://djchuang.com/wp-content/uploads/2023/06/Screen-Shot-2023-06-27-at-9.46.57-PM-1.png
+image: /wp-content/uploads/2023/06/Screen-Shot-2023-06-27-at-9.46.57-PM-1.png
 categories:
   - church
   - multiethnic

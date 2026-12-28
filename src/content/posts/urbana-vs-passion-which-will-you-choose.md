@@ -9,7 +9,7 @@ tags:
 
 2 gigantic Christian conferences are scheduled this Winter break 2012-2013, ramping up for tens of thousands of college students converging from everywhere. 1 is called [Urbana 12](https://urbana.org/urbana-12/). 1 is called [Passion 2013](http://268generation.com/passion2013/). Here's the data on these 2 Christian mega-conferences, a side-by-side comparison to sort things out (or scroll down for the #infographic) ::
 
-|     | [![](https://djchuang.com/wp-content/uploads/2012/11/404615_263095360419741_1740099046_n-123x300.jpeg)](https://urbana.org/urbana-12/)  <br>[Urbana 12](https://urbana.org/urbana-12/) | [![](https://djchuang.com/wp-content/uploads/2012/11/passion2013-203x300.jpeg)](http://268generation.com/passion2013/)  <br>[Passion 2013](http://268generation.com/passion2013/) |     |
+|     | [![](/wp-content/uploads/2012/11/404615_263095360419741_1740099046_n.jpeg)](https://urbana.org/urbana-12/)  <br>[Urbana 12](https://urbana.org/urbana-12/) | [![](/wp-content/uploads/2012/11/passion2013.jpeg)](http://268generation.com/passion2013/)  <br>[Passion 2013](http://268generation.com/passion2013/) |     |
 | --- | --- | --- | --- |
 | dates | December 27-31, 2012 | January 1-4, 2013 |     |
 | location | [America’s Center Convention Complex](http://explorestlouis.com/meetings-conventions/americas-center/) @ St. Louis, Missouri | [Georgia Dome](http://www.gadome.com/) @ Atlanta, Georgia |     |
@@ -25,7 +25,7 @@ tags:
 
 And here's an **Urbana 12 vs. Passion 2013 infographic** (courtesy of [Ben Sorber](http://www.facebook.com/ben.sorber)) --
 
-[![](https://djchuang.com/wp-content/uploads/2012/11/Final-Urbana-vs-Passion-1024x683.jpg)](https://djchuang.com/wp-content/uploads/2012/11/Final-Urbana-vs-Passion.jpg)
+[![](/wp-content/uploads/2012/11/Final-Urbana-vs-Passion.jpg)](/wp-content/uploads/2012/11/Final-Urbana-vs-Passion.jpg)
 
 Both Urbana and Passion have changed thousands of lives throughout their respective big events. Both **Urbana 12** and **Passion 2013** will undoubtedly be powerful experiences that will spiritually inspire its eager attendees, the next generation seeking to discern God's will in their lives.
 

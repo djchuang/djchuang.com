@@ -1,7 +1,7 @@
 ---
 title: How can I use Amazon.com Gift Card Balance?
 date: 2018-12-30T06:10:52Z
-image: https://djchuang.com/wp-content/uploads/2018/12/amazon-gift-card-100.png
+image: /wp-content/uploads/2018/12/amazon-gift-card-100.png
 categories:
   - internet
 tags:
@@ -11,7 +11,7 @@ tags:
 
 Gifting has increasingly become the giving and receiving of Amazon.com gift cards. Many other gift cards are purchased, too. All together, you're looking at over $160 billion of gift card sales in 2018 alone.
 
-[![](https://djchuang.com/wp-content/uploads/2018/12/gift-card-sales-annual.png)](https://www.statista.com/statistics/671202/us-gift-card-sales/)
+[![](/wp-content/uploads/2018/12/gift-card-sales-annual.png)](https://www.statista.com/statistics/671202/us-gift-card-sales/)
 
 *Projected gift card sales in the USA (in $ billions)*
 
@@ -36,7 +36,7 @@ Now if you're stuck with more amazon.com gift card balance than you can use, wha
 -   IF YOU DON'T redeem an amazon.com gift card and don't add it to your account balance, then the gift card could be sold in a variety of ways, i.e. on [sites that sell and buy gift cards](https://wellkeptwallet.com/sell-amazon-gift-card-for-cash/) (usually with a small fee)
 -   You can transfer part of your gift card balance, by using this creative way found on [Quora](https://qr.ae/TUnXiH)\*
 
-![](https://djchuang.com/wp-content/uploads/2018/12/gifting-ebook-.png)
+![](/wp-content/uploads/2018/12/gifting-ebook-.png)
 
 ### Other names for the Amazon.com Gift Card Balance
 

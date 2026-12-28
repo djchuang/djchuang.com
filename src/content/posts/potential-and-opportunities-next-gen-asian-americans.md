@@ -1,7 +1,7 @@
 ---
 title: "potential and opportunities: next gen Asian Americans"
 date: 2011-06-27T12:59:00Z
-image: https://djchuang.com/wp-content/uploads/2011/06/195724_164287366962025_2779370_n.jpg
+image: /wp-content/uploads/2011/06/195724_164287366962025_2779370_n.jpg
 imageAlt: CMC
 categories:
   - Asian American
@@ -18,7 +18,7 @@ I shared [this short presentation](http://www.scribd.com/doc/58764166/Potential-
 
 <iframe src="https://www.scribd.com/embeds/58764166/content?start_page=1&amp;view_mode=list&amp;access_key=key-2josug4ndqoq1k9gsimp" title="Embedded content" height="600" loading="lazy" allowfullscreen></iframe>
 
-[![](https://djchuang.com/wp-content/uploads/2011/06/195724_164287366962025_2779370_n.jpg)](http://www.cmc-westcoast.org)[CMC 2011 (Chinese Mission Convention 2011 West Coast)](http://www.cmc-westcoast.org/) challenges Chinese and Asian Americans to fulfilling the Great Commission aka world evangelization, or as I prefer saying, being missional everywhere. This December 27-39 2011 in San Diego is [CMC 2011](http://www.cmc-westcoast.org/), where the very popular Christian author [**Francis Chan**](http://www.francischan.org/) is the main plenary speaker. Francis is now blogging at [francisupdates.tumblr.com](http://francisupdates.tumblr.com) and with wife just had 5th child! Congratulations Father Francis!
+[![](/wp-content/uploads/2011/06/195724_164287366962025_2779370_n.jpg)](http://www.cmc-westcoast.org)[CMC 2011 (Chinese Mission Convention 2011 West Coast)](http://www.cmc-westcoast.org/) challenges Chinese and Asian Americans to fulfilling the Great Commission aka world evangelization, or as I prefer saying, being missional everywhere. This December 27-39 2011 in San Diego is [CMC 2011](http://www.cmc-westcoast.org/), where the very popular Christian author [**Francis Chan**](http://www.francischan.org/) is the main plenary speaker. Francis is now blogging at [francisupdates.tumblr.com](http://francisupdates.tumblr.com) and with wife just had 5th child! Congratulations Father Francis!
 
 References mentioned in [presentation](http://www.scribd.com/doc/58764166/Potential-and-Opportunities-Next-Generation-Asian-Americans):
 

@@ -1,7 +1,7 @@
 ---
 title: background check on a church's reputation
 date: 2021-06-22T18:09:38Z
-image: https://djchuang.com/wp-content/uploads/2012/09/perfectchurch.jpg
+image: /wp-content/uploads/2012/09/perfectchurch.jpg
 categories:
   - church
   - dialogue

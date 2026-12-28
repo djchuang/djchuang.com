@@ -1,7 +1,7 @@
 ---
 title: List of beautiful Starbucks destinations in the USA
 date: 2016-12-31T22:18:47Z
-image: https://djchuang.com/wp-content/uploads/2019/10/chair-coffee-shop-counter-597929-1.jpg
+image: /wp-content/uploads/2019/10/chair-coffee-shop-counter-597929-1.jpg
 categories:
   - internet
 tags:
@@ -27,35 +27,35 @@ Several lists have highlighted many of the coolest Starbucks spaces around the w
 
 [The Most Over-the-Top Starbucks Around the World](http://www.elledecor.com/life-culture/food-drink/g3039/coolest-starbucks-locations-around-the-world/) (@ Elle Decor)
 
--   ![http://www.flickr.com/photos/yakobusan/2268397604/in/photolist-4GtyFB-4GxJgY-4taBes-4ss8zw-8DWqv5](https://djchuang.com/wp-content/uploads/2016/12/this-starbucks-in-xian-china-looks-very-futuristic.jpg)
+-   ![http://www.flickr.com/photos/yakobusan/2268397604/in/photolist-4GtyFB-4GxJgY-4taBes-4ss8zw-8DWqv5](/wp-content/uploads/2016/12/this-starbucks-in-xian-china-looks-very-futuristic.jpg)
 
--   ![](https://djchuang.com/wp-content/uploads/2016/12/this-stunning-starbucks-in-amsterdam-was-previously-a-bank-vault.jpg)
+-   ![](/wp-content/uploads/2016/12/this-stunning-starbucks-in-amsterdam-was-previously-a-bank-vault.jpg)
 
--   ![](https://djchuang.com/wp-content/uploads/2016/12/starbucks-dazaifu.jpg)
+-   ![](/wp-content/uploads/2016/12/starbucks-dazaifu.jpg)
 
--   ![](https://djchuang.com/wp-content/uploads/2016/12/15726221_10208899219492701_7287663917574745159_n.jpg)
+-   ![](/wp-content/uploads/2016/12/15726221_10208899219492701_7287663917574745159_n.jpg)
 
 And for those of us that travel mostly domestically in the United States (USA) like myself, it'd be useful to have a handy list of cool Starbucks locations where you can get an extra shot of inspiration from the Starbucks-branded third place. Here are cool Starbucks destinations in the USA: *\[in no particular order\]*
 
 Las Vegas Grand Bazaar
 
-![](https://djchuang.com/wp-content/uploads/2016/12/Las_Vegas_Grand_Bazaar_4.jpg)
+![](/wp-content/uploads/2016/12/Las_Vegas_Grand_Bazaar_4.jpg)
 
 [Highland & Willoughby](https://news.starbucks.com/news/gilmore-gas-station-store) @ Los Angeles, California
 
-![](https://djchuang.com/wp-content/uploads/2016/12/Starbucks_On_Highland_04.jpg)
+![](/wp-content/uploads/2016/12/Starbucks_On_Highland_04.jpg)
 
 Starbucks Tukwila Drive Thru Store @ Seattle, Washington
 
-![](https://djchuang.com/wp-content/uploads/2016/12/Reclamation_Drive_Thru.1-1024x683.jpg)
+![](/wp-content/uploads/2016/12/Reclamation_Drive_Thru.1.jpg)
 
 Ketchum, Idaho
 
-![](https://djchuang.com/wp-content/uploads/2016/12/slide_355034_3890451_free-1024x672.jpg)
+![](/wp-content/uploads/2016/12/slide_355034_3890451_free.jpg)
 
 Canal Street @ New Orleans, Louisiana
 
-![](https://djchuang.com/wp-content/uploads/2016/12/slide_355034_3890452_free-1024x676.jpg)
+![](/wp-content/uploads/2016/12/slide_355034_3890452_free.jpg)
 
 -   in a Wells Fargo bank lobby @ Orange, California
 -   by mission @ San Juan Capistrano, California

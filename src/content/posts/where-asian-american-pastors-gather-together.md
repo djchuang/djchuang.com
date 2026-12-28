@@ -1,7 +1,7 @@
 ---
 title: Where Asian American Pastors Gather Together
 date: 2018-08-14T05:30:23Z
-image: https://djchuang.com/wp-content/uploads/2018/08/thong-vo-2482-unsplash.jpg
+image: /wp-content/uploads/2018/08/thong-vo-2482-unsplash.jpg
 categories:
   - Asian American
   - conference

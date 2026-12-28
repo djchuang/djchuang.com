@@ -49,7 +49,7 @@ List of OC Shopping Malls http://orangecountyresourceguide.com/shopping-malls.ht
 
 The most notable & **popular destinations** for outdoor walking enjoyment of the OC:
 
-[![OCLoop_header0715](https://djchuang.com/wp-content/uploads/2015/02/OCLoop_header0715.png)](http://www.octa.net/Share-the-Ride/Bike/The-OC-Loop/)
+[![OCLoop_header0715](/wp-content/uploads/2015/02/OCLoop_header0715.png)](http://www.octa.net/Share-the-Ride/Bike/The-OC-Loop/)
 
 **[The OC Loop](http://www.octa.net/Share-the-Ride/Bike/The-OC-Loop/)** = "66 miles of seamless connections and an opportunity for people to bike, walk and connect to some of California’s most scenic beaches and inland reaches" with direct access to [Anaheim, Brea, Buena Park, Costa Mesa, Cypress, Fountain Valley, Fullerton, Huntington Beach, La Habra, La Palma, Los Alamitos, Newport Beach, Orange, Placentia, Santa Ana, Seal Beach, Yorba Linda](http://www.octa.net/Share-the-Ride/Bike/The-OC-Loop/#view1)
 

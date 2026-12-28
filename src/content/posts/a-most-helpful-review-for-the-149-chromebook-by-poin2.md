@@ -7,7 +7,7 @@ tags:
   - review
 ---
 
-[Poin2](http://poin2.com/) is a new startup (from what I can tell) with one [amazing Chromebook for $149](http://amzn.to/1LCCQHg), I think the value is unbeatable and it's worked great so far. I'm using it right now to make this post. And [I also wrote a review](http://amzn.to/1KU4sVj) for it on amazon.com.[![poin2chromebook](https://djchuang.com/wp-content/uploads/2015/08/poin2chromebook-1024x704.jpg)](http://amzn.to/1LCCQHg)
+[Poin2](http://poin2.com/) is a new startup (from what I can tell) with one [amazing Chromebook for $149](http://amzn.to/1LCCQHg), I think the value is unbeatable and it's worked great so far. I'm using it right now to make this post. And [I also wrote a review](http://amzn.to/1KU4sVj) for it on amazon.com.[![poin2chromebook](/wp-content/uploads/2015/08/poin2chromebook.jpg)](http://amzn.to/1LCCQHg)
 
 [This review](http://amzn.to/1KU4sVj) is from: **[Poin2 Chromebook 11 LT0101-01US (11.6-Inch, Purple Black)](http://amzn.to/1LCCQHg)** 
 

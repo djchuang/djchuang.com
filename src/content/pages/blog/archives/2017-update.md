@@ -8,7 +8,7 @@ Dear Friends & Family,
 
 Happy New Year 2018 in the Name of our Lord Jesus Christ! We hope you all had a wondrous time celebrating our Savior's birth. We just wanted to give you an update to share of God's great faithfulness throughout this past year.
 
-![](https://djchuang.com/wp-content/uploads/2018/01/U2-concert.jpg)
+![](/wp-content/uploads/2018/01/U2-concert.jpg)
 
 ### **DJ**
 
@@ -30,7 +30,7 @@ I had a wonderful, thrilling summer. I learned how to drive stick shift on my ve
 
 In my fall semester, I truly enjoyed all my school commitments with confidence. Church has also been really fulfilling. I became roommates with my best friend, which has been a blast! He is the RA for our dorm floor, and I look forward to building floor community next semester. This year has been filled with both personal and family events, both joyous and tragic. God has provided His peace through it all and I know he will continue to do so next year.
 
-![](https://djchuang.com/wp-content/uploads/2018/01/jeremiah-MOTB-wall.jpg)
+![](/wp-content/uploads/2018/01/jeremiah-MOTB-wall.jpg)
 
 ### **RACHELLE**
 
@@ -50,7 +50,7 @@ Nov: Finally, the big highlight this year was visiting the [Museum of the Bible]
 
 We attended several memorial services this year reminding us that life is short so live it well and for eternity.
 
-![](https://djchuang.com/wp-content/uploads/2018/01/rd-at-honeyboba.jpg)
+![](/wp-content/uploads/2018/01/rd-at-honeyboba.jpg)
 
 *Wishing you joy in the Lord and empowerment by His Spirit to live for the Kingdom of God this new year,*  
 

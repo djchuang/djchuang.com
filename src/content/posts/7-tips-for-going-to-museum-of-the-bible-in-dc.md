@@ -18,7 +18,7 @@ Very grateful for getting to go to [Museum of the Bible](http://museum.bible) du
 
 1\. Getting there by Metro is the [recommended](https://www.museumofthebible.org/visit/plan-your-visit) way to go, very conveniently right there at the Federal Center station. But if you want to be frugal, i.e. you have more than 2 people going, driving can save some money. The closest parking is the garage that has a street address of 409 3rd St SW, Washington, DC, (with entrance at 319 Virginia Avenue SW, Washington , DC) & make your reservation online at [parkme.com](https://www.parkme.com/lot/87310/lot-96-federal-center-washington-d-c-dc) and print out your ticket to bring with you.
 
-![](https://djchuang.com/wp-content/uploads/2017/11/img_2811.jpg)
+![](/wp-content/uploads/2017/11/img_2811.jpg)
 
 ### Going Early Means Less Waiting
 
@@ -40,7 +40,7 @@ Very grateful for getting to go to [Museum of the Bible](http://museum.bible) du
 
 6\. I'll mention 3 notable exhibits: On the 4th floor, there's a huge history of the Bible exhibit, but I confess I didn't go. Heard it was huge; after all, there's over 4,000 years of history to curate from. 2ndly, very powerful to see the 2nd floor exhibit about the impact of the Bible on so many areas of life. One comment got mentioned several times in the Impact of the Bible on America portion: different people did different things based on their conviction and interpretation of the Bible; good discussion starter, but sometimes it can get into heated debates, or worse, even riots and other terrible things. One thing for sure: this Bible is a very provocative book. 3rdly, happy to see the exhibit on Bible translation into 1,000+ languages around the world, with thousands more yet to be done. One of the video screens there said you can support and donate to the work of Bible translation more info at **[illumiNations.Bible](http://illumiNations.bible)**. (Yes, that is a real domain name; innovative indeed.)
 
-[![](https://djchuang.com/wp-content/uploads/2017/11/img_2838-769x1024.jpg)](http://illuminations.bible/)
+[![](/wp-content/uploads/2017/11/img_2838.jpg)](http://illuminations.bible/)
 
 ### Should I Get Membership?
 
@@ -50,7 +50,7 @@ Very grateful for getting to go to [Museum of the Bible](http://museum.bible) du
 
 bonus #1: read the back story in Cary Summer's book, *[Lifting Up the Bible: The Story Behind Museum of the Bible](http://amzn.to/2A6lMfh)*. The autographed hardback print edition can be found in the Museum Gift Shop until they run out. Act fast.
 
-[![](https://djchuang.com/wp-content/uploads/2017/11/img_0020.jpg)](http://amzn.to/2A6lMfh)
+[![](/wp-content/uploads/2017/11/img_0020.jpg)](http://amzn.to/2A6lMfh)
 
 ### Connecting for Social Media
 

@@ -1,7 +1,7 @@
 ---
 title: How to create and share lists more interactively
 date: 2014-09-03T02:55:43Z
-image: https://djchuang.com/wp-content/uploads/2014/09/lists-screenshot-of.png
+image: /wp-content/uploads/2014/09/lists-screenshot-of.png
 categories:
   - internet
   - social media
@@ -25,7 +25,7 @@ Here's what I found \[with editor's notes in brackets.\] First a list of lists t
     http://listgeeks.com = "a socially-oriented platform for creating, sharing and comparing lists of things." \[very listcentric\]  
     http://www.listal.com = " Listal is a social network based around entertainment including Movies, TV shows, games, DVDs, Music and books" +  "create lists, share images, get recommendations and much more"
 
-![lists-screenshot-of](https://djchuang.com/wp-content/uploads/2014/09/lists-screenshot-of.png)
+![lists-screenshot-of](/wp-content/uploads/2014/09/lists-screenshot-of.png)
 
 And, here are more websites for creating and sharing lists socially:
 

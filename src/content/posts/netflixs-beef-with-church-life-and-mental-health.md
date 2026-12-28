@@ -1,7 +1,7 @@
 ---
 title: Netflix's Beef with Church Life and Mental Health
 date: 2023-04-18T21:00:17Z
-image: https://djchuang.com/wp-content/uploads/2023/04/beefnetflix-western-therapy-1.jpeg
+image: /wp-content/uploads/2023/04/beefnetflix-western-therapy-1.jpeg
 categories:
   - Asian American
   - dialogue

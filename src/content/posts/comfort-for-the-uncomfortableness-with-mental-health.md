@@ -1,7 +1,7 @@
 ---
 title: Comfort for the Uncomfortableness with Mental Health
 date: 2024-01-31T05:52:34Z
-image: https://djchuang.com/wp-content/uploads/2024/01/keynote-image-1.jpg
+image: /wp-content/uploads/2024/01/keynote-image-1.jpg
 categories:
   - Asian American
   - church
@@ -20,4 +20,4 @@ And, as I've been more actively working in mental health advocacy and ministry, 
 
 [Learn more about how these are interconnected and integrated](/whats-new-with-dj-chuang-in-2024/).
 
-[![](https://djchuang.com/wp-content/uploads/2023/12/growth-of-CWA-CAMH-Erasing-Shame-246x245.png)](/whats-new-with-dj-chuang-in-2024/)
+[![](/wp-content/uploads/2023/12/growth-of-CWA-CAMH-Erasing-Shame-246x245.png)](/whats-new-with-dj-chuang-in-2024/)

@@ -1,7 +1,7 @@
 ---
 title: Christianity Today cover story on Asian Americans
 date: 2014-10-03T17:07:46Z
-image: https://djchuang.com/wp-content/uploads/2014/10/ct-oct2014-unlock.png
+image: /wp-content/uploads/2014/10/ct-oct2014-unlock.png
 categories:
   - Asian American
 tags:
@@ -18,11 +18,11 @@ Christianity Today Magazine's October 2014 cover story is "[Asian Americans: Sil
 
 The articles are currently subscriber only—the author, publisher, editors, and staff would encourage you to [subscribe to Christianity Today Magazine](https://w1.buysub.com/servlet/OrdersGateway?cds_mag_code=TDY&cds_page_id=127416&cds_from_id=tocsub&_ga=1.110233920.430515414.1408997381) and get access to these articles and more. I've [heard](https://twitter.com/HelenLeeAuthor/status/518004073149517824) (read) a couple times that these articles will be unlocked and made available to all (paywalls lowered) in about a week. #Patience. *\[update\] **[@CTMagazine](https://twitter.com/CTmagazine/status/518142832914092032)** confirmed that: "[Each article will be unlocked as they're featured on the CT homepage, so readers should keep checking in!](https://twitter.com/CTmagazine/status/518142832914092032)"*
 
-[![ct-oct2014-46712](https://djchuang.com/wp-content/uploads/2014/10/ct-oct2014-46712-753x1024.jpg)](http://www.christianitytoday.com/ct/2014/october/)
+[![ct-oct2014-46712](/wp-content/uploads/2014/10/ct-oct2014-46712.jpg)](http://www.christianitytoday.com/ct/2014/october/)
 
 If one of your friends is a Christianity Today subscriber, there's an option to "**unlock this article for a friend**" in the right sidebar. So be sure to ask nicely, use the magic word, and maybe you could read the articles sooner.
 
-![ct-oct2014-unlock](https://djchuang.com/wp-content/uploads/2014/10/ct-oct2014-unlock.png)
+![ct-oct2014-unlock](/wp-content/uploads/2014/10/ct-oct2014-unlock.png)
 
 And, there's a section topic on ChristianityToday.com for all of its articles and blog posts about **[Asian Americans](http://www.christianitytoday.com/ct/topics/a/asian-americans/)**, dating back to September 2012.
 

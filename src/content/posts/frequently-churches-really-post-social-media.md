@@ -20,11 +20,11 @@ I decided to take this into my own hands and evaluated 12,253 social media posts
 -   **27 churches posted a frequency of at least once a day**, 6 of them at least three times a day, and 1 church reached more than five times a day. The average was once a day.
 -   Only **20 churches tweeted a frequency of less than once a day** whereas 18 churches tweeted five times a day and 2 churches as high as 12 and 16 times a day. **The average church posted three times a day.**
 
-![](https://djchuang.com/wp-content/uploads/2015/03/Number-of-Posts-for-Facebook-in-One-Month.png)
+![](/wp-content/uploads/2015/03/Number-of-Posts-for-Facebook-in-One-Month.png)
 
-![](https://djchuang.com/wp-content/uploads/2015/03/Number-of-Posts-for-Twitter-in-One-Month.png)
+![](/wp-content/uploads/2015/03/Number-of-Posts-for-Twitter-in-One-Month.png)
 
-![](https://djchuang.com/wp-content/uploads/2015/03/Number-of-Posts-for-Instagram-in-One-Month.png)
+![](/wp-content/uploads/2015/03/Number-of-Posts-for-Instagram-in-One-Month.png)
 
 Ultimately, it depends upon more factors or your church target audience, what resources you are willing to devote to this, how creative you can be with your content, and what you hope to gain from your social media strategy to truly define your social media strategy. That being said, this is a beginning spot for posting.[![](https://churchmagpress.com/wp-content/uploads/2015/03/By-the-Numbers-Cover-800-188x300.jpg)](https://churchmagpress.com/by-the-numbers/)
 

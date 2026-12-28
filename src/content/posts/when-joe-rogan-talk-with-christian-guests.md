@@ -1,7 +1,7 @@
 ---
 title: when Joe Rogan talk with Christian guests
 date: 2023-02-21T19:12:14Z
-image: https://djchuang.com/wp-content/uploads/2023/02/adam-curry-jre-1930-1.png
+image: /wp-content/uploads/2023/02/adam-curry-jre-1930-1.png
 categories:
   - dialogue
   - social media

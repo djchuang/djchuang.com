@@ -230,7 +230,7 @@ for (const e of entries) {
       title: e.title,
       date: e.date,
       description: e.excerpt || seo,
-      image: image && fixUrl(image),
+      image: image && encodeURI(decodeURI(fixUrl(image))),
       imageAlt: image && files.get(e.meta._thumbnail_id).meta._wp_attachment_image_alt,
       categories: named('category').map((c) => c.toLowerCase().replace('asian american', 'Asian American')),
       tags: named('post_tag'),

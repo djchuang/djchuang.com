@@ -10,7 +10,7 @@ tags:
 ---
 
 **Q:** "Do you know of any non-denominational Asian-American church planting networks? Do you see much value in such a thing verses denominational channels or mainstream American networks?"  
-[![](https://djchuang.com/wp-content/uploads/2011/01/plant-starter-150x150.jpg)](http://www.flickr.com/photos/lydur/251385164/)
+[![](/wp-content/uploads/2011/01/plant-starter.jpg)](http://www.flickr.com/photos/lydur/251385164/)
 
 > **A:** \[djchuang\] I don't know of 1 that's that specific - a ch.planting network for Asian American and non-denominational.
 > 

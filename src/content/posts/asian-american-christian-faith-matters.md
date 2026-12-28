@@ -1,7 +1,7 @@
 ---
 title: Asian American Christian faith matters
 date: 2011-10-13T03:31:00Z
-image: https://djchuang.com/wp-content/uploads/2011/10/TimTseng.png
+image: /wp-content/uploads/2011/10/TimTseng.png
 categories:
   - Asian American
   - church
@@ -16,7 +16,7 @@ A handful of events and networks have crossed my radar recently that cultivate d
 **October 15th / 22nd** @ Dallas / Houston  
 [Legacy Dialogue 2011: Trust Factor](http://www.paactexas.org/) - how to build trust between two generations in ministry - the future of next generation English ministry in the Asian-American church ([Partnership of Asian American Churches in Texas](http://www.paactexas.org/))
 
-**![](https://djchuang.com/wp-content/uploads/2011/10/ng312666_10150412375366745_586806744_10444035_850292681_n-300x158.jpg)October 19th** @ 11:30am PT in Irvine  
+**![](/wp-content/uploads/2011/10/ng312666_10150412375366745_586806744_10444035_850292681_n.jpg)October 19th** @ 11:30am PT in Irvine  
 [NexGen Pastors Gathering](http://www.facebook.com/event.php?eid=257060837663276) with Pastor Jim-Bob Park via [NexGen Pastors Fellowship \[Facebook group\]](http://www.facebook.com/groups/193120210718735/)
 
 **October 26th** @ 2pm ET - online webinar  
@@ -32,7 +32,7 @@ A handful of events and networks have crossed my radar recently that cultivate d
 **December 27-30** in San Diego  
 [CMC West Coast](http://www.cmc-westcoast.org) with Francis Chan and Greg Ogden \[Chinese Mission Convention\]
 
-![](https://djchuang.com/wp-content/uploads/2011/10/TimTseng-231x300.png)
+![](/wp-content/uploads/2011/10/TimTseng.png)
 
 [19 videos of the Asian American Equipping Symposium](http://vimeo.com/isaacvid/albums) at Fuller Seminary, February 2011, with Richard Mouw, Eugene Cho, Bo Lim, Timothy Tseng, Young Lee Hertig, Amos Yong, Chloe Sun, and more
 

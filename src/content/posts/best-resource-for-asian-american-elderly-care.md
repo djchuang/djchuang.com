@@ -1,7 +1,7 @@
 ---
 title: Best resource for Asian American elderly care
 date: 2024-02-08T18:58:12Z
-image: https://djchuang.com/wp-content/uploads/2024/02/Screenshot-2024-02-08-at-10.59.34 AM-1.png
+image: /wp-content/uploads/2024/02/Screenshot-2024-02-08-at-10.59.34%E2%80%AFAM-1.png
 categories:
   - Asian American
   - dialogue

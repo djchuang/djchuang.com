@@ -2,7 +2,7 @@
 title: Is there a safe place for Christian Asians to just be?
 date: 2024-07-11T15:32:12Z
 description: Would you believe there's a place where Asian American Christians can belong without comparison or evaluation?
-image: https://djchuang.com/wp-content/uploads/2024/07/abide-gathering-descrip-1-1.png
+image: /wp-content/uploads/2024/07/abide-gathering-descrip-1-1.png
 categories:
   - Asian American
   - conference
@@ -47,4 +47,4 @@ I'm eager to return to Abide Gathering next year and every year, Lord willing. I
 
 Does this kind of event resonate with you? Save the dates for next year's [Abide Gathering](https://www.abidegathering.org): July 6-9, 2025, in Dearborn, Michigan.
 
-![](https://djchuang.com/wp-content/uploads/2024/07/IMG_8282.jpg)
+![](/wp-content/uploads/2024/07/IMG_8282.jpg)

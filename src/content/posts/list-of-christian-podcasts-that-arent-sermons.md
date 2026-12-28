@@ -1,7 +1,7 @@
 ---
 title: List of Christian podcasts that aren't sermons
 date: 2012-01-09T14:43:37Z
-image: https://djchuang.com/wp-content/uploads/2012/01/iTunes-Podcasts-DJ-Chuang-Podcast-by-DJ-Chuang-@-www.djchuang.com_.png
+image: /wp-content/uploads/2012/01/iTunes-Podcasts-DJ-Chuang-Podcast-by-DJ-Chuang-@-www.djchuang.com_.png
 categories:
   - dialogue
   - social media
@@ -10,7 +10,7 @@ tags:
   - podcast
 ---
 
-Recently I've been looking for podcasts to subscribe to for my commute time. I'm most interested in the intersection of social and spiritual things, aka people & relationships, which isn't as popular as topics like technology or cooking or celebrity gossip.![](https://djchuang.com/wp-content/uploads/2012/01/iTunes-Podcasts-DJ-Chuang-Podcast-by-DJ-Chuang-@-www.djchuang.com_.png)
+Recently I've been looking for podcasts to subscribe to for my commute time. I'm most interested in the intersection of social and spiritual things, aka people & relationships, which isn't as popular as topics like technology or cooking or celebrity gossip.![](/wp-content/uploads/2012/01/iTunes-Podcasts-DJ-Chuang-Podcast-by-DJ-Chuang-@-www.djchuang.com_.png)
 
 In the Christian podcasting world, most podcasts are sermons or teachings or devotionals or church tech; that's okay for the masses. I'm looking to check the "other" box, not so much what books tag as "Christian life"; just Christians (and Christian-friendly people) talking about a faith-informed life.
 
@@ -21,14 +21,14 @@ In the Christian podcasting world, most podcasts are sermons or teachings or dev
 Here's a list of active podcasts I've found so far -- if you know others, please do [let me know](/contact/):
 
 -   **[SocialMedia.Church podcast](http://socialmedia.church)** - the place for conversations with church leaders about social media, now hosted by Jay Kranda + Nils Smith
--   [The Spoutcast](http://thewellcommunity.org/podcasts/spoutcast) - a weekly podcast where they "spout off the news to those who drink from the well," as in [The Well Community Church](http://thewellcommunity.org/) (Fresno, CA) [![](https://djchuang.com/wp-content/uploads/2012/01/play.png)](https://itunes.apple.com/us/podcast/the-well-spoutcast/id428130250)
--   [One Extraordinary Marriage](http://www.oneextraordinarymarriage.com/) -  Tony and Alisa DiLorenzo share tips and stories on how to create the marriage that you want [![](https://djchuang.com/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/us/podcast/id349669609)
--   [Something Beautiful](http://somethingbeautifulpodcast.com/) - stories worth talking about: stories about God, life, friends, family and why it all matters (w [@JDBlundell](https://twitter.com/#!/JDBlundell) et al) [![](https://djchuang.com/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/podcast/something-beautiful-podcast/id281602336)
--   [Foster Parenting](http://www.fosterpodcast.com/) - foster parents Tim and Wendy as they discuss foster care and adoption [![](https://djchuang.com/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/podcast/foster-parenting-podcast/id261312032)
--   [Homebrew Christianity](http://homebrewedchristianity.com/) - Tripp & Chad crafting, experimenting, imagining, and sharing a Christian faith that is life-giving [![](https://djchuang.com/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/us/podcast/id276269040)
--   [Let's Talk It's Relationship](http://frmpodcast.wordpress.com/) - Bob, David, and Loren from Family Room Media discuss real life issues and the exciting journey of life in God outside of institutional Christianity [![](https://djchuang.com/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/podcast/lets-talk-its-relationship/id277093810)
--   [Beyond the Box](http://www.beyondtheboxpodcast.com/) - life beyond the box of institutional religion [![](https://djchuang.com/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/us/podcast/beyond-the-box/id284937087)
--   [Two Blind Squirrels Podcast](http://mylifeministries.org/blogs/twoblindsquirrels/) - Christian comedy podcast that features everything from new contemporary Christian artists to two off key goofs singing about nothing. [![](https://djchuang.com/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/us/podcast/two-blind-squirrels/id73801893)
+-   [The Spoutcast](http://thewellcommunity.org/podcasts/spoutcast) - a weekly podcast where they "spout off the news to those who drink from the well," as in [The Well Community Church](http://thewellcommunity.org/) (Fresno, CA) [![](/wp-content/uploads/2012/01/play.png)](https://itunes.apple.com/us/podcast/the-well-spoutcast/id428130250)
+-   [One Extraordinary Marriage](http://www.oneextraordinarymarriage.com/) -  Tony and Alisa DiLorenzo share tips and stories on how to create the marriage that you want [![](/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/us/podcast/id349669609)
+-   [Something Beautiful](http://somethingbeautifulpodcast.com/) - stories worth talking about: stories about God, life, friends, family and why it all matters (w [@JDBlundell](https://twitter.com/#!/JDBlundell) et al) [![](/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/podcast/something-beautiful-podcast/id281602336)
+-   [Foster Parenting](http://www.fosterpodcast.com/) - foster parents Tim and Wendy as they discuss foster care and adoption [![](/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/podcast/foster-parenting-podcast/id261312032)
+-   [Homebrew Christianity](http://homebrewedchristianity.com/) - Tripp & Chad crafting, experimenting, imagining, and sharing a Christian faith that is life-giving [![](/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/us/podcast/id276269040)
+-   [Let's Talk It's Relationship](http://frmpodcast.wordpress.com/) - Bob, David, and Loren from Family Room Media discuss real life issues and the exciting journey of life in God outside of institutional Christianity [![](/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/podcast/lets-talk-its-relationship/id277093810)
+-   [Beyond the Box](http://www.beyondtheboxpodcast.com/) - life beyond the box of institutional religion [![](/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/us/podcast/beyond-the-box/id284937087)
+-   [Two Blind Squirrels Podcast](http://mylifeministries.org/blogs/twoblindsquirrels/) - Christian comedy podcast that features everything from new contemporary Christian artists to two off key goofs singing about nothing. [![](/wp-content/uploads/2012/01/play.png)](http://itunes.apple.com/us/podcast/two-blind-squirrels/id73801893)
 -   \[update\] [Lifehouse Podcast](http://www.lifehouse-church.com/lifehouse_media) - discuss how God has influenced our lives and interviews with other Christians \[[iTunes](http://itunes.apple.com/us/podcast/lifehouse-podcast-lhp/id495236148)\]
 -   [Frederica Here and Now](http://ancientfaith.com/podcasts/frederica) with Frederica Matthewes-Green and more podcasts at [Ancient Faith Radio](http://ancientfaith.com/podcasts)
 -   [International Arts Movement (IAM) podcast](http://internationalartsmovement.org/podcasts/)

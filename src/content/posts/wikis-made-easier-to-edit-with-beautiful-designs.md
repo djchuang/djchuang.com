@@ -17,11 +17,11 @@ I've found 2 easy-to-use beautifully-designed wiki platforms recently: [**Notion
 
 *// \[update March 2016\]* Just found out about another one called **[nuclino.com](https://www.nuclino.com)** - "A lightweight real-time wiki that works the way you think" //
 
-[![Notion](https://djchuang.com/wp-content/uploads/2015/07/Screen-Shot-2015-07-05-at-5.55.10-PM-1024x668.png)](http://notionup.com)
+[![Notion](/wp-content/uploads/2015/07/Screen-Shot-2015-07-05-at-5.55.10-PM.png)](http://notionup.com)
 
 [Notion](http://notion.so) describes itself as a collaborative document editor while [SlimWiki](https://slimwiki.com) describes itself as beautiful wikis for teams. I just got emailed by both of them today asking for my feedback, but I haven't used them extensively to provide any. But I do want to love the direction they're taking collaborative digital publishing.
 
-[![SlimWiki](https://djchuang.com/wp-content/uploads/2015/07/Screen-Shot-2015-07-05-at-6.01.26-PM.png)](https://slimwiki.com/)
+[![SlimWiki](/wp-content/uploads/2015/07/Screen-Shot-2015-07-05-at-6.01.26-PM.png)](https://slimwiki.com/)
 
 **If you've used both Notion and SlimWiki, which one do you like better and why?**
 

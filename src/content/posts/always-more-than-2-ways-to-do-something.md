@@ -7,7 +7,7 @@ tags:
   - innovation
 ---
 
-![image](https://djchuang.com/wp-content/uploads/2013/10/wpid-IMG_20131016_073437.jpg)  
+![image](/wp-content/uploads/2013/10/wpid-IMG_20131016_073437.jpg)  
 I am an unconventional ideator and that's made my life harder than most people in this real world. Here's a real- life example I'm blogging while standing in TSA line for security check.
 
 Returning a rental car with a full tank of gas is a must for avoiding exorbitant service fees. So I pull up to the nearest gas station near Nashville BNA airport.

@@ -1,7 +1,7 @@
 ---
 title: 3 options for nonprofit cultural change
 date: 2023-10-01T20:24:01Z
-image: https://djchuang.com/wp-content/uploads/2023/10/jason-goodman-Oalh2MojUuk-unsplash-1.jpg
+image: /wp-content/uploads/2023/10/jason-goodman-Oalh2MojUuk-unsplash-1.jpg
 categories:
   - dialogue
   - multiethnic

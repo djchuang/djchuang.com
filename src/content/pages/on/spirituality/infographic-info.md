@@ -5,7 +5,7 @@ date: 2012-11-01T14:18:21Z
 
 2 gigantic Christian conferences are scheduled this Winter break 2012-2013, ramping up for tens of thousands of college students converging from everywhere. 1 is called [Urbana 12](https://urbana.org/urbana-12/). 1 is called [Passion 2013](http://268generation.com/passion2013/). Here's the data on these 2 Christian mega-conferences, a side-by-side comparison to sort things out some ::
 
-|     | [![](https://djchuang.com/wp-content/uploads/2012/11/404615_263095360419741_1740099046_n-123x300.jpeg)](https://urbana.org/urbana-12/)  <br>[Urbana 12](https://urbana.org/urbana-12/) | [![](https://djchuang.com/wp-content/uploads/2012/11/passion2013-203x300.jpeg)](http://268generation.com/passion2013/)  <br>[Passion 2013](http://268generation.com/passion2013/) |     |
+|     | [![](/wp-content/uploads/2012/11/404615_263095360419741_1740099046_n.jpeg)](https://urbana.org/urbana-12/)  <br>[Urbana 12](https://urbana.org/urbana-12/) | [![](/wp-content/uploads/2012/11/passion2013.jpeg)](http://268generation.com/passion2013/)  <br>[Passion 2013](http://268generation.com/passion2013/) |     |
 | --- | --- | --- | --- |
 | dates | December 27-31, 2012 | January 1-4, 2013 |     |
 | location | [America’s Center Convention Complex](http://explorestlouis.com/meetings-conventions/americas-center/) @ St. Louis, Missouri | [Georgia Dome](http://www.gadome.com/) @ Atlanta, Georgia |     |

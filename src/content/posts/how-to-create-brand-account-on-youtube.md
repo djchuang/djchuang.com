@@ -2,7 +2,7 @@
 title: How to Create Brand Account on YouTube in 2018
 date: 2018-09-17T14:07:02Z
 description: Creating a YouTube brand account allows multiple managers to upload videos to that YouTube channel, very valuable for a team environment.
-image: https://djchuang.com/wp-content/uploads/2018/09/create-a-new-channel.png
+image: /wp-content/uploads/2018/09/create-a-new-channel.png
 categories:
   - internet
   - social media
@@ -28,7 +28,7 @@ When a brand new Google Account visits YouTube for the first time (or an existin
 
 4\. Enter your brand name and click "**Create**" - you're done!
 
-![](https://djchuang.com/wp-content/uploads/2018/09/create-a-new-channel.png)
+![](/wp-content/uploads/2018/09/create-a-new-channel.png)
 
 At the time of this blog post, it took me well over an hour to figure out how to create a brand account for a YouTube channel.
 

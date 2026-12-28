@@ -2,7 +2,7 @@
 title: 18 Things about Asian American Christianity
 date: 2022-06-27T16:13:00Z
 description: Many things are happening in Asian American Christianity and thanks to the power of digital publishing via the internet and social media, we're able to see it and learn from these activities.
-image: https://djchuang.com/wp-content/uploads/2022/06/Next-Gen-Multi-Asian-Churches-2022-1.png
+image: /wp-content/uploads/2022/06/Next-Gen-Multi-Asian-Churches-2022-1.png
 categories:
   - Asian American
   - church

@@ -1,7 +1,7 @@
 ---
 title: Untapped potential of Asian Americans
 date: 2011-09-19T01:45:01Z
-image: https://djchuang.com/wp-content/uploads/2011/09/scrn_24.png
+image: /wp-content/uploads/2011/09/scrn_24.png
 categories:
   - Asian American
   - dialogue
@@ -13,7 +13,7 @@ tags:
 Got tapped to weigh in on this informal [survey](http://www.facebook.com/permalink.php?story_fbid=10150380197723455&id=582243454) on Facebook from [Tom Lin](http://www.tomandnancylin.com/): **What are some gifts Asian Americans bring to the Church and missions?**
 
 Scroll down to see all the responses that came in and **add your response** --  
-![](https://djchuang.com/wp-content/uploads/2011/09/scrn_24.png)
+![](/wp-content/uploads/2011/09/scrn_24.png)
 
 Santa Ono: "A cultural perspective that often places community before self. A tendency to listen well."
 

@@ -1,7 +1,7 @@
 ---
 title: African-American & Black churches in the OC
 date: 2026-12-26T20:09:37Z
-image: https://djchuang.com/wp-content/uploads/2026/12/Gemini_Generated_Image_766b793097880267-scaled.jpeg
+image: /wp-content/uploads/2026/12/Gemini_Generated_Image_766b793097880267-scaled.jpeg
 imageAlt: Black Churches in the OC
 categories:
   - church

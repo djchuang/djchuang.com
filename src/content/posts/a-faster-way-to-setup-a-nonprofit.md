@@ -2,7 +2,7 @@
 title: a Faster Way to Setup a Nonprofit
 date: 2021-12-03T00:26:36Z
 description: Would you believe there’s a way to start a nonprofit project and receive tax-deductible donations in less than a week? For reals!
-image: https://djchuang.com/wp-content/uploads/2021/12/start-a-nonprofit-via-fiscal-sponsor-1.png
+image: /wp-content/uploads/2021/12/start-a-nonprofit-via-fiscal-sponsor-1.png
 categories:
   - generosity
   - internet

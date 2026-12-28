@@ -13,9 +13,9 @@ tags:
 
 Looking for active bloggers who are multiethnic church leaders? Why blogs and bloggers? Because they're most findable via search engines, more sharable with many people on the open internet over a longer period of time, and they \[potentially\] can say a lot more than a tweet or status update.
 
-![mosaix-grid](https://djchuang.com/wp-content/uploads/2011/01/mosaix-grid-300x298.jpg)
+![mosaix-grid](/wp-content/uploads/2011/01/mosaix-grid.jpg)
 
-![](https://djchuang.com/wp-content/uploads/2011/01/mosaix-grid.jpg)
+![](/wp-content/uploads/2011/01/mosaix-grid.jpg)
 
 In other words, conversations build relationships and understanding. Blogging in many ways is a better way to express ideas + thoughts + feelings in more details than a quick tweet via Twitter. Ultimately, the best conversations can happen face-to-face, but just because we're not in the same geographical physical location doesn't mean the conversation has to stop.
 

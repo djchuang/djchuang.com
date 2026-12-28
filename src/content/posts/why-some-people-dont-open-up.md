@@ -1,7 +1,7 @@
 ---
 title: why (some) people don't open up
 date: 2026-12-27T19:42:44Z
-image: https://djchuang.com/wp-content/uploads/2026/12/pexels-photo-4255390.jpeg
+image: /wp-content/uploads/2026/12/pexels-photo-4255390.jpeg
 imageAlt: man in green jacket sitting beside woman in brown coat
 categories:
   - dialogue

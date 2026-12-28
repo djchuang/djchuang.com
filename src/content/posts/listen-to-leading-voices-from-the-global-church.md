@@ -13,7 +13,7 @@ The world is much bigger than America, and according to what's reported in books
 
 We'd do well as church and ministry leaders to listen and heed the wisdom from their experiences -- starting today 10/16 through Thursday 10/18, [Resource: Global](http://www.resourceglobal.org/) is hosting the [**global:church forum**](http://www.resourceglobal.org/gcf/) in Chicago so that we can hear from church leaders from the Global South (South America, Africa) and Global East (Asia, Middle East). And, Christianity Today is providing a [**livestream of the entire event**](http://www.christianitytoday.org/globalchurch). Tune in. Listen. Hear the voices that must be hear and heeded.
 
-[![](https://djchuang.com/wp-content/uploads/2012/10/visit_source.jpeg)](http://www.christianitytoday.org/globalchurch)
+[![](/wp-content/uploads/2012/10/visit_source.jpeg)](http://www.christianitytoday.org/globalchurch)
 
 Catch the notes via event bloggers ::
 

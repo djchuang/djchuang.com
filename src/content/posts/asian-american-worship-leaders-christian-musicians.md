@@ -1,7 +1,7 @@
 ---
 title: Asian American worship leaders and Christian musicians
 date: 2016-06-24T01:18:48Z
-image: https://djchuang.com/wp-content/uploads/2016/06/Lar-Only_at-Toms-Farms.jpg
+image: /wp-content/uploads/2016/06/Lar-Only_at-Toms-Farms.jpg
 categories:
   - Asian American
   - church

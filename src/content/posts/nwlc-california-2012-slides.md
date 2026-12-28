@@ -9,7 +9,7 @@ tags:
 
 Here in Escondido, a suburban city I think you can call it, North of San Diego, California, for this regional rendition of National Worship Leader Conference October 9-11. 3 full days of conferencing to equip the every member of the church leadership & volunteers, those who make the weekend service happen. I'm honored to be invited to facilitate 2 workshops, Social Media Basics, and Advanced Social Media.
 
-![](https://djchuang.com/wp-content/uploads/2012/10/Fullscreen-10912-217-PM-300x203.png)
+![](/wp-content/uploads/2012/10/Fullscreen-10912-217-PM.png)
 
 Posting the presentation slides and links mentioned here:
 

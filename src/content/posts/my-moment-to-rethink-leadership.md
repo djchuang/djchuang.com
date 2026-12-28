@@ -1,7 +1,7 @@
 ---
 title: My moment to rethink leadership
 date: 2022-04-26T16:08:01Z
-image: https://djchuang.com/wp-content/uploads/2022/04/kenny-eliason-2RRq1BHPq4E-unsplash-1.jpg
+image: /wp-content/uploads/2022/04/kenny-eliason-2RRq1BHPq4E-unsplash-1.jpg
 categories:
   - dialogue
   - journal

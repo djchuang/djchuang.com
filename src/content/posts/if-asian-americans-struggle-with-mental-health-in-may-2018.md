@@ -1,7 +1,7 @@
 ---
 title: If Asian Americans struggle with Mental Health in May 2018
 date: 2018-05-02T03:38:56Z
-image: https://djchuang.com/wp-content/uploads/2011/06/deef-dj-caretaking.png
+image: /wp-content/uploads/2011/06/deef-dj-caretaking.png
 categories:
   - Asian American
   - mental health

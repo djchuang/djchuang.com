@@ -1,7 +1,7 @@
 ---
 title: Enlighten, a Mental Health Seminar in a Chinese Church
 date: 2018-09-09T15:30:52Z
-image: https://djchuang.com/wp-content/uploads/2018/09/39468124_1894935353878518_2369845739980324864_o.jpg
+image: /wp-content/uploads/2018/09/39468124_1894935353878518_2369845739980324864_o.jpg
 categories:
   - Asian American
   - church

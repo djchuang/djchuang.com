@@ -1,7 +1,7 @@
 ---
 title: What the Bible says to crazy rich Asians?
 date: 2018-09-07T13:45:55Z
-image: https://djchuang.com/wp-content/uploads/2018/09/17123251389_bed3c3a1ba_z.jpg
+image: /wp-content/uploads/2018/09/17123251389_bed3c3a1ba_z.jpg
 imageAlt: photo credit flickr.com/photos/pictures-of-money/17123251389
 categories:
   - Asian American

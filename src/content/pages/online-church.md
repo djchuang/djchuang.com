@@ -2,7 +2,7 @@
 title: List of Online Churches
 date: 2022-03-17T22:11:00Z
 description: Find a church worship service online where you can join in their livestream, webcast, or interact on an internet campus
-image: https://djchuang.com/wp-content/uploads/2020/03/mobile_app-88fda9c8b43de00c2986fbbb61e9d94ba5bb34f6a36d4fb8e22ab9a7457feded-1.png
+image: /wp-content/uploads/2020/03/mobile_app-88fda9c8b43de00c2986fbbb61e9d94ba5bb34f6a36d4fb8e22ab9a7457feded-1.png
 ---
 
 A directory of where you can join worship services online :: or see [List of churches with Internet campuses](https://djchuang.com/internet-campuses/)\* (churches with worship online is also known as aka livestreams / webcasts / Internet campuses)

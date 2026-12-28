@@ -1,7 +1,7 @@
 ---
 title: Start with a Free Website or Very Small Budget
 date: 2023-06-11T15:04:11Z
-image: https://djchuang.com/wp-content/uploads/2023/06/le-buzz-studio-jAGry4molW4-unsplash-1.jpg
+image: /wp-content/uploads/2023/06/le-buzz-studio-jAGry4molW4-unsplash-1.jpg
 categories:
   - internet
 tags:

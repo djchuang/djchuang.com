@@ -1,7 +1,7 @@
 ---
 title: how to find a church home in 2026 @ Irvine
 date: 2026-04-07T20:50:05Z
-image: https://djchuang.com/wp-content/uploads/2026/04/tdeunrzm1r5c1.jpeg
+image: /wp-content/uploads/2026/04/tdeunrzm1r5c1.jpeg
 imageAlt: Asian Americans in Orange County, California - visual heatmap
 categories:
   - Asian American
@@ -29,4 +29,4 @@ A while back, I started to compile a list of English-speaking Asian American chu
 
 While the 3 largest cities in the OC are Irvine, Anaheim, and Santa Ana, the 7 cities with the largest Asian American population are: Irvine, Garden Grove, Anaheim, Westminster, Santa Ana, Fullerton, and Huntington Beach.
 
-![](https://djchuang.com/wp-content/uploads/2026/04/asians-in-oc-1.png)
+![](/wp-content/uploads/2026/04/asians-in-oc-1.png)
