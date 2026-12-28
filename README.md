@@ -23,10 +23,9 @@ npm run preview  # serves dist/
 
 ## Put it online
 
-Any static host works, as long as the site is at the top of its own address (not in a subfolder). On Cloudflare Pages or Netlify, connect this repository and use:
+The workflow in `.github/workflows/astro.yml` publishes the site to GitHub Pages. It works at the plain Pages address, djchuang.github.io/djchuang.com/, and at your own domain once you set one under **Settings > Pages**.
 
-- Build command: `npm run build`
-- Output folder: `dist`
+Any other static host works too: use build command `npm run build` and output folder `dist`.
 
 Each change saved to `main`, including from the CMS, then republishes the site.
 
