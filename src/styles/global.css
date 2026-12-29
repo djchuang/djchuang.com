@@ -1,7 +1,7 @@
 :root {
   /* Colors come from src/lib/colors.ts and are chosen in the CMS, under Site > Colors. */
   --display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
-  --text: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
+  --text: 'Nunito Sans', system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 1rem; }
