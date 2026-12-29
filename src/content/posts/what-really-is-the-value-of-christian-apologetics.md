@@ -25,7 +25,7 @@ However, that's only half of the sentence. I think the other half is just as imp
 
 The more important part is: "**to everyone who asks you to give the reason for the hope that you have.**" What are people asking of those who profess to be Christians? Are they asking for hope or something else?
 
-More often than not, I have found, that people are asking Christians to be [less hypocritical and less judgmental](https://djchuang.com/2003/judgmental-hypocritical-boring/). Apologetics, when used as a defense to "prove" the rightness of one's faith, is not helpful for this. And, for those who profess to be Christians that are hypocritical and judgmental, they're probably not aware of how they are coming across in their zeal to be "faithful." (Research has shown that [unaware people are unaware about their own unawareness](https://sfgate.com/news/article/Incompetent-People-Really-Have-No-Clue-Studies-2783375.php).)
+More often than not, I have found, that people are asking Christians to be [less hypocritical and less judgmental](/judgmental-hypocritical-boring/). Apologetics, when used as a defense to "prove" the rightness of one's faith, is not helpful for this. And, for those who profess to be Christians that are hypocritical and judgmental, they're probably not aware of how they are coming across in their zeal to be "faithful." (Research has shown that [unaware people are unaware about their own unawareness](https://sfgate.com/news/article/Incompetent-People-Really-Have-No-Clue-Studies-2783375.php).)
 
 ### Who does apologetics have value for?
 

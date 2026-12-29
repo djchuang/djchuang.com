@@ -40,12 +40,12 @@ I do get more traffic from random topics—when I can't easily find answers I ha
 -   [6 Stages of Grief, according to Pastor Rick Warren](/6-stages-grief-according-pastor-rick-warren/)
 -   [churches dying with dignity and recycling](/churches-dying-with-dignity-and-recycling/)
 -   [Asian American worship leaders and Christian musicians](/asian-american-worship-leaders-christian-musicians/)
--   [emotional immaturity vs. emotional maturity](https://djchuang.com/2008/emotional-immaturity-vs-emotional-maturity/)
+-   [emotional immaturity vs. emotional maturity](/emotional-immaturity-vs-emotional-maturity/)
 -   [Silent Exodus: Asian American Christians Leaving Churches](/when-asian-american-christian-youth-go-to-college/)
 -   [A List of Influential Chinese-American Christian Leaders](/list-influential-chinese-american-christian-leaders/)
 -   [What Peter Drucker said about pastors and churches](/peter-drucker-said-pastors-churches/)
 -   [10 Most Common Causes of Hopelessness](/10-common-causes-hopelessness/)
--   [dynamics of different church sizes](https://djchuang.com/2010/dynamics-of-different-church-sizes/)
+-   [dynamics of different church sizes](/dynamics-of-different-church-sizes/)
 
 ### My Top Posts Published in 2018
 

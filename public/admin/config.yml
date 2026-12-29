@@ -38,7 +38,7 @@ collections:
         widget: select
         multiple: true
         required: false
-        options: [Asian American, church, conference, dialogue, generosity, internet, journal, mental health, multiethnic, social media, video]
+        options: [Asian American, blog, church, conference, dialogue, generosity, internet, journal, linsanity, mental health, multiethnic, posterous, racism, random, social media, video]
       - { name: tags, label: Tags, widget: list, required: false }
       - { name: body, label: Text, widget: richtext }
 
@@ -57,6 +57,7 @@ collections:
       - { name: description, label: Description, widget: text, required: false }
       - { name: image, label: Image for sharing, widget: image, required: false }
       - { name: imageAlt, label: Image description, widget: string, required: false }
+      - { name: tags, label: Tags, widget: list, required: false }
       - { name: body, label: Text, widget: richtext }
 
   - name: site

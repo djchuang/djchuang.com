@@ -27,7 +27,7 @@ What happens when someone does a web search on your name? Are you telling your o
 -   http://kennyjahng.com
 -   http://paulfwalsh.com
 -   http://about.me/djchuang or
--   for a quick start, read my blog post [How to get your online presence aka personal web page](https://djchuang.com/2010/how-to-get-your-online-presence-aka-personal-web-page/) and launch a personal web page in minutes
+-   for a quick start, read my blog post [How to get your online presence aka personal web page](/how-to-get-your-online-presence-aka-personal-web-page/) and launch a personal web page in minutes
 
 2\. **website + blog combo** - the home page has a plethora of features along with most recent blog entries:
 

@@ -19,7 +19,7 @@ Where DJ Chuang was mentioned or interviewed:
 -   The Tennessean - "Multiracial congregations in Middle TN are small but growing" ([2012](https://www.christianitytoday.com/edstetzer/2012/august/morning-roundup--august-2-2012.html))
 -   Christianity Today - "[4 Myths About Using Technology in Church](https://www.christianitytoday.com/pastors/2010/may-online-only/4usingtechnology.html)" (May 2010)
 -   Los Angeles Times - "[Asian American pastors often minister across culture gap](http://articles.latimes.com/2007/sep/29/local/me-beliefs29)" (2007)
--   Parade Magazine ([2005](https://djchuang.com/2005/about-my-personal-finances-not/))
--   KQED-FM - Pacific Time ([2002](https://djchuang.com/2003/my-sound-bite-npr-style/))
+-   Parade Magazine ([2005](/about-my-personal-finances-not/))
+-   KQED-FM - Pacific Time ([2002](/my-sound-bite-npr-style/))
 
 Also see my [Publications + Presentations](/about/cv/)

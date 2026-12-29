@@ -23,7 +23,7 @@ export const collections = {
   }),
   pages: defineCollection({
     loader: glob({ pattern: '**/*.md', base: './src/content/pages', generateId }),
-    schema: z.object(base),
+    schema: z.object({ ...base, tags: z.array(z.string()).nullish().transform((v) => v ?? []) }),
   }),
   home: defineCollection({
     loader: glob({ pattern: 'home.md', base: './src/content', generateId }),

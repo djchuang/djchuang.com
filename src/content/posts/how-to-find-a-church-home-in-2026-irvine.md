@@ -13,7 +13,7 @@ Christian churches are more about sociology (than it's paid attention to) than s
 
 And, that is (one reason) why is finding a church home is hard and challenging, especially for Christians who move & relocate in to a new residence. There are other reasons, as many as there are people with personal preferences in a customizable world in which we live.
 
-Back in 2008, that's like 18 years ago, I handcrafted this post, [finding a church home in Irvine California](https://djchuang.wordpress.com/2008/06/25/finding-a-church-home-in-irvine-california/), to help people find a church home in Orange County, California. That is a list of Bible-teaching churches.
+Back in 2008, that's like 18 years ago, I handcrafted this post, [finding a church home in Irvine California](/finding-a-church-home-in-irvine-california/), to help people find a church home in Orange County, California. That is a list of Bible-teaching churches.
 
 Suppose there's an English-speaking Asian American person who is looking for a church to belong to, where it's not mostly Korean and significantly Chinese-American, and not ethnic Asian (where the church is not led in an Asian language) well, even AI isn't smart enough to find those, yet.
 

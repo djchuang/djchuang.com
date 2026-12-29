@@ -10,7 +10,7 @@ tags:
   - standup
 ---
 
-I had a quiet little dream since my teenage years as a [comedian wannabe](https://djchuang.wordpress.com/2006/06/21/comedian-wannabe/).
+I had a quiet little dream since my teenage years as a [comedian wannabe](/comedian-wannabe/).
 
 40 years later, on October 26, 2022, I found that 20 seconds of courage and stepped up to an open mic in San Juan Capistrano, California, and did my first stsandup comedy gig. Here's the raw video of how it went down.
 

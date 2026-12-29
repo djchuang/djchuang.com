@@ -36,4 +36,4 @@ I, for one, would like to see more chatter about new gTLDs in the open, on the o
 
 —
 
-*[This post is part of a blog series](https://djchuang.com/tag/gtld/) tagged **[gTLD](https://djchuang.com/tag/gtld/)**.* Also see [How to get the new gTLD domain names you want](/get-new-gtld-domain-names-want/) + [When will more new gTLD websites go live?](/will-new-gtld-websites-go-live/) + [6 ways to choose a meaningful domain name with a new gTLD](https://djchuang.com/2014/6-ways-choose-meaningful-domain-name-new-gtld-like-photography/)
+*[This post is part of a blog series](/tag/gtld/) tagged **[gTLD](/tag/gtld/)**.* Also see [How to get the new gTLD domain names you want](/get-new-gtld-domain-names-want/) + [When will more new gTLD websites go live?](/will-new-gtld-websites-go-live/) + [6 ways to choose a meaningful domain name with a new gTLD](https://djchuang.com/2014/6-ways-choose-meaningful-domain-name-new-gtld-like-photography/)

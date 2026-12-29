@@ -18,7 +18,7 @@ I've heard many accomplished pastors, those who write the books and talk about l
 
 ### I am Naïve Too
 
-Firstly, I confess that I was a naïve pastor. I took a leap of faith going to seminary about 30 years ago, thinking that I would be ready to become a good pastor by being faithful in my spiritual life and studying well in seminary. Going in, I knew pastoring would be the hardest job there was, and indeed I did experience it as such. And I believe pastoring has [gotten even harder and more challenging than ever](https://djchuang.com/pastoring-now-tougher-than-ever/).
+Firstly, I confess that I was a naïve pastor. I took a leap of faith going to seminary about 30 years ago, thinking that I would be ready to become a good pastor by being faithful in my spiritual life and studying well in seminary. Going in, I knew pastoring would be the hardest job there was, and indeed I did experience it as such. And I believe pastoring has [gotten even harder and more challenging than ever](/pastoring-now-tougher-than-ever/).
 
 But that's not what this blog post, and soon to be a blog series, I think, is about. 
 
@@ -166,7 +166,7 @@ That's the side of spiritual growth that most publications and preachers don't t
 
 ### When A Pastor is Going through Pain and Suffering
 
-Suffering happens to pastors too, because they're as human as anyone else in this world. I've blogged about how [pastoring is one of the hardest jobs in the world](https://djchuang.com/pastoring-now-tougher-than-ever/). There's that extra degree of difficulty in the work itself. 
+Suffering happens to pastors too, because they're as human as anyone else in this world. I've blogged about how [pastoring is one of the hardest jobs in the world](/pastoring-now-tougher-than-ever/). There's that extra degree of difficulty in the work itself. 
 
 Then there is personal suffering that's very much the same kind of thing that everyday people go through too, like suffering of a loved one, financial strains, unresolved conflicts, trauma of many kinds, death of someone close, and diseases that are untreatable or treatable. And most recently, there's a growing awareness of mental health challenges among pastors that tend to be under-addressed.
 

@@ -23,10 +23,9 @@ npm run preview  # serves dist/
 
 ## Put it online
 
-Any static host works, as long as the site is at the top of its own address (not in a subfolder). On Cloudflare Pages or Netlify, connect this repository and use:
+The workflow in `.github/workflows/astro.yml` publishes the site to GitHub Pages. It works at the plain Pages address, djchuang.github.io/djchuang.com/, and at your own domain once you set one under **Settings > Pages**.
 
-- Build command: `npm run build`
-- Output folder: `dist`
+Any other static host works too: use build command `npm run build` and output folder `dist`.
 
 Each change saved to `main`, including from the CMS, then republishes the site.
 
@@ -43,10 +42,10 @@ This repository is public, so a post marked as a draft is hidden from the site b
 ## Import from WordPress again
 
 ```sh
-npm run import:wordpress -- ~/Downloads/export.xml
+npm run import:wordpress -- djchuang.com.xml --alt djchuang.wordpress.com.*.xml
 npm run import:media
 ```
 
-The first command **replaces everything** in `src/content/posts` and `src/content/pages`, so only use it before you start editing here. The second copies images from the live WordPress site, so run it before that site is switched off.
+The first command **replaces everything** in `src/content/posts` and `src/content/pages`, so only use it before you start editing here. The second copies images from the two live WordPress blogs, so run it before either is switched off. Everything from the second blog, djchuang.wordpress.com, is tagged `alt`.
 
 Never commit the `.xml` file: it holds drafts, private pages, and commenters' email and IP addresses.

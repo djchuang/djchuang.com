@@ -1,0 +1,20 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../../layouts/Base.astro';
+import PostList from '../../../components/PostList.astro';
+import Pager from '../../../components/Pager.astro';
+import { getPosts, groupBy } from '../../../lib/content';
+export const getStaticPaths = (async ({ paginate }) => {
+  const groups = groupBy(await getPosts(), (p) => p.data.categories);
+  return [...groups].flatMap(([slug, { name, posts }]) => paginate(posts, { params: { slug }, props: { name }, pageSize: 50 }));
+}) satisfies GetStaticPaths;
+const { name, page } = Astro.props;
+---
+<Base title={page.currentPage > 1 ? `${name}, page ${page.currentPage}` : name} description={`${page.total} posts about ${name} by DJ Chuang.`}>
+  <div class="wrap">
+    <p class="up">Category</p>
+    <h1>{name}</h1>
+    <PostList posts={page.data} />
+    <Pager page={page} />
+  </div>
+</Base>

@@ -14,7 +14,7 @@ tags:
 
 > **A:** \[djchuang\] I don't know of 1 that's that specific - a ch.planting network for Asian American and non-denominational.
 > 
-> Given that a majority of Asian American churches (and pastors) [do not self-identify as Asian American](https://djchuang.com/2010/why-we-need-asian-americans-5/), it'd probably be unlikely they'd want to identify & be a part of an AA ch.planting network.
+> Given that a majority of Asian American churches (and pastors) [do not self-identify as Asian American](/why-we-need-asian-americans-5/), it'd probably be unlikely they'd want to identify & be a part of an AA ch.planting network.
 > 
 > I do think there are contextual issues in the AA pastor him/herself, and for ministering more effectively to AAs, whether in an AA context or in a multi-ethnic context. I think those contextual issues are mostly under-addressed.
 

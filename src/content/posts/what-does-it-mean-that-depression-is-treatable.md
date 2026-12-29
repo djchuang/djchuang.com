@@ -19,7 +19,7 @@ Another reason: it's hard work to go through depression, to do the good & health
 
 That's what I'm in the midst of personally. I'm going through an episode of depression. It's been over a month. I've adjusted my medication mix several times. It feels like I'm in survival mode; but I'm actively engaged in **actions of resilience**: doing a few tasks (how much or how little I can handle), exercising, eating nutritiously, sleeping well, being social & not isolating, and spirituality in the way of Jesus. Just started a free online course for [Dialectical Behavior Therapy (DBT)](https://dialecticalbehaviortherapy.com/) to learn more skills for health & wellness.
 
-I've been through episodes of depression in the past, like in [2007](https://djchuang.wordpress.com/2007/09/24/deconstructing-depression/) or [2017](/my2017/), so I am **prayerful & hopeful** that I'll get through this episode.
+I've been through episodes of depression in the past, like in [2007](/deconstructing-depression/) or [2017](/my2017/), so I am **prayerful & hopeful** that I'll get through this episode.
 
 ### many kinds of sufferings, illnesses, and diseases
 

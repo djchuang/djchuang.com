@@ -7,7 +7,7 @@ categories:
   - journal
 ---
 
-This is a personal check-in to say hello to the world, as I have not kept up with my previous pace of blogging and updates. At its peak, I'd [post something 2-3 times a week](https://djchuang.wordpress.com/archives/). Then the pace became once a week. And, as social media accelerated aggresively & addictingly, blogging went down to once a month. as we all watched how social took more & more of our online attention.
+This is a personal check-in to say hello to the world, as I have not kept up with my previous pace of blogging and updates. At its peak, I'd [post something 2-3 times a week](/blog/archives/). Then the pace became once a week. And, as social media accelerated aggresively & addictingly, blogging went down to once a month. as we all watched how social took more & more of our online attention.
 
 Then, this past year (2025) was a significant and notable slow down for my personal life, and that in effect affects every other part of life. Notable & noteworthy as I craft this blog post.
 

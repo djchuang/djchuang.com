@@ -25,16 +25,16 @@ Pulling some data from Google Analytics and here's what bubbled up as most popul
 
 **Popular posts from past years** ("[long-tail effect](http://en.wikipedia.org/wiki/Long_Tail)")
 
-1.  [churches closing and pastors leaving](https://djchuang.com/2010/churches-closing-and-pastors-leaving/) (2010)
-2.  [How to stream and record video chat interview](https://djchuang.com/2009/how-to-stream-and-record-video-chat-interview/) (2009)
-3.  [Emotional maturity and stages of development](https://djchuang.com/2009/emotional-maturity-and-stages-of-development/) (2009)
-4.  [what is emotional maturity?](https://djchuang.com/2008/what-is-emotional-maturity/) (2008)
-5.  [video chat between Mac and PC](https://djchuang.com/2006/video-chat-between-mac-and-pc/) (2006)
-6.  [how to develop emotional maturity](https://djchuang.com/2008/how-to-develop-emotional-maturity/) (2008)
-7.  [emotional immaturity vs. emotional maturity](https://djchuang.com/2008/emotional-immaturity-vs-emotional-maturity/) (2008)
-8.  [evening worship around Washington DC](https://djchuang.com/2006/evening-worship-around-washington-dc/) (2006)
-9.  [Why I like Keller more than Piper](https://djchuang.com/2006/why-i-like-keller-more-than-piper/) (2006)
-10.  [perceptive differences between Asian and European Americans](https://djchuang.com/2005/perceptive-differences-between-asian-and-european-americans/) (2005)
+1.  [churches closing and pastors leaving](/churches-closing-and-pastors-leaving/) (2010)
+2.  [How to stream and record video chat interview](/how-to-stream-and-record-video-chat-interview/) (2009)
+3.  [Emotional maturity and stages of development](/emotional-maturity-and-stages-of-development/) (2009)
+4.  [what is emotional maturity?](/what-is-emotional-maturity/) (2008)
+5.  [video chat between Mac and PC](/video-chat-between-mac-and-pc/) (2006)
+6.  [how to develop emotional maturity](/how-to-develop-emotional-maturity/) (2008)
+7.  [emotional immaturity vs. emotional maturity](/emotional-immaturity-vs-emotional-maturity/) (2008)
+8.  [evening worship around Washington DC](/evening-worship-around-washington-dc/) (2006)
+9.  [Why I like Keller more than Piper](/why-i-like-keller-more-than-piper/) (2006)
+10.  [perceptive differences between Asian and European Americans](/perceptive-differences-between-asian-and-european-americans/) (2005)
 
 **Featured Posts from 2011**
 
@@ -42,4 +42,4 @@ Pulling some data from Google Analytics and here's what bubbled up as most popul
 -   [Untapped potential of Asian Americans](/untapped-potential-of-asian-americans/)
 -   [Remembering Bob Chih-Pao Chuang](/remembering-bob-chih-pao-chuang/)
 -   [Multi-Asian Church Podcast Series](/owning-the-vision-multi-asian-church-podcast-episode-6/) (6 episodes)
--   [Why we need Asian Americans to be Asian Americans](https://djchuang.com/2010/why-we-need-asian-americans-5/) (5 parts)
+-   [Why we need Asian Americans to be Asian Americans](/why-we-need-asian-americans-5/) (5 parts)

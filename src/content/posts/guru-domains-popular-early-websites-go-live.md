@@ -32,6 +32,6 @@ While 10k+ .GURU domains have been registered, there aren't many that are live y
 
 And, I would add, that it will make web addresses more meaningful and shorter, in the long-run, though it'll stir up a little confusion in the short-term as people adjust to the changes in technology, but that's how life is in the digital age, change is always coming, and sometimes disruptive, fast, and furious.
 
-[This post is part of a blog series](https://djchuang.com/tag/gtld/) tagged **[gTLD](https://djchuang.com/tag/gtld/).** Also see [this list of .BIKE domain sites](https://djchuang.com/2014/first-websites-new-gtld-bike-domain-names/) and [.CLOTHING websites](https://djchuang.com/2014/active-websites-new-gtld-clothing-domain-names/)
+[This post is part of a blog series](/tag/gtld/) tagged **[gTLD](/tag/gtld/).** Also see [this list of .BIKE domain sites](https://djchuang.com/2014/first-websites-new-gtld-bike-domain-names/) and [.CLOTHING websites](https://djchuang.com/2014/active-websites-new-gtld-clothing-domain-names/)
 
 [![Namecheap.com - Cheap domain name registration, renewal and transfers - Free SSL Certificates - Web Hosting](http://files.namecheap.com/graphics/linkus/120x60-2.gif)](http://www.namecheap.com?aff=61814)

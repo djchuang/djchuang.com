@@ -39,4 +39,4 @@ Here's a list of active bloggers that are multiethnic church leaders, actively e
 
 There are others I may not know (my apologies for glaring omissions), and there will be more as time goes. Anyone else I should add to the list?
 
-Also seee: [Asian American women Christian ministry leaders](https://djchuang.com/2010/women-asian-american-christian-ministry-leaders/) + [Top church blogs by minority leaders](https://djchuang.com/2010/top-church-blogs-by-minority-leaders/)
+Also seee: [Asian American women Christian ministry leaders](/women-asian-american-christian-ministry-leaders/) + [Top church blogs by minority leaders](/top-church-blogs-by-minority-leaders/)

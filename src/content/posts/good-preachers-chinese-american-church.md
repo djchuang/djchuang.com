@@ -35,4 +35,4 @@ I chose to compare and contrast the Korean Americans with Chinese Americans beca
 
 \---
 
-**\* Also see my 2009 post, [Paucity of Chinese American Ministry Leaders](https://djchuang.com/2009/paucity-of-chinese-american-ministry-leaders/)**
+**\* Also see my 2009 post, [Paucity of Chinese American Ministry Leaders](/paucity-of-chinese-american-ministry-leaders/)**

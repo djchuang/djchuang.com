@@ -10,7 +10,6 @@ import Base from '../layouts/Base.astro';
     </form>
     <p id="status" role="status"></p>
     <ol id="results" class="posts results"></ol>
-    <p>Also, <a href="https://djchuang.wordpress.com/archives/">search older blog posts (1999-2010)</a></p>
   </div>
 </Base>
 <script>
@@ -24,7 +23,7 @@ import Base from '../layouts/Base.astro';
     if (!q) return void ((status.textContent = ''), list.replaceChildren());
     try {
       // Written by `npm run build`, so there is no search index in `npm run dev`.
-      const path = '/pagefind/pagefind.js';
+      const path = new URL('../pagefind/pagefind.js', location.href).href;
       pagefind ??= await import(/* @vite-ignore */ path);
     } catch {
       status.textContent = 'Search only works on the built site. Run npm run build, then npm run preview.';

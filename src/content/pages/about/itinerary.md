@@ -260,14 +260,14 @@ May 11-13 Dallas
 May 14-15 [Worship Facilities Conference & Expo](http://wfxweb.com) @ Long Beach  
 May 17-22 Chicago  
 Jun 8-10 San Diego  
-Jul 10-13 [my multi-site church road trip](https://djchuang.com/2009/my-multi-site-church-road-trip-this-weekend/), from Orange County to San Francisco Bay area  
+Jul 10-13 [my multi-site church road trip](/my-multi-site-church-road-trip-this-weekend/), from Orange County to San Francisco Bay area  
 Jul 20-22 Ideation Experience @ Dallas  
 Aug 26- Sep 6 metro Washington DC, including The Idea Camp DC  
 Sep 11-12 Christian Web Conference in La Mirada, CA  
 Nov 2-4 Dallas  
 Nov 16-18 Dallas  
 Nov 21-29 metro Washington DC area  
-Nov 30- Dec 1 [NACCOCE English Ministry conference](https://djchuang.com/2009/meetup-in-the-pocono-mountains-november-30th/)  
+Nov 30- Dec 1 [NACCOCE English Ministry conference](/meetup-in-the-pocono-mountains-november-30th/)  
 Dec 7-9 Dallas  
 Dec 27-31 [Urbana 09](http://www.urbana09.org/) @ St. Louis
 
@@ -317,7 +317,7 @@ July 15-17: Portland, OR
 Sept 4-12: Dallas, TX  
 Sept 13-16: [The Gathering](http://www.thegathering.com/), San Diego, CA  
 Sept 24-25: Dallas, TX  
-Sept 26: LA Gathering - "[Revitalizing Asian American Churches for New Generations](https://djchuang.com/2007/revitalizing-asian-american-churches/)" \[slides and audio\]  
+Sept 26: LA Gathering - "[Revitalizing Asian American Churches for New Generations](/revitalizing-asian-american-churches/)" \[slides and audio\]  
 Oct 2-5: Dallas, TX  
 Nov 17-25: metro Washington, DC  
 Dec 2-5: Dallas, TX
@@ -347,7 +347,7 @@ June 10-11: Newsong Leadership Conference (Irvine)
 June 14-19: pilgrimage to Liquid (Austin)  
 July 2-4: Jacksonville, FL  
 July 12-13: New York City  
-July 28-31: [Austin Chinese Church youth group](http://www.acclighthouse.org/) summer camp "Extreme Makeover: Me Edition" (near Austin, TX) \[[listen to my 4 talks](https://djchuang.com/audios-of-my-talks/)\]  
+July 28-31: [Austin Chinese Church youth group](http://www.acclighthouse.org/) summer camp "Extreme Makeover: Me Edition" (near Austin, TX) \[[listen to my 4 talks](/audios-of-my-talks/)\]  
 August 10-14: Dallas, TX  
 August 16-18: New York City  
 August 30 - September 2: New York City  

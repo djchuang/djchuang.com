@@ -52,7 +52,7 @@ http://biblefolk.com - "Conservative Christian Social Network - Welcome home Pil
 
 \---
 
-Aside: [Christian social networks that have closed and sunset](https://djchuang.wordpress.com/2020/08/02/socialcross-was-a-christian-social-network/).
+Aside: [Christian social networks that have closed and sunset](/socialcross-was-a-christian-social-network/).
 
 2017: [an alphabetic list of Christian social networks](https://www.facebook.com/bart.fey/posts/10214214698461570), compiled by Bart Fey.
 

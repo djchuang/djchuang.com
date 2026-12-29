@@ -6,7 +6,7 @@ categories:
   - internet
 ---
 
-**\[the Table no longer exists; it ran from 2011-2016. [Read more about its history](https://djchuang.wordpress.com/2017/09/20/info-about-the-table-project-church-app/).\]**
+**\[the Table no longer exists; it ran from 2011-2016. [Read more about its history](/info-about-the-table-project-church-app/).\]**
 
 There are popular social networks. And then there are private social networks. Both have their place. Some churches are only in one of those places. Some churches show up in both places. Some churches aren't anywhere online.
 
