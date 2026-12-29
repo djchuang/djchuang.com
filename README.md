@@ -7,8 +7,10 @@ The site is built with [Astro](https://astro.build) and edited with [Sveltia CMS
 | `src/content/posts/` | Blog posts. `my-post.md` is djchuang.com/my-post/ |
 | `src/content/pages/` | Pages. The folder is the address: `about/family.md` is djchuang.com/about/family/ |
 | `src/content/home.md`, `src/data/site.json` | Home page greeting, site title and menus |
+| `src/data/redirects.json` | Short links and old addresses, and where each one goes |
+| `public/docs/` | Old documents, at the addresses they have always had |
 | `public/admin/` | Sveltia CMS and its settings |
-| `public/wp-content/uploads/` | Images, at the addresses WordPress used |
+| `public/wp-content/uploads/` | Images and audio, at the addresses WordPress used. GitHub refuses files over 100 MB, and the whole site must stay under 1 GB |
 
 ## Run it on your computer
 

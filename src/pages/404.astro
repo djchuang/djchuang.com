@@ -7,3 +7,8 @@ import Base from '../layouts/Base.astro';
     <p>That address isn't on this site. Try <a href="/search/">searching</a>, or look through <a href="/blog/archives/">the blog archives</a>.</p>
   </div>
 </Base>
+<script is:inline>
+  // Posts once had the date in their address: /2007/05/my-post/ is now /my-post/.
+  const old = location.pathname.match(/^\/(?:19|20)\d\d\/(?:\d\d\/){0,2}([^/]*[^/\d][^/]*)\/?$/);
+  if (old) location.replace(`/${old[1]}/`);
+</script>
