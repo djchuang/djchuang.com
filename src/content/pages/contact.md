@@ -4,7 +4,7 @@ date: 2024-07-30T03:37:40Z
 image: /wp-content/uploads/2019/08/cellphone-communication-device-594452-1.jpg
 ---
 
-Contact me using your preferred channel or [use contact form below](#form):
+Contact me using your preferred channel:
 
 -   email: [email@djchuang.com](mailto:email@djchuang.com)
 -   mobile: 949-243-7260
@@ -21,11 +21,3 @@ Contact me using your preferred channel or [use contact form below](#form):
 
 **Where is DJ Chuang now?** I live & work around [Aliso Viejo, California](https://goo.gl/maps/rJYkQymYpYo).  
 Refer to [my travel itinerary](/about/itinerary/) for meeting in-person elsewhere.
-
-<a id="form"></a>
-
----
-
-### Send a message to DJ Chuang
-
----
