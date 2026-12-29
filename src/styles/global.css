@@ -1,16 +1,8 @@
 :root {
-  --orange: #f47b20;
-  --link: #a8430a;
-  --ink: #1f1a17;
-  --soft: #635b55;
-  --paper: #fff;
-  --line: #e4dfdb;
+  /* Colors come from src/lib/colors.ts and are chosen in the CMS, under Site > Colors. */
   --display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
   --text: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
   color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --link: #ff9d55; --ink: #f1ece8; --soft: #b3aaa3; --paper: #1b1715; --line: #3b3430; }
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 1rem; }
@@ -22,7 +14,7 @@ h3 { font-size: 1.3rem; }
 h4, h5, h6 { font-size: 1.1rem; }
 a { color: var(--link); text-underline-offset: 0.16em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
 img, video { max-width: 100%; height: auto; }
 
 .skip { position: absolute; left: -999px; }
@@ -34,14 +26,15 @@ header.site { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; align-items: bas
 header.site nav, footer.site nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.35rem; }
 header.site nav a, footer.site nav a { color: inherit; text-decoration: none; padding-block: 0.3rem; }
 header.site nav a:hover, footer.site nav a:hover { text-decoration: underline; }
-header.site nav a[aria-current] { box-shadow: inset 0 -3px var(--orange); }
+header.site nav a[aria-current] { box-shadow: inset 0 -3px var(--mark); }
 footer.site { margin-top: 5rem; padding: 2rem clamp(1.25rem, 4vw, 3rem); border-top: 1px solid var(--line); color: var(--soft); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; font-size: 1rem; }
 footer.site p { margin: 0; padding-block: 0.3rem; }
 
-.hero { background: var(--orange); color: #1f1a17; padding: clamp(2.5rem, 7vw, 6rem) clamp(1.25rem, 4vw, 3rem); display: grid; gap: 1.5rem clamp(2rem, 6vw, 6rem); }
+.hero { background: var(--accent); color: var(--on-accent); padding: clamp(2.5rem, 7vw, 6rem) clamp(1.25rem, 4vw, 3rem); display: grid; gap: 1.5rem clamp(2rem, 6vw, 6rem); }
 .hero h1 { font-size: clamp(2.6rem, 1.4rem + 5.4vw, 5.6rem); line-height: 0.96; letter-spacing: -0.035em; margin: 0; max-width: 9em; }
 .hero .prose { font-size: 1.2rem; max-width: 34rem; }
 .hero a { color: inherit; }
+.hero :focus-visible { outline-color: var(--on-accent); }
 .hero .prose > :first-child { margin-top: 0; }
 .hero .prose > :last-child { margin-bottom: 0; font-size: 1.35rem; }
 @media (min-width: 60rem) { .hero { grid-template-columns: 1.1fr 1fr; align-items: end; } }
@@ -66,12 +59,12 @@ footer.site p { margin: 0; padding-block: 0.3rem; }
 .lead { display: block; margin-bottom: 2rem; }
 .tags { margin-top: 3rem; color: var(--soft); display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; }
 .adjacent { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding-top: 3rem; }
-.adjacent a { color: inherit; text-decoration: none; font: 600 1.1rem/1.3 var(--display); border-top: 3px solid var(--orange); padding-top: 0.8rem; }
+.adjacent a { color: inherit; text-decoration: none; font: 600 1.1rem/1.3 var(--display); border-top: 3px solid var(--mark); padding-top: 0.8rem; }
 .adjacent a:hover { text-decoration: underline; }
 .adjacent .newer { grid-column: 2; }
 .adjacent small { display: block; font: 1rem var(--text); color: var(--soft); }
 
-.prose blockquote { margin: 1.5rem 0; padding: 0.1rem 0 0.1rem 1.4rem; border-left: 3px solid var(--orange); }
+.prose blockquote { margin: 1.5rem 0; padding: 0.1rem 0 0.1rem 1.4rem; border-left: 3px solid var(--mark); }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
 .prose li { margin-block: 0.3rem; }
 .prose li > p { margin-block: 0.4rem; }
@@ -84,4 +77,4 @@ footer.site p { margin: 0; padding-block: 0.3rem; }
 
 #search { display: grid; gap: 0.4rem; }
 #search input { font: inherit; color: inherit; background: transparent; padding: 0.7rem 0.9rem; border: 2px solid var(--ink); border-radius: 4px; width: 100%; }
-mark { background: color-mix(in srgb, var(--orange) 35%, transparent); color: inherit; }
+mark { background: color-mix(in srgb, var(--mark) 35%, transparent); color: inherit; }

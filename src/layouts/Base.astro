@@ -5,6 +5,7 @@ import '@fontsource/atkinson-hyperlegible-next/400-italic.css';
 import '@fontsource/atkinson-hyperlegible-next/700.css';
 import '../styles/global.css';
 import site from '../data/site.json';
+import { colorCss } from '../lib/colors';
 
 interface Props { title?: string; description?: string; image?: string; article?: boolean; index?: boolean }
 const { title, description = site.description, image, article = false, index = true } = Astro.props;
@@ -27,6 +28,7 @@ const current = site.nav.map((n) => n.url).filter((u) => here.startsWith(u)).sor
     <meta property="og:url" content={url} />
     <meta property="og:type" content={article ? 'article' : 'website'} />
     {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+    <style is:inline set:html={colorCss} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={site.title} href="/rss.xml" />
   </head>

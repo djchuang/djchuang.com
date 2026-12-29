@@ -86,3 +86,28 @@ collections:
               - { name: label, label: Label, widget: string }
               - { name: url, label: Address, widget: string }
           - { name: footer, label: Footer links, widget: list, summary: '{{label}}', fields: *link }
+      - name: colors
+        label: Colors
+        file: src/data/colors.json
+        fields:
+          - name: scheme
+            label: Color scheme
+            widget: select
+            default: orange
+            hint: Changes the whole site, in light and dark mode, a few minutes after you save.
+            options:
+              - { label: Orange (original), value: orange }
+              - { label: Blue, value: blue }
+              - { label: Teal, value: teal }
+              - { label: Green, value: green }
+              - { label: Plum, value: plum }
+              - { label: Red, value: red }
+              - { label: Gold, value: gold }
+              - { label: Slate, value: slate }
+              - { label: My own color, value: custom }
+          - name: custom
+            label: My own color
+            widget: color
+            allowInput: true
+            hint: Pick the main color. Text and link shades are worked out from it so they stay readable.
+            condition: { field: scheme, value: custom }
