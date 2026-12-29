@@ -6,7 +6,7 @@ description: DJ Chuang loves to connect with people to accelerate mental health,
 I work as a [freelance digital strategy consultant](/consulting/). I love helping people in these ways:
 
 - Design processes & workflows for efficient effectiveness, i.e. working smarter & not harder
-- [Mental Health Coaching](/finding-a-christian-mental-health-coach/) & [more](http://camh.network)
+- Connect for [Mental Health Coaching](/finding-a-christian-mental-health-coach/) & [more](http://camh.network)
 - Create a brighter future in generosity + next generation Asian Americans
 
 [It's worth a conversation, right? **Let’s talk.**](/contact/)
