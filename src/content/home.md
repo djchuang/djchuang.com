@@ -1,5 +1,6 @@
 ---
-title: Hello! My name is DJ Chuang.
+title: DJ Chuang website & blog • strategy consultant + mental health + generosity + Asian American faith
+description: DJ Chuang is a personable guy who loves to connect with people about mental health, generosity, and digital innovations. He also works as a strategy consultant with churches & Christian nonprofits.
 ---
 
 I work as a [freelance digital strategy consultant](/consulting/). I love helping people in my favorite ways:
