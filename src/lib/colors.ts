@@ -63,6 +63,9 @@ export const accent =
 export const colors = palette(accent);
 
 const vars = (set: Record<string, string>) => Object.entries(set).map(([k, v]) => `--${k}:${v}`).join(';');
+const dark = `color-scheme:dark;${vars(colors.dark)}`;
+// Dark mode follows the visitor's device, unless they used the button in the header.
 export const colorCss =
-  `:root{--accent:${colors.accent};--on-accent:${colors.onAccent};${vars(colors.light)}}` +
-  `@media (prefers-color-scheme:dark){:root{${vars(colors.dark)}}}`;
+  `:root{color-scheme:light;--accent:${colors.accent};--on-accent:${colors.onAccent};${vars(colors.light)}}` +
+  `@media (prefers-color-scheme:dark){:root:not([data-theme=light]){${dark}}}` +
+  `:root[data-theme=dark]{${dark}}`;
