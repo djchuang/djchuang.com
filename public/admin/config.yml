@@ -26,6 +26,10 @@ collections:
     sortable_fields: { fields: [date, title], default: { field: date, direction: descending } }
     view_groups:
       - { label: Year, field: date, pattern: '\d{4}' }
+    # Each of these opens a list of the values in use, to pick one or more from.
+    view_filters:
+      - { label: Category, field: categories }
+      - { label: Tag, field: tags }
     fields:
       - { name: title, label: Title, widget: string }
       - { name: date, label: Date, widget: datetime, default: '{{now}}', format: 'YYYY-MM-DDTHH:mm:ssZ' }
@@ -41,10 +45,7 @@ collections:
         options: [Asian American, blog, church, conference, dialogue, generosity, internet, journal, mental health, multiethnic, posterous, racism, random, social media, video]
       - { name: tags, label: Tags, widget: list, required: false }
       - { name: body, label: Text, widget: richtext }
-  view_filters:
-      - field: category
-      - field: tags
-        
+
   - name: pages
     label: Pages
     label_singular: Page
