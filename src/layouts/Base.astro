@@ -6,10 +6,12 @@ import '@fontsource/atkinson-hyperlegible-next/700.css';
 import '../styles/global.css';
 import site from '../data/site.json';
 import { colorCss } from '../lib/colors';
+import { getCategories } from '../lib/content';
 
 interface Props { title?: string; description?: string; image?: string; article?: boolean; index?: boolean }
 const { title, description = site.description, image, article = false, index = true } = Astro.props;
 const heading = title ? `${title} | ${site.title}` : `${site.title} | ${site.tagline}`;
+const categories = await getCategories();
 const url = new URL(Astro.url.pathname, Astro.site);
 const here = Astro.url.pathname;
 // Google Analytics measurement ID. Loads on the published site only, never in `npm run dev`.
@@ -99,6 +101,11 @@ const current = site.nav.map((n) => n.url).filter((u) => here.startsWith(u)).sor
       <nav aria-label="Footer">
         {site.footer.map((n) => <a href={n.url}>{n.label}</a>)}
         <a href="/rss.xml">RSS</a>
+      </nav>
+    </footer>
+    <footer class="categories">
+      <nav aria-label="Blog categories">
+        {categories.map((c) => <a href={c.url}>{c.name}</a>)}
       </nav>
     </footer>
   </body>

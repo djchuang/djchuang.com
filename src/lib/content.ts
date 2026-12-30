@@ -28,6 +28,14 @@ export function groupBy<T extends Listed>(posts: T[], keys: (p: T) => string[]) 
   return groups;
 }
 
+const listCategories = async () =>
+  [...groupBy(await getPosts(), (p) => p.data.categories)]
+    .map(([slug, { name }]) => ({ name, url: `/category/${slug}/` }))
+    .sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+let categories: ReturnType<typeof listCategories> | undefined;
+/** Every category in use, A to Z. Worked out once per build, because each page's footer lists them. */
+export const getCategories = () => (import.meta.env.DEV ? listCategories() : (categories ??= listCategories()));
+
 /** The entry's own description, or the opening words of its text. */
 export function summary(entry: { body?: string; data: { description?: string } }, max = 180) {
   if (entry.data.description) return entry.data.description;
