@@ -6,12 +6,13 @@ import '@fontsource/atkinson-hyperlegible-next/700.css';
 import '../styles/global.css';
 import site from '../data/site.json';
 import { colorCss } from '../lib/colors';
-import { getCategories } from '../lib/content';
+import { getCategories, slugify } from '../lib/content';
 
 interface Props { title?: string; description?: string; image?: string; article?: boolean; index?: boolean }
 const { title, description = site.description, image, article = false, index = true } = Astro.props;
 const heading = title ? `${title} | ${site.title}` : `${site.title} | ${site.tagline}`;
-const categories = await getCategories();
+const hidden = (site.hiddenCategories ?? []).map(slugify);
+const categories = (await getCategories()).filter((c) => !hidden.includes(slugify(c.name)));
 const url = new URL(Astro.url.pathname, Astro.site);
 const here = Astro.url.pathname;
 // Google Analytics measurement ID. Loads on the published site only, never in `npm run dev`.

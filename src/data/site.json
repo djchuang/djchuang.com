@@ -37,5 +37,13 @@
       "label": "Disclosure",
       "url": "/about/disclosure/"
     }
+  ],
+  "hiddenCategories": [
+    "conference",
+    "linsanity",
+    "posterous",
+    "racism",
+    "random",
+    "video"
   ]
 }
