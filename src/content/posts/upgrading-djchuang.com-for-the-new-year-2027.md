@@ -15,4 +15,24 @@ Now it's past my bedtime so I will end it here. I'll add some more year-end refl
 
 Signing off for now; more to come.
 
- now that I have had some time to sleep on it, I'm contemplating  cogitating how to finish my cleanup of this new website. Given how content is now pennies on the dollar so to speak, just doing a brain dump of all my things here at  is adequate, I don't need to go back and fix the  rod and delete obsolete stuff or make  I'll just leave it as is, and because this is now a static website with  very fast search, it's just there to be mind and searched  discovered, and whatever it is people looking for things might want to do with it. I think of my blog over these 20+ years as a release valve.
+Now that I have had a night to sleep on it, I'm contemplating & cogitating how to finish my cleanup of this rebuilt website. Given how content is now pennies on the dollar, so to speak, just doing a brain dump of all my things here is adequate, i.e. my old blost posts and wiki pages. I don't need to go back and fix the link rot, broken links, and delete obsolete stuff or what not. I can just leave it as is. 
+
+And, because this is now a static website with very a fast search, it's just here to be mined and searched and discovered, summarized and analyzed, and whatever it is people dream of looking for something that's interesting for satisfying one's curiosity or a human connection. 
+
+I think of my blog over these 20+ years as a release valve. I have more ideas and feelings and thoughts in me that my mind alone cannot contain, and I don't have an audience in real life that's positioned to give me the necessary space to share it all. 
+
+What I've discovered along the way is that I've accumulated and accrued ideas and resources from my overactive use of INPUT when I read or hear things that catch my attention. When the inspiration comes, when I have the time & energy, I post a few of them on this blog and website, technically speaking they're called posts and pages.
+
+Here's the deal. What I'm most interested in and what I'm keen on, isn't the kind of things that millions of people are interested in. That being the case, it's not the kind of things that monetizable. There's 2 ways to look at that, and maybe many more ways than just 2.  
+
+To make it monetizable, I'd have to create content that at least a thousand people are interested in and would pay for. That's how the business of monetization works. I think it was Seth Godin said this, that you only need a thousand super-fans, each pay $100 a year to subscribe for my blogging, and that's $100,000. Simple math. Not so simple for me, because I'm not blogging things at that kind of monetary value. Or another monetization model could be I blog something that a million people would pay attention for, and then sell ads that interrupt or accompany the content, so that'd generate revenue from a large audience viewing (or consuming) my content. 
+
+In recent years, the monetization by ads model has moved away from blogging onto social media and podcasting. And the place of blogging has subsided, though it's still useful for feeding content to search engines when people are looking for answers to their questions. They call this content marketing now.
+
+Okay, I've zoomed out past the topic at hand, which was supposed to be my personal reflections. Reset. (that's a pickleball phrase, in case you're curious.)
+
+[Heard a good conversation](https://www.youtube.com/live/dMT6AbyhHfs?t=731) with Rockharbor's Glenn Packiam and WestGate's Jay Kim, around his latest book Pace of Peace, and the Examen.  
+
+[https://www.youtube.com/live/dMT6AbyhHfs?t=731](https://www.youtube.com/live/dMT6AbyhHfs?t=731)
+
+![Examen](/wp-content/uploads/cleanShot%202026-12-29%20at%2016.27.24.png)
