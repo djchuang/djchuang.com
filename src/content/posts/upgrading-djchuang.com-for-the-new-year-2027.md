@@ -31,8 +31,10 @@ In recent years, the monetization by ads model has moved away from blogging onto
 
 Okay, I've zoomed out past the topic at hand, which was supposed to be my personal reflections. Reset. (that's a pickleball phrase, in case you're curious.)
 
-[Heard a good conversation](https://www.youtube.com/live/dMT6AbyhHfs?t=731) with Rockharbor's Glenn Packiam and WestGate's Jay Kim, around his latest book Pace of Peace, and the Examen.  
+[Heard a good conversation](https://www.youtube.com/live/dMT6AbyhHfs?t=731) with Rockharbor's Glenn Packiam and WestGate's Jay Kim, with a mention of his latest book **_[The Pace of Peace: Distraction, Attention, and the Gifts of an Examined Life](https://link.amazon/B03Y9f5Na)_**, and a guided exercise of The Examen.
 
-[https://www.youtube.com/live/dMT6AbyhHfs?t=731](https://www.youtube.com/live/dMT6AbyhHfs?t=731)
+The Examen is a daily practice to thoughtfully consider each day with God through five key movements, typically at the end of each day. It can also be used as a reflection for this year. Here's a one-pager from Jay Kim's podcast, the Digital Examen—
 
-![Examen](/wp-content/uploads/cleanShot%202026-12-29%20at%2016.27.24.png)
+[![The Examen](/wp-content/uploads/cleanShot%202026-12-29%20at%2016.29.46.png)](https://www.ivpress.com/the-digital-examen-podcast)
+
+And that's where I had wanted to go with this blog post, but not so clearly structured. Well, the rest of my thoughts will be in my private journal; and on a tech note there, I've migrated out of Notion and over to Obsidian with Sync Engine to Google Drive for cloud storage.
