@@ -32,7 +32,7 @@ The workflow in `.github/workflows/astro.yml` publishes the site to GitHub Pages
 
 Any other static host works too: use build command `npm run build` and output folder `dist`.
 
-Each change saved to `main`, including from the CMS, then republishes the site.
+Each change saved to `main`, including from the CMS, then republishes the site. That also rewrites `/sitemap.xml`, the list of every published page for search engines.
 
 ## Edit with Sveltia CMS
 
