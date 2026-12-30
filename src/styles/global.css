@@ -32,6 +32,13 @@ header.site nav a[aria-current] { box-shadow: inset 0 -3px var(--mark); }
 footer.site { margin-top: 5rem; padding: 2rem clamp(1.25rem, 4vw, 3rem); border-top: 1px solid var(--line); color: var(--soft); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; font-size: 1rem; }
 footer.site p { margin: 0; padding-block: 0.3rem; }
 
+/* A deep brown in the same hue as the site's orange. White on it has a contrast of about 10 to 1. */
+footer.categories { background: #6b3410; color: #ffffff; padding: 1.25rem clamp(1.25rem, 4vw, 3rem); font-size: 1rem; }
+footer.categories nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.35rem; }
+footer.categories a { color: inherit; text-decoration: none; padding-block: 0.3rem; }
+footer.categories a:hover { text-decoration: underline; }
+footer.categories :focus-visible { outline-color: currentColor; }
+
 .hero { background: var(--accent); color: var(--on-accent); padding: clamp(2.5rem, 7vw, 6rem) clamp(1.25rem, 4vw, 3rem); display: grid; gap: 1.5rem clamp(2rem, 6vw, 6rem); }
 .hero h1 { font-size: clamp(2.6rem, 1.4rem + 5.4vw, 5.6rem); line-height: 0.96; letter-spacing: -0.035em; margin: 0; max-width: 9em; }
 .hero .prose { font-size: 1.2rem; max-width: 34rem; }

@@ -90,6 +90,7 @@ collections:
               - { name: label, label: Label, widget: string }
               - { name: url, label: Address, widget: string }
           - { name: footer, label: Footer links, widget: list, summary: '{{label}}', fields: *link }
+          - { name: hiddenCategories, label: Categories hidden from the brown footer, widget: list, required: false, hint: Their posts and category pages stay on the site. }
       - name: colors
         label: Colors
         file: src/data/colors.json
