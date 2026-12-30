@@ -9,6 +9,7 @@ The site is built with [Astro](https://astro.build) and edited with [Sveltia CMS
 | `src/content/home.md`, `src/data/site.json` | Home page greeting, site title and menus |
 | `src/data/colors.json` | Color scheme, chosen in the CMS under **Site > Colors** |
 | `src/data/redirects.json` | Short links and old addresses, and where each one goes |
+| `src/layouts/Base.astro` | The frame around every page, including the Google Analytics ID |
 | `public/docs/` | Old documents, at the addresses they have always had |
 | `public/admin/` | Sveltia CMS and its settings |
 | `cms/` | Our change to Sveltia CMS: bulk delete on search results |

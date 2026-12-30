@@ -12,6 +12,8 @@ const { title, description = site.description, image, article = false, index = t
 const heading = title ? `${title} | ${site.title}` : `${site.title} | ${site.tagline}`;
 const url = new URL(Astro.url.pathname, Astro.site);
 const here = Astro.url.pathname;
+// Google Analytics measurement ID. Loads on the published site only, never in `npm run dev`.
+const analyticsId = import.meta.env.PROD && 'G-6C1KE4CGSP';
 const current = site.nav.map((n) => n.url).filter((u) => here.startsWith(u)).sort((a, b) => b.length - a.length)[0];
 ---
 <!doctype html>
@@ -38,6 +40,15 @@ const current = site.nav.map((n) => n.url).filter((u) => here.startsWith(u)).sor
     </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={site.title} href="/rss.xml" />
+    {analyticsId && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${analyticsId}`} />}
+    {analyticsId && (
+      <script is:inline define:vars={{ analyticsId }}>
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', analyticsId);
+      </script>
+    )}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
