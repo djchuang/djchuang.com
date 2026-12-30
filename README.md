@@ -11,6 +11,7 @@ The site is built with [Astro](https://astro.build) and edited with [Sveltia CMS
 | `src/data/redirects.json` | Short links and old addresses, and where each one goes |
 | `public/docs/` | Old documents, at the addresses they have always had |
 | `public/admin/` | Sveltia CMS and its settings |
+| `cms/` | Our change to Sveltia CMS: bulk delete on search results |
 | `public/wp-content/uploads/` | Images and audio, at the addresses WordPress used. GitHub refuses files over 100 MB, and the whole site must stay under 1 GB |
 
 ## Run it on your computer
@@ -41,6 +42,16 @@ To get a one-click **Sign In with GitHub** button instead, set up [Sveltia CMS A
 To edit files on your own computer, run `npm run dev`, open http://localhost:4321/admin/index.html in Chrome or Edge, and choose **Work with Local Repository**.
 
 This repository is public, so a post marked as a draft is hidden from the site but can still be read on GitHub.
+
+### The editor's own copy
+
+`public/admin/cms/` is a copy of Sveltia CMS with one addition, `cms/search-bulk-delete.patch`: checkboxes, Select All and Delete on search results. Being a copy, it doesn't update itself. To move to a newer version, on a Mac or Linux:
+
+```sh
+sh scripts/build-cms.sh 5.27.1
+```
+
+To go back to the standard, self-updating Sveltia CMS, point the script in `public/admin/index.html` at `https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js`.
 
 ## Import from WordPress again
 

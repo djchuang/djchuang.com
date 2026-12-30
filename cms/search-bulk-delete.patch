@@ -1,0 +1,487 @@
+diff --git a/src/lib/components/search/delete-results-dialog.svelte b/src/lib/components/search/delete-results-dialog.svelte
+new file mode 100644
+index 0000000..e56a9c0
+--- /dev/null
++++ b/src/lib/components/search/delete-results-dialog.svelte
+@@ -0,0 +1,146 @@
++<!--
++  @component
++  Confirm and delete the entries selected on the search results page, which can belong to several
++  collections. Each collection is deleted from in a commit of its own.
++-->
++<script>
++  import { _ } from '@sveltia/i18n';
++  import { Alert, ConfirmationDialog, Toast } from '@sveltia/ui';
++
++  import CascadeDeleteNote from '$lib/components/common/cascade-delete-note.svelte';
++  import { createUpdateToast } from '$lib/services/app/update-toast';
++  import { runCommit } from '$lib/services/backends/commit-prompt';
++  import { getErrorMessage } from '$lib/services/backends/git/shared/errors';
++  import { getCollectionLabel } from '$lib/services/contents/collection';
++  import { contentUpdatesToast } from '$lib/services/contents/collection/data';
++  import { getEntriesRelativeAssets } from '$lib/services/contents/entry/assets';
++  import { planCascadeDelete } from '$lib/services/contents/entry/relations/cascade/delete';
++  import { entrySearchResults } from '$lib/services/search/entries';
++  import {
++    groupSelectionByCollection,
++    selectedResultEntries,
++    selectedResultEntryIdSet,
++  } from '$lib/services/search/selection';
++  import { isWorkflowEnabled } from '$lib/services/workflow';
++  import { deleteOrDiscardEntries } from '$lib/services/workflow/delete';
++
++  /**
++   * @import { Asset, Entry, InternalEntryCollection } from '$lib/types/private';
++   */
++
++  /**
++   * @typedef {object} Props
++   * @property {boolean} [open] Whether the dialog is open.
++   */
++
++  /** @type {Props} */
++  let { open = $bindable(false) } = $props();
++
++  let showErrorToast = $state(false);
++  let errorMessage = $state('');
++
++  /**
++   * Work out what to delete from each collection. It scans every entry for references and assets,
++   * so it’s only done while the dialog is open, and once more when the deletion starts.
++   * @returns {{
++   * collection: InternalEntryCollection,
++   * items: { entry: Entry, assets: Asset[] }[],
++   * plan: ReturnType<typeof planCascadeDelete>,
++   * }[]} Entries, their assets and the affected references, by collection.
++   */
++  const getGroups = () =>
++    groupSelectionByCollection(entrySearchResults.current, selectedResultEntryIdSet.current).map(
++      ({ collection, entries }) => {
++        const assetLists = getEntriesRelativeAssets({ entries, collectionName: collection.name });
++
++        return {
++          collection,
++          items: entries.map((entry, index) => ({ entry, assets: assetLists[index] })),
++          plan: planCascadeDelete({ collection, entries }),
++        };
++      },
++    );
++
++  const groups = $derived(open ? getGroups() : []);
++  const count = $derived(selectedResultEntries.current.length);
++  const blocked = $derived(groups.some(({ plan }) => plan.blockers.length));
++  const hasAssets = $derived(groups.some(({ items }) => items.some(({ assets }) => assets.length)));
++
++  /**
++   * Delete the selected entries, one collection after another. The entries deleted before a failure
++   * leave the search results, and with them the selection, so what’s left can be tried again.
++   */
++  const deleteSelection = async () => {
++    // The dialog is closed by now, which has emptied `groups`
++    const targets = getGroups();
++    let deletedCount = 0;
++
++    // Commits to the same branch have to be made one at a time
++    // eslint-disable-next-line no-restricted-syntax
++    for (const { collection, items } of targets) {
++      // eslint-disable-next-line no-await-in-loop
++      const { ok, cancelled, result, error } = await runCommit(() =>
++        deleteOrDiscardEntries({
++          items,
++          collection,
++          useWorkflow: isWorkflowEnabled(collection),
++        }),
++      );
++
++      if (!ok) {
++        if (!cancelled) {
++          errorMessage = getErrorMessage(error, 'deleting_entry_failed');
++          showErrorToast = true;
++        }
++
++        return;
++      }
++
++      deletedCount += items.length;
++      contentUpdatesToast.current = createUpdateToast({
++        ...(result ?? { deleted: true }),
++        count: deletedCount,
++      });
++    }
++
++    selectedResultEntries.current = [];
++  };
++</script>
++
++<ConfirmationDialog
++  bind:open
++  title={_('delete_entries', { values: { count } })}
++  okLabel={_('delete')}
++  okDisabled={blocked || !groups.length}
++  onOk={async () => {
++    await deleteSelection();
++  }}
++>
++  {#if !blocked}
++    {_(
++      hasAssets
++        ? 'confirm_deleting_selected_entries_with_assets'
++        : 'confirm_deleting_selected_entries',
++      { values: { count } },
++    )}
++    <ul>
++      {#each groups as { collection, items } (collection.name)}
++        <li><bdi>{getCollectionLabel(collection)}</bdi>: {items.length}</li>
++      {/each}
++    </ul>
++  {/if}
++  {#each groups as { collection, items, plan } (collection.name)}
++    <CascadeDeleteNote {plan} count={items.length} />
++  {/each}
++</ConfirmationDialog>
++
++<Toast bind:show={showErrorToast}>
++  <Alert status="error">{errorMessage}</Alert>
++</Toast>
++
++<style>
++  ul {
++    margin: 8px 0 0;
++    padding-inline-start: 20px;
++  }
++</style>
+diff --git a/src/lib/components/search/entry-result-item.svelte b/src/lib/components/search/entry-result-item.svelte
+index 84cf186..f72b57f 100644
+--- a/src/lib/components/search/entry-result-item.svelte
++++ b/src/lib/components/search/entry-result-item.svelte
+@@ -1,6 +1,6 @@
+ <script>
+-  import { locale as appLocale } from '@sveltia/i18n';
+-  import { GridCell, GridRow, TruncatedText } from '@sveltia/ui';
++  import { _, locale as appLocale } from '@sveltia/i18n';
++  import { Checkbox, GridCell, GridRow, TruncatedText } from '@sveltia/ui';
+   import { sleep } from '@sveltia/utils/misc';
+ 
+   import EntryThumbnail from '$lib/components/contents/shared/entry-thumbnail.svelte';
+@@ -12,6 +12,13 @@
+   } from '$lib/services/contents/collection/files';
+   import { getEntryEditorPath } from '$lib/services/contents/editor/route';
+   import { getEntrySummary } from '$lib/services/contents/entry/summary';
++  import {
++    getDeletableCollection,
++    selectedResultEntries,
++    selectedResultEntryIdSet,
++  } from '$lib/services/search/selection';
++  import { env } from '$lib/services/user/env.svelte';
++  import { toggleListItem } from '$lib/services/utils/array';
+ 
+   /**
+    * @import {
+@@ -40,10 +47,31 @@
+ 
+   const { entry, matches } = $derived(result);
+   const { subPath } = $derived(entry);
++  const selectable = $derived(!!getDeletableCollection(result));
++  const selected = $derived(selectedResultEntryIdSet.current.has(entry.id));
++
++  /**
++   * Update the selection.
++   * @param {boolean} checked Whether the entry is selected.
++   */
++  const updateSelection = (checked) => {
++    if (selectable) {
++      selectedResultEntries.current = toggleListItem(
++        selectedResultEntries.current,
++        entry,
++        checked,
++        (a, b) => a.id === b.id,
++      );
++    }
++  };
+ </script>
+ 
+ {#snippet resultRow(/** @type {RowArgs} */ { collection, collectionFile, locale, keyPath })}
+   <GridRow
++    {selected}
++    onChange={(event) => {
++      updateSelection(event.detail.selected);
++    }}
+     onclick={() => {
+       goto(getEntryEditorPath(collection.name, collectionFile?.name || subPath), {
+         state: { highlight: { locale, keyPath } },
+@@ -51,6 +79,20 @@
+       });
+     }}
+   >
++    {#if !env.isSmallScreen}
++      <GridCell class="checkbox">
++        {#if selectable}
++          <Checkbox
++            tabindex="-1"
++            ariaLabel={_('select_item', { values: { name: getEntrySummary(collection, entry) } })}
++            checked={selected}
++            onChange={({ detail: { checked } }) => {
++              updateSelection(checked);
++            }}
++          />
++        {/if}
++      </GridCell>
++    {/if}
+     <GridCell class="image">
+       {#if collection._type === 'entry'}
+         <EntryThumbnail {collection} {entry} variant="icon" />
+diff --git a/src/lib/components/search/search-results.svelte b/src/lib/components/search/search-results.svelte
+index a34c933..c7b37b5 100644
+--- a/src/lib/components/search/search-results.svelte
++++ b/src/lib/components/search/search-results.svelte
+@@ -1,8 +1,10 @@
+ <script>
+   import { _ } from '@sveltia/i18n';
+-  import { Toolbar } from '@sveltia/ui';
++  import { Button, Spacer, Toolbar } from '@sveltia/ui';
+ 
++  import ItemSelector from '$lib/components/common/page-toolbar/item-selector.svelte';
+   import AssetResultItem from '$lib/components/search/asset-result-item.svelte';
++  import DeleteResultsDialog from '$lib/components/search/delete-results-dialog.svelte';
+   import EntryResultItem from '$lib/components/search/entry-result-item.svelte';
+   import SearchResultList from '$lib/components/search/search-result-list.svelte';
+   import SearchScopeSelect from '$lib/components/search/search-scope-select.svelte';
+@@ -10,7 +12,8 @@
+   import { assetSearchResults } from '$lib/services/search/assets';
+   import { entrySearchResults } from '$lib/services/search/entries';
+   import { assetSearchResultGroups, entrySearchResultGroups } from '$lib/services/search/groups';
+-  import { searchScopeOptions } from '$lib/services/search/scope';
++  import { searchScopeOptions, selectedSearchScopeOption } from '$lib/services/search/scope';
++  import { getDeletableCollection, selectedResultEntries } from '$lib/services/search/selection';
+   import { env } from '$lib/services/user/env.svelte';
+ 
+   /**
+@@ -19,6 +22,37 @@
+ 
+   // A small screen has no toolbar to hold the dropdown if there’s nothing to choose
+   const hasChoice = $derived(searchScopeOptions.current.length > 1);
++
++  let showDeleteDialog = $state(false);
++
++  // Every matching entry that can be deleted, including the ones not scrolled into view yet
++  const selectableEntries = $derived(
++    entrySearchResults.current.filter((r) => getDeletableCollection(r)).map(({ entry }) => entry),
++  );
++
++  const searchKey = $derived(
++    [searchMode.current, selectedSearchScopeOption.current?.key, searchTerms.current].join('\n'),
++  );
++
++  // Start over with another search, and on leaving the page
++  $effect(() => {
++    void searchKey;
++
++    return () => {
++      selectedResultEntries.current = [];
++    };
++  });
++
++  // Never keep an entry selected that the results no longer list, e.g. once it’s deleted. An entry
++  // that has been loaded again is another object with the same ID, and stays selected
++  $effect(() => {
++    const selected = selectedResultEntries.current;
++    const listed = new Map(selectableEntries.map((entry) => [entry.id, entry]));
++
++    if (selected.some((entry) => listed.get(entry.id) !== entry)) {
++      selectedResultEntries.current = selected.flatMap(({ id }) => listed.get(id) ?? []);
++    }
++  });
+ </script>
+ 
+ <div role="none" class="wrapper">
+@@ -26,7 +60,26 @@
+     <Toolbar variant="primary">
+       <h2 role="none">{_('search_results')}</h2>
+       <SearchScopeSelect />
++      {#if searchMode.current === 'contents' && selectableEntries.length}
++        <Spacer flex />
++        <Button
++          variant="ghost"
++          label={_('delete')}
++          aria-label={_('delete_selected_entries', {
++            values: { count: selectedResultEntries.current.length },
++          })}
++          disabled={!selectedResultEntries.current.length}
++          onclick={() => {
++            showDeleteDialog = true;
++          }}
++        />
++      {/if}
+     </Toolbar>
++    {#if searchMode.current === 'contents' && selectableEntries.length}
++      <Toolbar variant="secondary">
++        <ItemSelector allItems={selectableEntries} selectedItems={selectedResultEntries} />
++      </Toolbar>
++    {/if}
+   {:else if searchTerms.current && hasChoice}
+     <Toolbar variant="secondary">
+       <SearchScopeSelect />
+@@ -66,6 +119,8 @@
+   </div>
+ </div>
+ 
++<DeleteResultsDialog bind:open={showDeleteDialog} />
++
+ <style>
+   .wrapper {
+     flex: auto;
+diff --git a/src/lib/services/contents/collection/data/delete.js b/src/lib/services/contents/collection/data/delete.js
+index 1fe90c4..c34c4f1 100644
+--- a/src/lib/services/contents/collection/data/delete.js
++++ b/src/lib/services/contents/collection/data/delete.js
+@@ -18,7 +18,13 @@ import {
+ import { runConcurrently } from '$lib/services/utils/scheduling';
+ 
+ /**
+- * @import { Asset, Entry, FileChange, InternalEntryCollection } from '$lib/types/private';
++ * @import {
++ * Asset,
++ * Entry,
++ * FileChange,
++ * InternalCollection,
++ * InternalEntryCollection,
++ * } from '$lib/types/private';
+  */
+ 
+ /**
+@@ -52,13 +58,17 @@ export const updateStores = ({ ids, assetPaths, companionIds = [] }) => {
+  * the same commit so that no reference is left dangling.
+  * @param {Entry[]} entries List of entries to be deleted.
+  * @param {Asset[]} [assets] List of associated assets to be deleted.
++ * @param {InternalCollection} [entryCollection] Collection the entries belong to. Default: the
++ * selected one.
+  * @throws {Error} When removing the references would leave another entry invalid. The dialogs
+  * report this before the deletion is confirmed, so this is only a safeguard.
+  */
+-export const deleteEntries = async (entries, assets = []) => {
+-  const collection = /** @type {InternalEntryCollection | undefined} */ (
+-    selectedCollection.current
+-  );
++export const deleteEntries = async (
++  entries,
++  assets = [],
++  entryCollection = selectedCollection.current,
++) => {
++  const collection = /** @type {InternalEntryCollection | undefined} */ (entryCollection);
+ 
+   const targets = collection
+     ? planCascadeDeleteOrThrow(
+@@ -130,7 +140,7 @@ export const deleteEntries = async (entries, assets = []) => {
+     savingEntries: [...renumberSavingEntries, ...cascadeSavingEntries],
+     options: {
+       commitType: 'delete',
+-      collection: selectedCollection.current,
++      collection,
+       entry: entries[0],
+     },
+   });
+diff --git a/src/lib/services/search/selection.js b/src/lib/services/search/selection.js
+new file mode 100644
+index 0000000..154fa7d
+--- /dev/null
++++ b/src/lib/services/search/selection.js
+@@ -0,0 +1,65 @@
++import { isReadonly } from '$lib/services/config/readonly';
++import { createDerivedState, createRawState } from '$lib/services/utils/state.svelte';
++import { isContributorRestricted } from '$lib/services/workflow/write-access';
++
++/**
++ * @import { Entry, EntrySearchResult, InternalEntryCollection } from '$lib/types/private';
++ */
++
++/**
++ * Entries selected on the search results page. Kept apart from the selection of the entry list,
++ * which only ever holds entries of the collection being browsed.
++ * @type {{ current: Entry[] }}
++ */
++export const selectedResultEntries = createRawState([]);
++
++/**
++ * Set of selected entry IDs, for O(1) membership checks in list items.
++ */
++export const selectedResultEntryIdSet = createDerivedState(
++  () => new Set(selectedResultEntries.current.map(({ id }) => id)),
++);
++
++/**
++ * Get the collection a search result can be deleted from. Files, read-only collections, collections
++ * with `delete: false` and unpublished entries are left out.
++ * @param {EntrySearchResult} result Search result.
++ * @returns {InternalEntryCollection | undefined} Collection, or `undefined` if the entry can’t be
++ * deleted from the search results.
++ */
++export const getDeletableCollection = ({ entry, matches }) => {
++  if ('workflow' in entry || isContributorRestricted()) {
++    return undefined;
++  }
++
++  return /** @type {InternalEntryCollection | undefined} */ (
++    matches.find(
++      ({ collection }) =>
++        collection._type === 'entry' && (collection.delete ?? true) && !isReadonly({ collection }),
++    )?.collection
++  );
++};
++
++/**
++ * Split the selected entries by the collection they’re deleted from.
++ * @param {EntrySearchResult[]} results Current search results.
++ * @param {Set<string>} selectedIds IDs of the selected entries.
++ * @returns {{ collection: InternalEntryCollection, entries: Entry[] }[]} Entries by collection.
++ */
++export const groupSelectionByCollection = (results, selectedIds) => {
++  /** @type {Map<string, { collection: InternalEntryCollection, entries: Entry[] }>} */
++  const groups = new Map();
++
++  results.forEach((result) => {
++    const collection = selectedIds.has(result.id) ? getDeletableCollection(result) : undefined;
++
++    if (collection) {
++      const group = groups.get(collection.name) ?? { collection, entries: [] };
++
++      group.entries.push(result.entry);
++      groups.set(collection.name, group);
++    }
++  });
++
++  return [...groups.values()];
++};
+diff --git a/src/lib/services/workflow/delete.js b/src/lib/services/workflow/delete.js
+index ae06347..6af3a36 100644
+--- a/src/lib/services/workflow/delete.js
++++ b/src/lib/services/workflow/delete.js
+@@ -105,6 +105,7 @@ export const deleteOrDiscardEntries = async ({
+     await deleteEntries(
+       entries,
+       items.flatMap(({ assets }) => assets),
++      collection,
+     );
+     await deleteBackups({ entries, collection, collectionFile });
+     await discardDrafts();
+diff --git a/src/lib/services/workflow/delete.test.js b/src/lib/services/workflow/delete.test.js
+index 72f0795..e5fdfd4 100644
+--- a/src/lib/services/workflow/delete.test.js
++++ b/src/lib/services/workflow/delete.test.js
+@@ -89,7 +89,7 @@ describe('deleteOrDiscardEntries', () => {
+         useWorkflow: false,
+       }),
+     ).resolves.toBeUndefined();
+-    expect(deleteEntries).toHaveBeenCalledWith([entryA, entryB], [assetA]);
++    expect(deleteEntries).toHaveBeenCalledWith([entryA, entryB], [assetA], collection);
+     expect(deleteWorkflowEntries).not.toHaveBeenCalled();
+     expect(discardWorkflowEntries).not.toHaveBeenCalled();
+   });
+@@ -98,7 +98,7 @@ describe('deleteOrDiscardEntries', () => {
+     await expect(
+       deleteOrDiscardEntries({ items: [{ entry: entryA, assets: [] }], useWorkflow: true }),
+     ).resolves.toBeUndefined();
+-    expect(deleteEntries).toHaveBeenCalledWith([entryA], []);
++    expect(deleteEntries).toHaveBeenCalledWith([entryA], [], undefined);
+     expect(deleteWorkflowEntries).not.toHaveBeenCalled();
+   });
+ 

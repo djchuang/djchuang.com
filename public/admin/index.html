@@ -8,6 +8,11 @@
   </head>
   <body>
     <p>Loading the editor…</p>
-    <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+    <!-- Our own copy of Sveltia CMS, with bulk delete on search results. See "The editor's own copy" in README.md.
+         If it's missing, the standard one is used. -->
+    <script src="cms/sveltia-cms.js"></script>
+    <script>
+      if (!window.CMS) document.write('<script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"><\/script>');
+    </script>
   </body>
 </html>
