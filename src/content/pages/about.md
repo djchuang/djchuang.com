@@ -1,6 +1,7 @@
 ---
 title: about DJ Chuang
 date: 2026-10-02T20:53:37Z
+draft: false
 description: About DJ Chuang - a strategy consultant with churches and nonprofits, based in Orange County, California. I love connecting with people & finding resources.
 ---
 
@@ -10,37 +11,37 @@ Welcome to [djchuang.com](/), where I've been blogging since 1999. I love to fin
 
 My name is DJ Chuang, and I work as a freelance digital strategy consultant. With over 20+ years of experience working with individuals and organizations, I bring together ideas, resources, and connections that help you find breakthrough in your particular context using current innovations, digital technologies, and relational equity. [Contact me](/contact/) to discuss how I can help you with developing breakthrough ideas, digital strategies, speaking and training.
 
-![DJ Chuang](/wp-content/uploads/2024/07/djchuang-2025-sq800.jpg)
+![DJ Chuang](/wp-content/uploads/djchuang-2025-sq333.jpg)
 
 ### bio (full version)
 
 **DJ Chuang** works as a digital strategy consultant, currently working with the [.BIBLE Registry](http://get.bible) and [World Impact](https://worldimpact.org/); and also the Support Groups Coordinator at Saddleback Church. He's worked with organizations like [American Bible Society](http://americanbible.org), [Visually Linked Bible](http://vlb.org/), [Worship Leader Magazine](https://worshipleader.com), [Leadership Network](http://www.leadnet.org/) and L<sup>2</sup> Foundation developing leadership & legacy for Asian Americans.
 
-DJ is the program director of [Christian Asian Mental Health](https://camh.network), that resources every Asian American church to develop its mental health ministry. He also co-hosts the [Erasing Shame](https://erasingshame.com) podcast, authored a book, *[MultiAsian.Church: A Future for Asian Americans in a Multiethnic World](http://multiasian.church)*, and graduated from [Dallas Theological Seminary](http://www.dts.edu/) and [Virginia Tech](http://www.vt.edu/). He continues blogging at [djchuang.com](/) since 1999, curating many links to resources pertaining to churches [multiethnic](/multi/) and/or [Asian American](/asian/). He resides in Orange County, California, with his artistic wife Rachelle, and their son [Jeremiah](http://jeremiahchuang.com/). Lastly, DJ's often spotted [wearing orange](/orange-you-the-conference-guy/) at conferences.
+DJ is the program director of [Christian Asian Mental Health](https://camh.network), that resources every Asian American church to develop its mental health ministry. He also co-hosts the [Erasing Shame](https://erasingshame.com) podcast, authored a book, _[MultiAsian.Church: A Future for Asian Americans in a Multiethnic World](http://multiasian.church)_, and graduated from [Dallas Theological Seminary](http://www.dts.edu/) and [Virginia Tech](http://www.vt.edu/). He continues blogging at [djchuang.com](/) since 1999, curating many links to resources pertaining to churches [multiethnic](/multi/) and/or [Asian American](/asian/). He resides in Orange County, California, with his artistic wife Rachelle, and their son [Jeremiah](http://jeremiahchuang.com/). Lastly, DJ's often spotted [wearing orange](/orange-you-the-conference-guy/) at conferences.
 
 <a id="bio"></a>
 
 ### bio (shorter version)
 
-**DJ Chuang** works as a freelance digital strategy consultant, serves as director of [Christian Asian Mental Health](https://camh.network), and co-hosts the [Erasing Shame](https://erasingshame.com) podcast. He's the author of *[MultiAsian.Church: A Future for Asian Americans in a Multiethnic World](http://multiasian.church)*. He graduated from [Dallas Theological Seminary](http://www.dts.edu/) and [Virginia Tech](http://www.vt.edu/); and resides in Orange County, California.
+**DJ Chuang** works as a freelance digital strategy consultant, serves as director of [Christian Asian Mental Health](https://camh.network), and co-hosts the [Erasing Shame](https://erasingshame.com) podcast. He's the author of _[MultiAsian.Church: A Future for Asian Americans in a Multiethnic World](http://multiasian.church)_. He graduated from [Dallas Theological Seminary](http://www.dts.edu/) and [Virginia Tech](http://www.vt.edu/); and resides in Orange County, California.
 
-\[Download a hi-res photo of DJ Chuang: [300dpi](https://drive.google.com/file/d/1pJs1xP9M0RtcD96Ae6XbUu05SerLYhGM/view?usp=sharing) \]
+[Download a hi-res photo of DJ Chuang: [300dpi](https://drive.google.com/file/d/1pJs1xP9M0RtcD96Ae6XbUu05SerLYhGM/view?usp=sharing) ]
 
 <a id="connect-on-social"></a>
 
 ### connect on social
 
-**[@djchuang](https://threads.net/@djchuang) on [threads](https://threads.net/@djchuang) | [facebook](http://www.facebook.com/djchuang) | [instagram](https://www.instagram.com/djchuang/) | [linkedin](http://www.linkedin.com/in/djchuang) | [youtube](http://www.youtube.com/djchuang) | [discord](https://discord.com/users/djchuang)**
+**[@djchuang](https://threads.net/@djchuang)** **on** **[linkedin](http://www.linkedin.com/in/djchuang)** **|** **[facebook](http://www.facebook.com/djchuang)** **|** **[instagram](https://www.instagram.com/djchuang/)** **|** **[youtube](http://www.youtube.com/djchuang)** 
 
 <a id="podcasts"></a>
 
 ### podcasts
 
-**Erasing Shame** [erasingshame.com](http://erasingshame.com) - encouraging Christian Asian mental health
+**Erasing Shame** [erasingshame.com](http://erasingshame.com) - conversations about healthy living with more honesty and less shame
 
 **Generous Asians** [generousasians.substack.com](https://generousasians.substack.com/) with Jeff Lee & DJ Chuang
 
----
+***
 
 [Press Mentions on Mainstream Media](/about/press/)—including PBS, NBC News, Los Angeles Times, OC Register, Christian Post, NPR, Christianity Today
 
@@ -52,7 +53,7 @@ DJ is the program director of [Christian Asian Mental Health](https://camh.netwo
 
 ![](/wp-content/uploads/2024/08/nbcnews400p-245x245.png)
 
----
+***
 
 <a id="interviews-presentations-articles-talks"></a>
 
@@ -84,7 +85,7 @@ DJ is the program director of [Christian Asian Mental Health](https://camh.netwo
 
 "[Cultural Competency, Shame, And Generosity](https://www.praisehands.com/episodes/cultural-competency-shame-and-generosity-dj-chuang)" @ Praise Hands (Robby Valderrama)
 
-[2019 1.9 Mental Health](https://soundcloud.com/user-835515529/2019-19-mental-health) [\-](https://djchuang.com/2019/talking-about-depression-anxiety-and-faith-next-fri-11-22/) on Breadcrumbs (Jason Low, Bread of Life Church)
+[2019 1.9 Mental Health](https://soundcloud.com/user-835515529/2019-19-mental-health) [-](https://djchuang.com/2019/talking-about-depression-anxiety-and-faith-next-fri-11-22/) on Breadcrumbs (Jason Low, Bread of Life Church)
 
 [S3E02 DJ Chuang](https://djchuang.com/2019/managing-your-anxiety-and-others-you-lead/) - on Managing Leadership Anxiety (Steve Cuss)
 
@@ -102,10 +103,10 @@ DJ is the program director of [Christian Asian Mental Health](https://camh.netwo
 
 "[Online Ministry and Social Media with DJ Chuang](http://ymsidekick.com/2015/05/20/ym-sidekick-podcast-14-online-ministry-social-media-dj-chuang/)" on YM Sidekick (Tom Pounder)
 
-[**List of my presentations + publications »**](/about/cv/)
+**[List of my presentations + publications »](/about/cv/)**
 
 archive of my 2002-2009 talks + sermons: [Listen online »](/about/cv/talks/)
 
----
+***
 
 • [Learn even more about DJ Chuang »](/about/history/)
