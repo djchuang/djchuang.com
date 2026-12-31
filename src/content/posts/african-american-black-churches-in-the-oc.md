@@ -1,6 +1,7 @@
 ---
 title: African-American & Black churches in the OC
 date: 2026-12-26T20:09:37Z
+draft: false
 image: /wp-content/uploads/2026/12/Gemini_Generated_Image_766b793097880267-scaled.jpeg
 imageAlt: Black Churches in the OC
 categories:
@@ -11,7 +12,7 @@ Here is a list of African American and Black churches in Orange County, Californ
 
 -   [Christ Our Redeemer AME Church](https://www.corchurch.org/) (Irvine, CA) — Rev. Dr. Ralph E. Williamson
 -   [Second Baptist Church](https://www.sbc.family/) (Santa Ana, CA) — Sr Pastor Ivan S. Pitts (Irvine Campus with Pastor Robert Taylor)
--   [Friendship Baptist Church](https://wearefriendship.church/leadership) (Yorba Linda, CA) — Rev. Dr. Kenneth C. Curry, Jr.
+-   [Friendship Baptist Church](https://wearefriendship.church/) (Yorba Linda, CA) — Rev. Dr. Kenneth C. Curry, Jr.
 -   [Gospel Light Church of God in Christ](http://gospellightcogic.org/) (Santa Ana) - Michael N. Henderson, Jr.
 -   [Brown Temple CME Church](https://browntemplechurch.org/) (Santa Ana, CA) — Rev. Derrell Durley, Sr.
 -   [New Hope Presbyterian Church](https://mynewhopepres.org/about/) (Anaheim, CA) — Rev. Chineta Goodjoin
@@ -25,11 +26,11 @@ Here is a list of African American and Black churches in Orange County, Californ
 
 ### Other Links
 
-[*"Oldest black church in Orange County prepares to celebrate 95th anniversary"*](https://www.ocregister.com/2018/02/16/oldest-black-church-in-orange-county-prepares-to-celebrate-95th-anniversary/) (OC Register, 2018)
+_["Oldest black church in Orange County prepares to celebrate 95th anniversary"](https://www.ocregister.com/2018/02/16/oldest-black-church-in-orange-county-prepares-to-celebrate-95th-anniversary/)_ (OC Register, 2018)
 
-[*"At 80, Johnson Chapel looks warily at future"*](https://www.ocregister.com/2013/02/25/at-80-johnson-chapel-looks-warily-at-future/) (OC Register, 2013)
+_["At 80, Johnson Chapel looks warily at future"](https://www.ocregister.com/2013/02/25/at-80-johnson-chapel-looks-warily-at-future/)_ (OC Register, 2013)
 
-*"[In Orange County, Black Catholic men have a club of their own](https://www.latimes.com/california/story/2025-08-22/knights-of-peter-claver-orange-county-black-catholics)"* (LA Times, 2025)
+_"_[_In Orange County, Black Catholic men have a club of their own_](https://www.latimes.com/california/story/2025-08-22/knights-of-peter-claver-orange-county-black-catholics)_"_ (LA Times, 2025)
 
 [Orange County Black Solidarity Network](https://ocblacksolidaritynetwork.org/) ~ "The Black community makes up 2.3% of Orange County’s population"
 
