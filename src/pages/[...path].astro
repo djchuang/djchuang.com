@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import SiteMap from '../components/SiteMap.astro';
 import { getPages, getPosts, longDate, slugify, summary } from '../lib/content';
 
 export async function getStaticPaths() {
@@ -36,7 +37,15 @@ const lead = post && image && !entry.body.includes(name);
       )}
     </header>
     {lead && <img class="lead" src={image} alt={imageAlt ?? ''} />}
-    <div class="prose"><Content /></div>
+    <div class="prose">
+      <Content />
+      {entry.collection === 'pages' && entry.id === 'info' && (
+        <section data-pagefind-ignore>
+          <h2 id="site-map">Site map</h2>
+          <SiteMap root="info" />
+        </section>
+      )}
+    </div>
     {tags.length > 0 && (
       <p class="tags" data-pagefind-ignore>Tagged {tags.map((t: string) => <a href={`/tag/${slugify(t)}/`}>{t}</a>)}</p>
     )}

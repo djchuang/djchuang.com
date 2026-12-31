@@ -41,7 +41,7 @@ The **CAC Forum** was an active discussion forum that ran from 1995 to 2002. The
 
 ## public photos + notebook + bookmarks
 
-[Links to all my photos](/info/index/my-photos/) scattered around the interwebs
+[Links to all my photos](/info/page/my-photos/) scattered around the interwebs
 
 I curate + share my web finds at my [old Evernote public notebook](http://www.evernote.com/pub/djchuang/public1/) + bookmarks at [raindrop.io/collection/6108648](https://raindrop.io/collection/6108648)
 

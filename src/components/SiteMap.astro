@@ -1,0 +1,28 @@
+---
+// A nested list of every published page under `root`, rebuilt each time the site is published.
+import { getPages } from '../lib/content';
+
+const { root } = Astro.props;
+const pages = await getPages();
+const ids = new Set(pages.map((p) => p.id));
+// The nearest page above this one, so a page still shows when the one above it is deleted or a draft.
+const parentOf = (id: string) => {
+  do id = id.slice(0, id.lastIndexOf('/'));
+  while (id !== root && !ids.has(id));
+  return id;
+};
+const parents = new Map(pages.filter((p) => p.id.startsWith(`${root}/`)).map((p) => [p, parentOf(p.id)]));
+const children = [...parents]
+  .filter(([, parent]) => parent === root)
+  .map(([page]) => page)
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, 'en', { numeric: true }));
+const hasChildren = new Set(parents.values());
+---
+<ul>
+  {children.map((p) => (
+    <li>
+      <a href={`/${p.id}/`}>{p.data.title}</a>
+      {hasChildren.has(p.id) && <Astro.self root={p.id} />}
+    </li>
+  ))}
+</ul>
