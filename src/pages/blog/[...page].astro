@@ -13,7 +13,7 @@ const { page } = Astro.props;
     {page.currentPage === 1 && (
       <p class="intro">Since 1999, this blog has freely shared ideas, resources, and reflections on a variety of topics, with 3 priority categories: <a href="/category/mental-health/">mental health</a>, <a href="/category/generosity/">generosity</a>, and <a href="/category/asian-american/">Asian American</a>. Also <a href="/blog/archives/">browse the full archive of blog posts</a>.</p>
     )}
-    <PostList posts={page.data} />
+    <PostList posts={page.data} images />
     <Pager page={page} />
   </div>
 </Base>

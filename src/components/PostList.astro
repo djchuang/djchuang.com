@@ -1,16 +1,20 @@
 ---
 import { longDate, shortDate, summary, type Listed } from '../lib/content';
-interface Props { posts: Listed[]; brief?: boolean }
-const { posts, brief = false } = Astro.props;
+import { height, thumb, width } from '../lib/thumbs';
+interface Props { posts: Listed[]; brief?: boolean; images?: boolean }
+const { posts, brief = false, images = false } = Astro.props;
+const items = posts.map((post) => ({ post, image: images ? thumb(post) : undefined }));
 ---
 <ol class:list={['posts', { brief }]}>
-  {posts.map((p) => (
-    <li>
+  {items.map(({ post: p, image }, i) => (
+    <li class:list={{ pictured: image }}>
       <time datetime={p.data.date.toISOString()}>{brief ? shortDate(p.data.date) : longDate(p.data.date)}</time>
       <div>
         <a href={`/${p.id}/`}>{p.data.title}</a>
         {!brief && <p>{summary(p)}</p>}
       </div>
+      {/* Repeats the title's link for the mouse, so keyboards and screen readers skip it. */}
+      {image && <a class="thumb" href={`/${p.id}/`} tabindex="-1" aria-hidden="true"><img src={image} alt="" width={width} height={height} loading={i < 2 ? 'eager' : 'lazy'} decoding="async" /></a>}
     </li>
   ))}
 </ol>

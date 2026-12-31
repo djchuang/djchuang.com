@@ -55,6 +55,15 @@ footer.categories :focus-visible { outline-color: currentColor; }
 .posts a:hover { color: var(--link); text-decoration: underline; }
 .posts p { margin: 0.4rem 0 0; color: var(--soft); }
 .posts time { color: var(--soft); font-size: 1rem; }
+.posts .thumb { display: block; }
+.posts .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; }
+/* Phones: the picture sits above the date. Wider screens: beside the text, which keeps one left edge down the list. */
+.posts .pictured { display: flex; flex-direction: column; }
+.posts .pictured .thumb { order: -1; margin-bottom: 0.9rem; }
+@media (min-width: 40rem) {
+  .posts .pictured { display: grid; grid-template-columns: 1fr 15rem; grid-template-rows: auto 1fr; column-gap: 2rem; }
+  .posts .pictured .thumb { order: 0; grid-area: 1 / 2 / span 2; margin: 0.3rem 0 0; }
+}
 .posts.brief li { display: grid; grid-template-columns: 4.5rem 1fr; align-items: baseline; padding: 0.55rem 0; }
 .posts.brief a { font: inherit; }
 .intro { font-size: 1.2rem; margin-bottom: 2.5rem; }

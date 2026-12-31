@@ -15,7 +15,8 @@
     "@fontsource-variable/bricolage-grotesque": "^6.0.2",
     "@fontsource/atkinson-hyperlegible-next": "^6.0.0",
     "astro": "^7.5.3",
-    "pagefind": "^1.6.0"
+    "pagefind": "^1.6.0",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@joplin/turndown-plugin-gfm": "^1.0.73",
