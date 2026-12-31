@@ -35,11 +35,11 @@ The **CAC Forum** was an active discussion forum that ran from 1995 to 2002. The
 ## Multi-Site Churches, i.e. One Church Many Locations
 
 -   [Resources about multi-site churches](http://www.djchuang.com/2009/a-class-about-multi-site-churches/)
--   [list of churches in a Leadership Community](/info/index/multisite/msclc6/) hosted by Leadership Network
+-   [list of churches in a Leadership Community](/info/page/multisite/msclc6/) hosted by Leadership Network
 
 ## public photos + notebook + bookmarks
 
-[Links to all my photos](/info/index/my-photos/) scattered around the interwebs
+[Links to all my photos](/info/page/my-photos/) scattered around the interwebs
 
 I gather + share my web finds at [my **Evernote** public notebook](http://www.evernote.com/pub/djchuang/public1/) and via [**diigo**](http://www.diigo.com/user/djchuang) at [diigo.com/user/djchuang](http://www.diigo.com/user/djchuang)
 
