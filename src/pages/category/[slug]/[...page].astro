@@ -14,7 +14,7 @@ const { name, page } = Astro.props;
   <div class="wrap">
     <p class="up">Category</p>
     <h1>{name}</h1>
-    <PostList posts={page.data} />
+    <PostList posts={page.data} images />
     <Pager page={page} />
   </div>
 </Base>
