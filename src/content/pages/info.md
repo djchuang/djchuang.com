@@ -13,14 +13,13 @@ This is an assorted mix of articles, quotes, and texts that I've collected. Some
 
 Learn more about the history and learnings from the earlier English ministry pastors and church leaders that were in the ethnic Chinese churches of the United States. EM pastors of Korean American churches and other Asian American ethnicities will find these articles as a reference of research.
 
-<img src="/wp-content/uploads/info/home-1.png" alt="Completing the Face of the Chinese Church in America" style="border: 2px solid grey;" width="400px">
+&#60;a href=/info/page/face-fellowship-of-american-chinese-evangelicals/>&#60;img src="/wp-content/uploads/info/home-1.png" alt="Completing the Face of the Chinese Church in America" style="border: 2px solid grey; width:333px;"></a>
 
 ## Fellowship of American Chinese Evangelicals (FACE)
 
 FACE published a quarterly newsletter, **_AboutFACE_**, from 1979-2003; cf. Timothy Tseng's [commentary and analysis about FACE](/info/cache/2ndgen/) (in _Semeia_, 2002.)  
 
-This collection of articles was adapted and published as a book in 2009, "**[Completing the FACE of the Chinese Church in America: the ABC Handbook: Promoting Effective Ministries to American-Born Chinese](/info/page/face-fellowship-of-american-chinese-evangelicals/)**” by William L. Eng, Joseph C. Wong, Wayland Wong, David K. Woo and Peter Yuen.  
-[[Google Books](https://books.google.com/books/about/Completing_the_Face_of_the_Chinese_Churc.html?id=sGc7uAAACAAJ)]
+This collection of articles was adapted and published as a book in 2009, "[Completing the FACE of the Chinese Church in America: the ABC Handbook: Promoting Effective Ministries to American-Born Chinese](/info/page/face-fellowship-of-american-chinese-evangelicals/)” by William L. Eng, Joseph C. Wong, Wayland Wong, David K. Woo and Peter Yuen. [[Google Books](https://books.google.com/books/about/Completing_the_Face_of_the_Chinese_Churc.html?id=sGc7uAAACAAJ)]
 
 ## Chinese American Christians (CAC) Forum
 
@@ -28,7 +27,7 @@ The **CAC Forum** was an active discussion forum that ran from 1995 to 2002. The
 
 ## MultiAsian.Church
 
-**_[MultiAsian.Church: A Future for Asian Americans in a Multiethnic World](http://multiasian.church)_**
+**_[MultiAsian.Church: A Future for Asian Americans in a Multiethnic World](http://multiasian.church)_** _(2016)_
 
 **MultiAsian.Church** is a strategic guide for ministry for Asian Americans (and non-Asians too) in a multiethnic world. Sovereignly having a bicultural background, many next generation Asian Americans are uniquely adaptable to navigate in our racialized society in a hopeful and Gospel-sharing way through a growing number of next generation multi-Asian churches, a new phrase to describe this new kind of multiethnic church led by Asian Americans. [DJ Chuang](https://multiasian.church/about/) has packed this book with the latest statistics, real-life examples, stories, and recommendations to quickly inject the reader with pertinent information for ministering among the fastest growing racial ethnic group in America.
 
@@ -36,7 +35,7 @@ The **CAC Forum** was an active discussion forum that ran from 1995 to 2002. The
 
 -   [Resources about multi-site churches](https://djchuang.wordpress.com/2009/09/23/a-class-about-multi-site-churches/)
 
-**public photos + notebook + bookmarks**
+**my public photos**
 
 [Links to all my photos](/info/page/my-photos/) scattered around the interwebs
 
