@@ -1,10 +1,10 @@
 ---
 title: Multi-Site Churches Leadership Community Group 6
-date: 2026-12-31T14:00:00-08:00
+date: 2010-12-31T14:00:00-08:00
 draft: false
 ---
 
-Churches who are part of the [Multi-Site Churches Leadership Community](http://leadnet.org/LC_MultiSiteChurches.asp) Group 6 2008-2010 ::
+Churches who are part of the Multi-Site Churches Leadership Community Group 6 2008-2010 ::
 
 -   [Christ Fellowship](http://cffamily.org/) (Miami)
 -   [Flamingo Road Church](http://www.flamingoroadchurch.com)
@@ -18,5 +18,3 @@ Churches who are part of the [Multi-Site Churches Leadership Community](http://l
 -   [Real Life Fellowship](http://reallifefellowship.org/)
 -   [The Well Community Church](http://thewellcommunity.org/)
 -   [Menlo Park Presbyterian Church](http://www.mppc.org/)
-
-director contact: DJ Chuang [dj.chuang@leadnet.org](mailto:dj.chuang@leadnet.org)
