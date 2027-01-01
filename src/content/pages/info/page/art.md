@@ -35,5 +35,3 @@ Relief-printed strips collaged on wood panel, coated with Epoxy Resin
 ## Guacamole, Fire-roasted Salsa & Sweet Corn Cake
 
 40"h x 30"w
-
-[Make a Payment Online](https://djchuang.com/payment)
