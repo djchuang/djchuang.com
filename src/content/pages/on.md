@@ -1,35 +1,30 @@
 ---
 title: ideas
-date: 2015-12-27T20:39:35Z
+date: 2026-12-31T16:34:00-08:00
 draft: false
 ---
 
-Here at [djchuang.com](/), I've collected a number of links over the years **on** different topics of my interests. I've refrained from running commentary or evaluating on those links, they're offered here for your reference and archival use. And by their mere selection, you may be able discern some of my biases and preferences.
+_Here at_ [_djchuang.com_](/)_, I've collected a number of links over the years **on** different topics of my interests. I've refrained from running commentary or evaluating on those links, they're offered here as a reference._ 
 
-## projects & initiatives
+## initiatives
 
 -   [Christian Asian Mental Health](http://camh.network) - developing mental health ministry for every Asian American church
 -   [Erasing Shame podcast](http://erasingshame.com) - honest talk for healthy living
 -   [Generous Asians podcast & newsletter](http://generousasians.substack.com/)
 -   [Orange Asian man, the voice of DJ Chuang (podcast)](https://podcasters.spotify.com/pod/show/djchuang)
--   [open.djchuang.com](https://open.djchuang.com) - a free knowledge base
 
-### informational pages
+### fan pages
 
 -   [Disneyland Candlelight Processional info](/on/fun/candlelight-disneyland/)
 -   [an unofficial Yogurtland fan page](/foodie/yogurtland/)
--   [an unofficial Pieology fan page](/foodie/pieology/)
--   [Aliso Viejo Town Center](https://djchuang.com/on/aliso-viejo-town-center/) (Edwards Theater 20, Ralphs, Chick-Fil-A, Canes)
--   [The Commons at Aliso Viejo](https://djchuang.com/on/the-commons-at-aliso-viejo/) (Trader Joe's, Taco Bell, Walgreens)
+- [an unofficial Pieology fan page](/foodie/pieology/)
 -   [Christian celebrities](https://djchuang.com/on/celebs/)
 
-### (old) tech pages
+### info pages
 
--   [top web browsers](/on/technology/browsers/)
--   [Android problems and fixes for HTC Inspire 4G](https://djchuang.com/on/technology/android-problems-and-fixes-for-htc-inspire-4g/)
--   [PCMCIA in ExpressCard](/on/technology/pcmcia-card-in-expresscard/)
--   [Samsung Smart TV apps and more info](/on/technology/samsung-smart-tv-apps-and-more-info/)
--   [Windows on MacBook](/on/technology/macbook/)
+- [free information & knowledge base](/info/) (was open.djchuang.com)
+-   [Aliso Viejo Town Center](https://djchuang.com/on/aliso-viejo-town-center/) (Edwards Theater 20, Ralphs, Chick-Fil-A, Canes)
+-   [The Commons at Aliso Viejo](https://djchuang.com/on/the-commons-at-aliso-viejo/) (Trader Joe's, Taco Bell, Walgreens)
 
 ### 3 wise men
 
@@ -54,3 +49,11 @@ Here at [djchuang.com](/), I've collected a number of links over the years **on*
 Our life consists of the material and immaterial, physical and spirital. Our five senses give us an understanding of the world around us through sight, sound, touch, taste, and smell. _The Internet is primarily through sight (the reading of words, and more recently, videos) and sound (more recently audios via podcasting). There are still three senses that cannot be represented online._
 
 Now, life is spiritual. You cannot rely on just the five senses to understand love, to comprehend the spiritual. Yes, spiritual is abstract and intangible, but it is the immaterial parts of life that brings richness, meaning, and fulfillment to the material world. I hope these links will enrich your heart, soul, and mind as they have mine.
+
+### (old) tech pages
+
+-   [top web browsers](/on/technology/browsers/)
+-   [Android problems and fixes for HTC Inspire 4G](https://djchuang.com/on/technology/android-problems-and-fixes-for-htc-inspire-4g/)
+-   [PCMCIA in ExpressCard](/on/technology/pcmcia-card-in-expresscard/)
+-   [Samsung Smart TV apps and more info](/on/technology/samsung-smart-tv-apps-and-more-info/)
+-   [Windows on MacBook](/on/technology/macbook/)
